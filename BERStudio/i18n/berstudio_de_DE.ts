@@ -2019,7 +2019,7 @@
     <message>
         <location filename="../ber_model.cpp" line="1148"/>
         <location filename="../ber_model.cpp" line="1166"/>
-        <location filename="../ber_model.cpp" line="1385"/>
+        <location filename="../ber_model.cpp" line="1387"/>
         <source>No items available</source>
         <translation>Keine Elemente vorhanden</translation>
     </message>
@@ -2048,27 +2048,27 @@
         <translation>Ändern in definite Länge (Definite) fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1238"/>
+        <location filename="../ber_model.cpp" line="1240"/>
         <source>Insert BER</source>
         <translation>BER hinzufügen</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1244"/>
+        <location filename="../ber_model.cpp" line="1246"/>
         <source>Are you sure you want to add it?</source>
         <translation>Wirklich hinzufügen?</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1262"/>
+        <location filename="../ber_model.cpp" line="1264"/>
         <source>failed to insert</source>
         <translation>Einfügen fehlgeschlagen</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1338"/>
+        <location filename="../ber_model.cpp" line="1340"/>
         <source>failed to decrypt private key: %1</source>
         <translation>Entschlüsselung des privaten Schlüssels fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1371"/>
+        <location filename="../ber_model.cpp" line="1373"/>
         <source>This node cannot be viewed: %1</source>
         <translation>Dieser Knoten kann nicht angezeigt werden: %1</translation>
     </message>
@@ -2081,17 +2081,17 @@
         <translation type="vanished">Dieser Knoten unterstützt keine Anzeige: %1</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1391"/>
+        <location filename="../ber_model.cpp" line="1393"/>
         <source>Top-level items cannot be deleted</source>
         <translation>Das oberste Element kann nicht gelöscht werden.</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1395"/>
+        <location filename="../ber_model.cpp" line="1397"/>
         <source>Are you sure you want to delete it?</source>
         <translation>Wirklich löschen?</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1415"/>
+        <location filename="../ber_model.cpp" line="1417"/>
         <source>failed to delete: %1</source>
         <translation>Löschen fehlgeschlagen: %1</translation>
     </message>
@@ -5002,6 +5002,11 @@
         <translation>Keine Elemente vorhanden</translation>
     </message>
     <message>
+        <location filename="../cert_info_dlg.cpp" line="993"/>
+        <source>The certificate is revoked: (STATUS:Revoked %1:%2:%3)</source>
+        <translation>Das Zertifikat ist gesperrt (Status: gesperrt %1:%2:%3)</translation>
+    </message>
+    <message>
         <location filename="../cert_info_dlg.ui" line="415"/>
         <location filename="../cert_info_dlg.cpp" line="271"/>
         <source>Cert PVD</source>
@@ -5262,9 +5267,8 @@
         <translation>Das Zertifikat ist nicht gesperrt (Status: gültig)</translation>
     </message>
     <message>
-        <location filename="../cert_info_dlg.cpp" line="993"/>
         <source>The certificate is revoked: (STATUS:Revoked %1:%2)</source>
-        <translation>Das Zertifikat ist gesperrt (Status: gesperrt %1%2)</translation>
+        <translation type="vanished">Das Zertifikat ist gesperrt (Status: gesperrt %1%2)</translation>
     </message>
 </context>
 <context>
@@ -5657,7 +5661,7 @@
     </message>
     <message>
         <location filename="../cert_man_dlg.ui" line="1358"/>
-        <location filename="../cert_man_dlg.cpp" line="3826"/>
+        <location filename="../cert_man_dlg.cpp" line="3828"/>
         <source>PrivateKey</source>
         <translation>Privater Schlüssel</translation>
     </message>
@@ -5770,15 +5774,15 @@
         <translation type="vanished">Lesen des privaten Schlüssels fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2111"/>
-        <location filename="../cert_man_dlg.cpp" line="2151"/>
-        <location filename="../cert_man_dlg.cpp" line="2268"/>
-        <location filename="../cert_man_dlg.cpp" line="2327"/>
-        <location filename="../cert_man_dlg.cpp" line="2393"/>
-        <location filename="../cert_man_dlg.cpp" line="2644"/>
-        <location filename="../cert_man_dlg.cpp" line="3974"/>
-        <location filename="../cert_man_dlg.cpp" line="4076"/>
-        <location filename="../cert_man_dlg.cpp" line="4181"/>
+        <location filename="../cert_man_dlg.cpp" line="2113"/>
+        <location filename="../cert_man_dlg.cpp" line="2153"/>
+        <location filename="../cert_man_dlg.cpp" line="2270"/>
+        <location filename="../cert_man_dlg.cpp" line="2329"/>
+        <location filename="../cert_man_dlg.cpp" line="2395"/>
+        <location filename="../cert_man_dlg.cpp" line="2646"/>
+        <location filename="../cert_man_dlg.cpp" line="3976"/>
+        <location filename="../cert_man_dlg.cpp" line="4078"/>
+        <location filename="../cert_man_dlg.cpp" line="4183"/>
         <source>Enter a password</source>
         <translation>Passwort muss eingegeben werden</translation>
     </message>
@@ -5803,7 +5807,7 @@
         <translation type="vanished">Privater Schlüssel und Zertifikat wurden erfolgreich gespeichert</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2300"/>
+        <location filename="../cert_man_dlg.cpp" line="2302"/>
         <source>PFX saved successfully:%1</source>
         <translation>PFX erfolgreich gespeichert : %1</translation>
     </message>
@@ -5816,31 +5820,31 @@
         <translation type="vanished">Dieses Zertifikat ist kein CA-Zertifikat</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2732"/>
+        <location filename="../cert_man_dlg.cpp" line="2734"/>
         <source>The Certificate saved to CA folder</source>
         <translation>Zertifikat wurde im CA-Verwaltungsordner gespeichert.</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2736"/>
+        <location filename="../cert_man_dlg.cpp" line="2738"/>
         <source>The Certificate failed to save to CA folder:%1</source>
         <translation>Speichern des Zertifikats im CA-Verwaltungsordner fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2753"/>
-        <location filename="../cert_man_dlg.cpp" line="2784"/>
-        <location filename="../cert_man_dlg.cpp" line="2804"/>
-        <location filename="../cert_man_dlg.cpp" line="2825"/>
-        <location filename="../cert_man_dlg.cpp" line="2852"/>
+        <location filename="../cert_man_dlg.cpp" line="2755"/>
+        <location filename="../cert_man_dlg.cpp" line="2786"/>
+        <location filename="../cert_man_dlg.cpp" line="2806"/>
+        <location filename="../cert_man_dlg.cpp" line="2827"/>
+        <location filename="../cert_man_dlg.cpp" line="2854"/>
         <source>Please select a CA certificate</source>
         <translation>Bitte CA-Zertifikat auswählen</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2767"/>
+        <location filename="../cert_man_dlg.cpp" line="2769"/>
         <source>The CA has been deleted</source>
         <translation>CA-Zertifikat wurde gelöscht</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2771"/>
+        <location filename="../cert_man_dlg.cpp" line="2773"/>
         <source>failed to delete the CA</source>
         <translation>Löschen des CA-Zertifikats fehlgeschlagen</translation>
     </message>
@@ -5849,22 +5853,22 @@
         <translation type="vanished">Erstellen des Ordners für andere Zertifikate fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2923"/>
+        <location filename="../cert_man_dlg.cpp" line="2925"/>
         <source>The Certificate saved to other folder</source>
         <translation>Zertifikat wurde im Verwaltungsordner für andere Zertifikate gespeichert.</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2927"/>
+        <location filename="../cert_man_dlg.cpp" line="2929"/>
         <source>The Certificate failed to save to other folder:%1</source>
         <translation>Speichern des Zertifikats im Verwaltungsordner für andere Zertifikate fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2958"/>
+        <location filename="../cert_man_dlg.cpp" line="2960"/>
         <source>The certificate has been deleted</source>
         <translation>Zertifikat wurde gelöscht</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2962"/>
+        <location filename="../cert_man_dlg.cpp" line="2964"/>
         <source>failed to delete the certificate</source>
         <translation>Löschen des Zertifikats fehlgeschlagen</translation>
     </message>
@@ -5873,44 +5877,44 @@
         <translation type="vanished">Erstellen des CRL-Ordners fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3146"/>
+        <location filename="../cert_man_dlg.cpp" line="3148"/>
         <source>The CRL saved to CRL folder</source>
         <translation>CRL wurde im CRL-Verwaltungsordner gespeichert</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3150"/>
+        <location filename="../cert_man_dlg.cpp" line="3152"/>
         <source>The CRL failed to save to CRL folder:%1</source>
         <translation>Speichern der CRL im CRL-Verwaltungsordner fehlgeschlagen : %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3166"/>
-        <location filename="../cert_man_dlg.cpp" line="3196"/>
-        <location filename="../cert_man_dlg.cpp" line="3216"/>
-        <location filename="../cert_man_dlg.cpp" line="3235"/>
+        <location filename="../cert_man_dlg.cpp" line="3168"/>
+        <location filename="../cert_man_dlg.cpp" line="3198"/>
+        <location filename="../cert_man_dlg.cpp" line="3218"/>
+        <location filename="../cert_man_dlg.cpp" line="3237"/>
         <source>Please select a CRL</source>
         <translation>Bitte CRL auswählen</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3180"/>
+        <location filename="../cert_man_dlg.cpp" line="3182"/>
         <source>The CRL has been deleted</source>
         <translation>CRL wurde gelöscht</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3184"/>
+        <location filename="../cert_man_dlg.cpp" line="3186"/>
         <source>failed to delete the CRL</source>
         <translation>Löschen der CRL fehlgeschlagen</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3331"/>
-        <location filename="../cert_man_dlg.cpp" line="3362"/>
-        <location filename="../cert_man_dlg.cpp" line="3382"/>
-        <location filename="../cert_man_dlg.cpp" line="3403"/>
-        <location filename="../cert_man_dlg.cpp" line="3430"/>
+        <location filename="../cert_man_dlg.cpp" line="3333"/>
+        <location filename="../cert_man_dlg.cpp" line="3364"/>
+        <location filename="../cert_man_dlg.cpp" line="3384"/>
+        <location filename="../cert_man_dlg.cpp" line="3405"/>
+        <location filename="../cert_man_dlg.cpp" line="3432"/>
         <source>Please select a Trust RootCA</source>
         <translation>Bitte TrustCA-Zertifikat auswählen</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3718"/>
+        <location filename="../cert_man_dlg.cpp" line="3720"/>
         <source>Find Private Key</source>
         <translation>Bitte privaten Schlüssel auswählen</translation>
     </message>
@@ -5919,13 +5923,13 @@
         <translation type="vanished">Bitte Zertifikat auswählen</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="4068"/>
-        <location filename="../cert_man_dlg.cpp" line="4173"/>
+        <location filename="../cert_man_dlg.cpp" line="4070"/>
+        <location filename="../cert_man_dlg.cpp" line="4175"/>
         <source>Find PFX</source>
         <translation>Bitte PFX-Datei auswählen</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3824"/>
+        <location filename="../cert_man_dlg.cpp" line="3826"/>
         <source>EncPrivateKey</source>
         <translation>Verschlüsselter privater Schlüssel</translation>
     </message>
@@ -5945,31 +5949,31 @@
         <translation>Eine CRL mit demselben Aussteller-DN ist bereits vorhanden. Überschreiben?</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2032"/>
+        <location filename="../cert_man_dlg.cpp" line="2034"/>
         <source>Do you want to delete the certificate?</source>
         <translation>Möchten Sie das Zertifikat löschen?</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2126"/>
-        <location filename="../cert_man_dlg.cpp" line="2165"/>
-        <location filename="../cert_man_dlg.cpp" line="2290"/>
-        <location filename="../cert_man_dlg.cpp" line="2342"/>
-        <location filename="../cert_man_dlg.cpp" line="2408"/>
+        <location filename="../cert_man_dlg.cpp" line="2128"/>
+        <location filename="../cert_man_dlg.cpp" line="2167"/>
+        <location filename="../cert_man_dlg.cpp" line="2292"/>
+        <location filename="../cert_man_dlg.cpp" line="2344"/>
+        <location filename="../cert_man_dlg.cpp" line="2410"/>
         <source>failed to decrypt private key: %1</source>
         <translation>Entschlüsselung des privaten Schlüssels fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2219"/>
-        <location filename="../cert_man_dlg.cpp" line="4091"/>
-        <location filename="../cert_man_dlg.cpp" line="4196"/>
+        <location filename="../cert_man_dlg.cpp" line="2221"/>
+        <location filename="../cert_man_dlg.cpp" line="4093"/>
+        <location filename="../cert_man_dlg.cpp" line="4198"/>
         <source>failed to decrypt PFX: %1</source>
         <translation>PFX-Entschlüsselung fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2228"/>
-        <location filename="../cert_man_dlg.cpp" line="2357"/>
-        <location filename="../cert_man_dlg.cpp" line="4112"/>
-        <location filename="../cert_man_dlg.cpp" line="4206"/>
+        <location filename="../cert_man_dlg.cpp" line="2230"/>
+        <location filename="../cert_man_dlg.cpp" line="2359"/>
+        <location filename="../cert_man_dlg.cpp" line="4114"/>
+        <location filename="../cert_man_dlg.cpp" line="4208"/>
         <source>failed to encrypt private key: %1</source>
         <translation>Verschlüsselung des privaten Schlüssels fehlgeschlagen: %1</translation>
     </message>
@@ -5978,69 +5982,69 @@
         <translation type="vanished">Schreiben von privatem Schlüssel und Zertifikat fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2283"/>
+        <location filename="../cert_man_dlg.cpp" line="2285"/>
         <source>failed to get certificate information [%1]</source>
         <translation>Lesen der Zertifikatsinformationen fehlgeschlagen: [%1]</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2364"/>
+        <location filename="../cert_man_dlg.cpp" line="2366"/>
         <source>failed to change private key: %1</source>
         <translation>Ändern des privaten Schlüssels fehlgeschlagen : %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2659"/>
-        <location filename="../cert_man_dlg.cpp" line="3878"/>
-        <location filename="../cert_man_dlg.cpp" line="4001"/>
-        <location filename="../cert_man_dlg.cpp" line="4267"/>
-        <location filename="../cert_man_dlg.cpp" line="4331"/>
-        <location filename="../cert_man_dlg.cpp" line="4391"/>
+        <location filename="../cert_man_dlg.cpp" line="2661"/>
+        <location filename="../cert_man_dlg.cpp" line="3880"/>
+        <location filename="../cert_man_dlg.cpp" line="4003"/>
+        <location filename="../cert_man_dlg.cpp" line="4269"/>
+        <location filename="../cert_man_dlg.cpp" line="4333"/>
+        <location filename="../cert_man_dlg.cpp" line="4393"/>
         <source>failed to decrypt the private key: %1</source>
         <translation>Entschlüsselung des privaten Schlüssels fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2696"/>
-        <location filename="../cert_man_dlg.cpp" line="2894"/>
+        <location filename="../cert_man_dlg.cpp" line="2698"/>
+        <location filename="../cert_man_dlg.cpp" line="2896"/>
         <source>failed to make other folder: %1</source>
         <translation>Erstellen des Ordners für andere Zertifikate fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2724"/>
-        <location filename="../cert_man_dlg.cpp" line="2915"/>
-        <location filename="../cert_man_dlg.cpp" line="3303"/>
+        <location filename="../cert_man_dlg.cpp" line="2726"/>
+        <location filename="../cert_man_dlg.cpp" line="2917"/>
+        <location filename="../cert_man_dlg.cpp" line="3305"/>
         <source>The file(%1) already exists</source>
         <translation>Die Datei (%1) ist bereits vorhanden</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3129"/>
+        <location filename="../cert_man_dlg.cpp" line="3131"/>
         <source>failed to make CRL folder: %1</source>
         <translation>Erstellen des CRL-Ordners fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3277"/>
-        <location filename="../cert_man_dlg.cpp" line="3662"/>
+        <location filename="../cert_man_dlg.cpp" line="3279"/>
+        <location filename="../cert_man_dlg.cpp" line="3664"/>
         <source>failed to make TrustCA folder: %1</source>
         <translation>Erstellen des Ordners für vertrauenswürdige CAs fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3846"/>
-        <location filename="../cert_man_dlg.cpp" line="3960"/>
-        <location filename="../cert_man_dlg.cpp" line="4240"/>
-        <location filename="../cert_man_dlg.cpp" line="4303"/>
-        <location filename="../cert_man_dlg.cpp" line="4363"/>
+        <location filename="../cert_man_dlg.cpp" line="3848"/>
+        <location filename="../cert_man_dlg.cpp" line="3962"/>
+        <location filename="../cert_man_dlg.cpp" line="4242"/>
+        <location filename="../cert_man_dlg.cpp" line="4305"/>
+        <location filename="../cert_man_dlg.cpp" line="4365"/>
         <source>find private key</source>
         <translation>Bitte privaten Schlüssel auswählen</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3852"/>
+        <location filename="../cert_man_dlg.cpp" line="3854"/>
         <source>find public key or certificate</source>
         <translation>Bitte öffentlichen Schlüssel oder Zertifikat auswählen</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3861"/>
-        <location filename="../cert_man_dlg.cpp" line="3984"/>
-        <location filename="../cert_man_dlg.cpp" line="4250"/>
-        <location filename="../cert_man_dlg.cpp" line="4314"/>
-        <location filename="../cert_man_dlg.cpp" line="4374"/>
+        <location filename="../cert_man_dlg.cpp" line="3863"/>
+        <location filename="../cert_man_dlg.cpp" line="3986"/>
+        <location filename="../cert_man_dlg.cpp" line="4252"/>
+        <location filename="../cert_man_dlg.cpp" line="4316"/>
+        <location filename="../cert_man_dlg.cpp" line="4376"/>
         <source>Enter private key password</source>
         <translation>Bitte Passwort des privaten Schlüssels eingeben</translation>
     </message>
@@ -6053,12 +6057,12 @@
         <translation type="vanished">Lesen des verschlüsselten privaten Schlüssels fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3902"/>
+        <location filename="../cert_man_dlg.cpp" line="3904"/>
         <source>The private key and the certificate are correct</source>
         <translation>Privater Schlüssel und Zertifikat passen zusammen.</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3904"/>
+        <location filename="../cert_man_dlg.cpp" line="3906"/>
         <source>The private key and the certificate are incorrect [%1]</source>
         <translation>Privater Schlüssel und Zertifikat passen nicht zusammen [%1]</translation>
     </message>
@@ -6083,7 +6087,7 @@
         <translation type="vanished">PFX-Verschlüsselung erfolgreich (%1)</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="4101"/>
+        <location filename="../cert_man_dlg.cpp" line="4103"/>
         <source>Enter a new private key password</source>
         <translation>Bitte neues Passwort für den privaten Schlüssel eingeben</translation>
     </message>
@@ -6127,30 +6131,30 @@
         <translation>Vertrauenswürdige Root-CA</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2003"/>
-        <location filename="../cert_man_dlg.cpp" line="2061"/>
-        <location filename="../cert_man_dlg.cpp" line="2085"/>
-        <location filename="../cert_man_dlg.cpp" line="2119"/>
-        <location filename="../cert_man_dlg.cpp" line="2158"/>
-        <location filename="../cert_man_dlg.cpp" line="2276"/>
-        <location filename="../cert_man_dlg.cpp" line="2335"/>
-        <location filename="../cert_man_dlg.cpp" line="2401"/>
-        <location filename="../cert_man_dlg.cpp" line="2458"/>
-        <location filename="../cert_man_dlg.cpp" line="2593"/>
-        <location filename="../cert_man_dlg.cpp" line="2652"/>
+        <location filename="../cert_man_dlg.cpp" line="2005"/>
+        <location filename="../cert_man_dlg.cpp" line="2063"/>
+        <location filename="../cert_man_dlg.cpp" line="2087"/>
+        <location filename="../cert_man_dlg.cpp" line="2121"/>
+        <location filename="../cert_man_dlg.cpp" line="2160"/>
+        <location filename="../cert_man_dlg.cpp" line="2278"/>
+        <location filename="../cert_man_dlg.cpp" line="2337"/>
+        <location filename="../cert_man_dlg.cpp" line="2403"/>
+        <location filename="../cert_man_dlg.cpp" line="2460"/>
+        <location filename="../cert_man_dlg.cpp" line="2595"/>
+        <location filename="../cert_man_dlg.cpp" line="2654"/>
         <source>Please select a certificate [%1]</source>
         <translation>Bitte Zertifikat auswählen [%1]</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2028"/>
-        <location filename="../cert_man_dlg.cpp" line="2054"/>
-        <location filename="../cert_man_dlg.cpp" line="2944"/>
-        <location filename="../cert_man_dlg.cpp" line="2975"/>
-        <location filename="../cert_man_dlg.cpp" line="2995"/>
-        <location filename="../cert_man_dlg.cpp" line="3016"/>
-        <location filename="../cert_man_dlg.cpp" line="3043"/>
-        <location filename="../cert_man_dlg.cpp" line="3072"/>
-        <location filename="../cert_man_dlg.cpp" line="3088"/>
+        <location filename="../cert_man_dlg.cpp" line="2030"/>
+        <location filename="../cert_man_dlg.cpp" line="2056"/>
+        <location filename="../cert_man_dlg.cpp" line="2946"/>
+        <location filename="../cert_man_dlg.cpp" line="2977"/>
+        <location filename="../cert_man_dlg.cpp" line="2997"/>
+        <location filename="../cert_man_dlg.cpp" line="3018"/>
+        <location filename="../cert_man_dlg.cpp" line="3045"/>
+        <location filename="../cert_man_dlg.cpp" line="3074"/>
+        <location filename="../cert_man_dlg.cpp" line="3090"/>
         <source>Please select a certificate</source>
         <translation>Bitte Zertifikat auswählen</translation>
     </message>
@@ -6175,7 +6179,7 @@
         <translation type="vanished">Erstellen des Ordners für vertrauenswürdige CAs fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3292"/>
+        <location filename="../cert_man_dlg.cpp" line="3294"/>
         <source>This certificate is not self-signed</source>
         <translation>Das Zertifikat ist nicht selbstsigniert</translation>
     </message>
@@ -6219,16 +6223,16 @@
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="610"/>
-        <location filename="../cert_man_dlg.cpp" line="3737"/>
-        <location filename="../cert_man_dlg.cpp" line="3922"/>
-        <location filename="../cert_man_dlg.cpp" line="3966"/>
-        <location filename="../cert_man_dlg.cpp" line="4434"/>
+        <location filename="../cert_man_dlg.cpp" line="3739"/>
+        <location filename="../cert_man_dlg.cpp" line="3924"/>
+        <location filename="../cert_man_dlg.cpp" line="3968"/>
+        <location filename="../cert_man_dlg.cpp" line="4436"/>
         <source>Find a certificate</source>
         <translation>Bitte Zertifikat auswählen</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="611"/>
-        <location filename="../cert_man_dlg.cpp" line="3756"/>
+        <location filename="../cert_man_dlg.cpp" line="3758"/>
         <source>Find a PFX</source>
         <translation>Bitte PFX-Datei auswählen</translation>
     </message>
@@ -6257,60 +6261,60 @@
         <translation type="vanished">Ursprünglichen Schlüssel durch den geänderten Schlüssel ersetzen?</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2432"/>
+        <location filename="../cert_man_dlg.cpp" line="2434"/>
         <source>Key change saved.</source>
         <translation>Schlüsseländerung wurde gespeichert</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2479"/>
-        <location filename="../cert_man_dlg.cpp" line="2494"/>
-        <location filename="../cert_man_dlg.cpp" line="2509"/>
-        <location filename="../cert_man_dlg.cpp" line="2537"/>
+        <location filename="../cert_man_dlg.cpp" line="2481"/>
+        <location filename="../cert_man_dlg.cpp" line="2496"/>
+        <location filename="../cert_man_dlg.cpp" line="2511"/>
+        <location filename="../cert_man_dlg.cpp" line="2539"/>
         <source>There is no selected item</source>
         <translation>Kein Element ausgewählt</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2525"/>
-        <location filename="../cert_man_dlg.cpp" line="2553"/>
-        <location filename="../cert_man_dlg.cpp" line="3103"/>
+        <location filename="../cert_man_dlg.cpp" line="2527"/>
+        <location filename="../cert_man_dlg.cpp" line="2555"/>
+        <location filename="../cert_man_dlg.cpp" line="3105"/>
         <source>This key does not support public key encryption</source>
         <translation>Dieser Schlüssel unterstützt keine Public-Key-Verschlüsselung</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2610"/>
+        <location filename="../cert_man_dlg.cpp" line="2612"/>
         <source>Please select a CA certificate [%1]</source>
         <translation>Bitte CA-Zertifikat auswählen [%1]</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2627"/>
+        <location filename="../cert_man_dlg.cpp" line="2629"/>
         <source>Please select a CRL [%1]</source>
         <translation>Bitte CRL auswählen [%1]</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3311"/>
+        <location filename="../cert_man_dlg.cpp" line="3313"/>
         <source>The Certificate saved to trustedCA folder</source>
         <translation>Wurde in der Liste vertrauenswürdiger CAs gespeichert.</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3315"/>
-        <location filename="../cert_man_dlg.cpp" line="3694"/>
+        <location filename="../cert_man_dlg.cpp" line="3317"/>
+        <location filename="../cert_man_dlg.cpp" line="3696"/>
         <source>The Certificate failed to save to trustedCA folder:%1</source>
         <translation>Speichern des Zertifikats in der Liste vertrauenswürdiger CAs fehlgeschlagen : %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3929"/>
-        <location filename="../cert_man_dlg.cpp" line="4084"/>
-        <location filename="../cert_man_dlg.cpp" line="4260"/>
-        <location filename="../cert_man_dlg.cpp" line="4276"/>
-        <location filename="../cert_man_dlg.cpp" line="4324"/>
-        <location filename="../cert_man_dlg.cpp" line="4384"/>
-        <location filename="../cert_man_dlg.cpp" line="4441"/>
+        <location filename="../cert_man_dlg.cpp" line="3931"/>
+        <location filename="../cert_man_dlg.cpp" line="4086"/>
+        <location filename="../cert_man_dlg.cpp" line="4262"/>
+        <location filename="../cert_man_dlg.cpp" line="4278"/>
+        <location filename="../cert_man_dlg.cpp" line="4326"/>
+        <location filename="../cert_man_dlg.cpp" line="4386"/>
+        <location filename="../cert_man_dlg.cpp" line="4443"/>
         <source>failed to read : %1</source>
         <translation>Lesen fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3871"/>
-        <location filename="../cert_man_dlg.cpp" line="3994"/>
+        <location filename="../cert_man_dlg.cpp" line="3873"/>
+        <location filename="../cert_man_dlg.cpp" line="3996"/>
         <source>failed to read encrypted private key: %1</source>
         <translation>Lesen des verschlüsselten privaten Schlüssels fehlgeschlagen: %1</translation>
     </message>
@@ -6328,117 +6332,117 @@
         <translation type="vanished">Derselbe Aussteller-DN ist bereits vorhanden. Überschreiben?</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2130"/>
-        <location filename="../cert_man_dlg.cpp" line="4335"/>
+        <location filename="../cert_man_dlg.cpp" line="2132"/>
+        <location filename="../cert_man_dlg.cpp" line="4337"/>
         <source>PrivateKey Information</source>
         <translation>Informationen zum privaten Schlüssel</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2172"/>
+        <location filename="../cert_man_dlg.cpp" line="2174"/>
         <source>The private key and certificate match</source>
         <translation>Privater Schlüssel und Zertifikat passen zusammen</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2176"/>
+        <location filename="../cert_man_dlg.cpp" line="2178"/>
         <source>The private key and certificate do not match</source>
         <translation>Privater Schlüssel und Zertifikat passen nicht zusammen</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2207"/>
+        <location filename="../cert_man_dlg.cpp" line="2209"/>
         <source>The file(%1) cannot be read.</source>
         <translation>Die Datei (%1) kann nicht gelesen werden.</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2236"/>
-        <location filename="../cert_man_dlg.cpp" line="4214"/>
+        <location filename="../cert_man_dlg.cpp" line="2238"/>
+        <location filename="../cert_man_dlg.cpp" line="4216"/>
         <source>The private key and certificate were saved successfully</source>
         <translation>Privater Schlüssel und Zertifikat wurden erfolgreich gespeichert</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2240"/>
-        <location filename="../cert_man_dlg.cpp" line="4218"/>
+        <location filename="../cert_man_dlg.cpp" line="2242"/>
+        <location filename="../cert_man_dlg.cpp" line="4220"/>
         <source>failed to write the private key and certificate: %1</source>
         <translation>Schreiben von privatem Schlüssel und Zertifikat fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2368"/>
+        <location filename="../cert_man_dlg.cpp" line="2370"/>
         <source>The private key password has been changed</source>
         <translation>Das Passwort des privaten Schlüssels wurde geändert</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2425"/>
+        <location filename="../cert_man_dlg.cpp" line="2427"/>
         <source>Replace the original key with the modified key?</source>
         <translation>Ursprünglichen Schlüssel durch den geänderten Schlüssel ersetzen?</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2718"/>
+        <location filename="../cert_man_dlg.cpp" line="2720"/>
         <source>This certificate is not a CA certificate</source>
         <translation>Dieses Zertifikat ist kein CA-Zertifikat</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3345"/>
+        <location filename="../cert_man_dlg.cpp" line="3347"/>
         <source>The trusted CA has been deleted</source>
         <translation>Vertrauenswürdige CA wurde gelöscht</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3651"/>
+        <location filename="../cert_man_dlg.cpp" line="3653"/>
         <source>Do you really want to retrieve the system trust list?</source>
         <translation>Systemliste vertrauenswürdiger Zertifikate wirklich importieren?</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3708"/>
+        <location filename="../cert_man_dlg.cpp" line="3710"/>
         <source>%1 certificate(s) added.</source>
         <translation>%1 Zertifikat(e) hinzugefügt</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3887"/>
-        <location filename="../cert_man_dlg.cpp" line="4010"/>
+        <location filename="../cert_man_dlg.cpp" line="3889"/>
+        <location filename="../cert_man_dlg.cpp" line="4012"/>
         <source>failed to read private key: %1</source>
         <translation>Lesen des privaten Schlüssels fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3895"/>
-        <location filename="../cert_man_dlg.cpp" line="4018"/>
+        <location filename="../cert_man_dlg.cpp" line="3897"/>
+        <location filename="../cert_man_dlg.cpp" line="4020"/>
         <source>failed to read certificate: %1</source>
         <translation>Lesen des Zertifikats fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="4028"/>
+        <location filename="../cert_man_dlg.cpp" line="4030"/>
         <source>failed to make PFX: %1</source>
         <translation>Erstellen der PFX fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="4037"/>
+        <location filename="../cert_man_dlg.cpp" line="4039"/>
         <source>failed to write pfx: %1</source>
         <translation>Schreiben der PFX-Datei fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="4041"/>
+        <location filename="../cert_man_dlg.cpp" line="4043"/>
         <source>PFX encrypted successfully (%1)</source>
         <translation>PFX erfolgreich verschlüsselt (%1)</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="4120"/>
+        <location filename="../cert_man_dlg.cpp" line="4122"/>
         <source>failed to write encrypted private key: %1</source>
         <translation>Schreiben des verschlüsselten privaten Schlüssels fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="4130"/>
+        <location filename="../cert_man_dlg.cpp" line="4132"/>
         <source>failed to write private key: %1</source>
         <translation>Schreiben des privaten Schlüssels fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="4139"/>
+        <location filename="../cert_man_dlg.cpp" line="4141"/>
         <source>failed to write certificate: %1</source>
         <translation>Schreiben der Zertifikatsdatei fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="4147"/>
+        <location filename="../cert_man_dlg.cpp" line="4149"/>
         <source>PFX decrypted successfully</source>
         <translation>PFX erfolgreich entschlüsselt</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="4189"/>
+        <location filename="../cert_man_dlg.cpp" line="4191"/>
         <source>failed to read PFX: %1</source>
         <translation>Lesen der PFX fehlgeschlagen: %1</translation>
     </message>
@@ -6447,31 +6451,31 @@
         <translation type="vanished">Schreiben von privatem Schlüssel und Zertifikat fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="4339"/>
-        <location filename="../cert_man_dlg.cpp" line="4412"/>
+        <location filename="../cert_man_dlg.cpp" line="4341"/>
+        <location filename="../cert_man_dlg.cpp" line="4414"/>
         <source>Only encrypted keys are supported.</source>
         <translation>Nur Verschlüsselungsschlüssel werden unterstützt</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="4400"/>
+        <location filename="../cert_man_dlg.cpp" line="4402"/>
         <source>failed to decode privateKeyInfo : %1</source>
         <translation>Dekodieren der Informationen zum privaten Schlüssel fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="4407"/>
+        <location filename="../cert_man_dlg.cpp" line="4409"/>
         <source>There is no random value</source>
         <translation>Kein Zufallswert vorhanden</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="4448"/>
+        <location filename="../cert_man_dlg.cpp" line="4450"/>
         <source>failed to get public key : %1</source>
         <translation>Abrufen des öffentlichen Schlüssels fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2757"/>
-        <location filename="../cert_man_dlg.cpp" line="2948"/>
-        <location filename="../cert_man_dlg.cpp" line="3170"/>
-        <location filename="../cert_man_dlg.cpp" line="3335"/>
+        <location filename="../cert_man_dlg.cpp" line="2759"/>
+        <location filename="../cert_man_dlg.cpp" line="2950"/>
+        <location filename="../cert_man_dlg.cpp" line="3172"/>
+        <location filename="../cert_man_dlg.cpp" line="3337"/>
         <source>Do you want to delete it?</source>
         <translation>Wirklich löschen?</translation>
     </message>
@@ -6480,7 +6484,7 @@
         <translation type="vanished">Die vertrauenswürdige CA wurde gelöscht</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3349"/>
+        <location filename="../cert_man_dlg.cpp" line="3351"/>
         <source>failed to delete Trust CA</source>
         <translation>Löschen der vertrauenswürdigen CA fehlgeschlagen</translation>
     </message>
@@ -9130,8 +9134,6 @@
         <location filename="../est_client_dlg.ui" line="103"/>
         <location filename="../est_client_dlg.ui" line="284"/>
         <location filename="../est_client_dlg.ui" line="297"/>
-        <location filename="../est_client_dlg.ui" line="518"/>
-        <location filename="../est_client_dlg.ui" line="638"/>
         <source>D</source>
         <translation>D</translation>
     </message>
@@ -9198,18 +9200,23 @@
         <translation>Passwort</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.ui" line="505"/>
+        <location filename="../est_client_dlg.ui" line="472"/>
         <source>Request</source>
         <translation>Anfrage</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.ui" line="525"/>
+        <location filename="../est_client_dlg.ui" line="645"/>
+        <source>Parse Enroll</source>
+        <translation>Enroll parsen</translation>
+    </message>
+    <message>
+        <location filename="../est_client_dlg.ui" line="459"/>
         <source>Send</source>
         <translation>Senden</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.ui" line="538"/>
-        <location filename="../est_client_dlg.ui" line="651"/>
+        <location filename="../est_client_dlg.ui" line="485"/>
+        <location filename="../est_client_dlg.ui" line="565"/>
         <source>C</source>
         <translation>C</translation>
     </message>
@@ -9219,7 +9226,7 @@
         <translation>Antwort</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.ui" line="585"/>
+        <location filename="../est_client_dlg.ui" line="625"/>
         <source>View Certificate</source>
         <translation>Zertifikat anzeigen</translation>
     </message>
@@ -9228,51 +9235,51 @@
         <translation type="vanished">Überprüfen</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.ui" line="722"/>
+        <location filename="../est_client_dlg.ui" line="703"/>
         <source>Clear All</source>
         <translation>Alles leeren</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.ui" line="729"/>
+        <location filename="../est_client_dlg.ui" line="710"/>
         <source>Close</source>
         <translation>Schließen</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="129"/>
-        <location filename="../est_client_dlg.cpp" line="132"/>
+        <location filename="../est_client_dlg.cpp" line="159"/>
+        <location filename="../est_client_dlg.cpp" line="162"/>
         <source>Select CertMan certificate</source>
         <translation>Zertifikat aus der Zertifikatsverwaltung auswählen</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="131"/>
+        <location filename="../est_client_dlg.cpp" line="161"/>
         <source>Select CertMan private key</source>
         <translation>Privaten Schlüssel aus der Zertifikatsverwaltung auswählen</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="133"/>
-        <location filename="../est_client_dlg.cpp" line="134"/>
+        <location filename="../est_client_dlg.cpp" line="163"/>
+        <location filename="../est_client_dlg.cpp" line="164"/>
         <source>String value</source>
         <translation>Zeichenwert</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="188"/>
+        <location filename="../est_client_dlg.cpp" line="218"/>
         <source>select a private key</source>
         <translation>Bitte privaten Schlüssel auswählen</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="196"/>
+        <location filename="../est_client_dlg.cpp" line="226"/>
         <source>failed to read a private key: %1</source>
         <translation>Lesen des privaten Schlüssels fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="206"/>
-        <location filename="../est_client_dlg.cpp" line="774"/>
-        <location filename="../est_client_dlg.cpp" line="871"/>
+        <location filename="../est_client_dlg.cpp" line="236"/>
+        <location filename="../est_client_dlg.cpp" line="772"/>
+        <location filename="../est_client_dlg.cpp" line="869"/>
         <source>Enter a password</source>
         <translation>Passwort muss eingegeben werden</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="215"/>
+        <location filename="../est_client_dlg.cpp" line="245"/>
         <source>failed to decrypt private key:%1</source>
         <translation>Entschlüsselung des privaten Schlüssels fehlgeschlagen: %1</translation>
     </message>
@@ -9281,98 +9288,102 @@
         <translation type="vanished">Nicht unterstützt</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="292"/>
+        <location filename="../est_client_dlg.cpp" line="322"/>
         <source>EST SimpleEnroll KeyPair</source>
         <translation>EST-Simple-Enroll-Schlüsselpaar</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="276"/>
-        <location filename="../est_client_dlg.cpp" line="418"/>
+        <location filename="../est_client_dlg.cpp" line="306"/>
+        <location filename="../est_client_dlg.cpp" line="453"/>
         <source>No request message is needed.</source>
         <translation>Keine Anfragenachricht erforderlich.</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="337"/>
-        <location filename="../est_client_dlg.cpp" line="524"/>
-        <location filename="../est_client_dlg.cpp" line="564"/>
-        <location filename="../est_client_dlg.cpp" line="585"/>
-        <location filename="../est_client_dlg.cpp" line="638"/>
+        <location filename="../est_client_dlg.cpp" line="131"/>
+        <source>failed to get certificate: %1</source>
+        <translation>Abrufen des Zertifikats fehlgeschlagen: %1</translation>
+    </message>
+    <message>
+        <location filename="../est_client_dlg.cpp" line="369"/>
+        <location filename="../est_client_dlg.cpp" line="559"/>
+        <location filename="../est_client_dlg.cpp" line="599"/>
+        <location filename="../est_client_dlg.cpp" line="620"/>
+        <location filename="../est_client_dlg.cpp" line="673"/>
         <source>Find a certificate</source>
         <translation>Bitte Zertifikat auswählen</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="350"/>
+        <location filename="../est_client_dlg.cpp" line="382"/>
         <source>Select a certificate</source>
         <translation>Bitte Zertifikat auswählen</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="408"/>
-        <location filename="../est_client_dlg.cpp" line="413"/>
+        <location filename="../est_client_dlg.cpp" line="443"/>
+        <location filename="../est_client_dlg.cpp" line="448"/>
         <source>This operation is not supported</source>
         <translation>Dieser Vorgang wird nicht unterstützt</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="426"/>
+        <location filename="../est_client_dlg.cpp" line="461"/>
         <source>Do you want to save the private key and certificate</source>
         <translation>Privaten Schlüssel und Zertifikat speichern?</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="446"/>
+        <location filename="../est_client_dlg.cpp" line="481"/>
         <source>The private key and certificate are saved successfully</source>
         <translation>Privater Schlüssel und Zertifikat wurden erfolgreich gespeichert</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="448"/>
+        <location filename="../est_client_dlg.cpp" line="483"/>
         <source>failed to save the private key and certificate</source>
         <translation>Speichern von privatem Schlüssel und Zertifikat fehlgeschlagen</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="498"/>
-        <location filename="../est_client_dlg.cpp" line="618"/>
+        <location filename="../est_client_dlg.cpp" line="533"/>
+        <location filename="../est_client_dlg.cpp" line="653"/>
         <source>Find a CA certificate</source>
         <translation>Bitte CA-Zertifikat auswählen</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="508"/>
-        <location filename="../est_client_dlg.cpp" line="533"/>
+        <location filename="../est_client_dlg.cpp" line="543"/>
+        <location filename="../est_client_dlg.cpp" line="568"/>
         <source>The certificate type is %1</source>
         <translation>Der Zertifikatstyp ist %1.</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="549"/>
+        <location filename="../est_client_dlg.cpp" line="584"/>
         <source>The private key type is %1</source>
         <translation>Der Typ des privaten Schlüssels ist %1</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="657"/>
+        <location filename="../est_client_dlg.cpp" line="692"/>
         <source>Find a private key</source>
         <translation>Bitte privaten Schlüssel auswählen</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="676"/>
         <source>No request available</source>
-        <translation>Keine Anfrage vorhanden</translation>
+        <translation type="vanished">Keine Anfrage vorhanden</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="696"/>
-        <location filename="../est_client_dlg.cpp" line="963"/>
+        <location filename="../est_client_dlg.cpp" line="122"/>
+        <location filename="../est_client_dlg.cpp" line="961"/>
         <source>There is no response</source>
         <translation>Keine Antwort</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="748"/>
-        <location filename="../est_client_dlg.cpp" line="844"/>
+        <location filename="../est_client_dlg.cpp" line="746"/>
+        <location filename="../est_client_dlg.cpp" line="842"/>
         <source>Enter EST URL</source>
         <translation>Bitte EST-URL eingeben</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="767"/>
-        <location filename="../est_client_dlg.cpp" line="864"/>
+        <location filename="../est_client_dlg.cpp" line="765"/>
+        <location filename="../est_client_dlg.cpp" line="862"/>
         <source>Enter a username</source>
         <translation>Bitte Benutzernamen eingeben</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="943"/>
+        <location filename="../est_client_dlg.cpp" line="941"/>
         <source>EST message sent</source>
         <translation>EST-Nachricht wurde gesendet</translation>
     </message>
@@ -11907,7 +11918,7 @@ Use %2</source>
     <message>
         <location filename="../key_agree_dlg.ui" line="77"/>
         <location filename="../key_agree_dlg.cpp" line="123"/>
-        <location filename="../key_agree_dlg.cpp" line="423"/>
+        <location filename="../key_agree_dlg.cpp" line="438"/>
         <source>A Calculate</source>
         <translation>Geheimwert A berechnen</translation>
     </message>
@@ -11986,7 +11997,7 @@ Use %2</source>
     </message>
     <message>
         <location filename="../key_agree_dlg.cpp" line="164"/>
-        <location filename="../key_agree_dlg.cpp" line="300"/>
+        <location filename="../key_agree_dlg.cpp" line="307"/>
         <source>Enter P value</source>
         <translation>Bitte P eingeben</translation>
     </message>
@@ -12002,15 +12013,15 @@ Use %2</source>
     </message>
     <message>
         <location filename="../key_agree_dlg.cpp" line="205"/>
-        <location filename="../key_agree_dlg.cpp" line="252"/>
-        <location filename="../key_agree_dlg.cpp" line="336"/>
-        <location filename="../key_agree_dlg.cpp" line="383"/>
+        <location filename="../key_agree_dlg.cpp" line="259"/>
+        <location filename="../key_agree_dlg.cpp" line="343"/>
+        <location filename="../key_agree_dlg.cpp" line="398"/>
         <source>failed to calculate Secret: %1</source>
         <translation>Berechnen des geheimen Schlüssels fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../key_agree_dlg.cpp" line="269"/>
-        <location filename="../key_agree_dlg.cpp" line="400"/>
+        <location filename="../key_agree_dlg.cpp" line="276"/>
+        <location filename="../key_agree_dlg.cpp" line="415"/>
         <source>Key has been generated</source>
         <translation>Schlüssel wurde erzeugt</translation>
     </message>
@@ -12019,53 +12030,59 @@ Use %2</source>
         <translation type="vanished">Berechnen des geheimen Schlüssels fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../key_agree_dlg.cpp" line="218"/>
+        <location filename="../key_agree_dlg.cpp" line="219"/>
         <source>Enter ECDH A Private Key</source>
         <translation>Bitte privaten Schlüssel von ECDH A eingeben</translation>
     </message>
     <message>
-        <location filename="../key_agree_dlg.cpp" line="225"/>
+        <location filename="../key_agree_dlg.cpp" line="226"/>
         <source>Enter ECDH B Public Key</source>
         <translation>Bitte öffentlichen Schlüssel von ECDH B eingeben</translation>
     </message>
     <message>
-        <location filename="../key_agree_dlg.cpp" line="307"/>
+        <location filename="../key_agree_dlg.cpp" line="239"/>
+        <location filename="../key_agree_dlg.cpp" line="378"/>
+        <source>Invalid ECDSA public key</source>
+        <translation>Ungültiger öffentlicher ECDSA-Schlüssel</translation>
+    </message>
+    <message>
+        <location filename="../key_agree_dlg.cpp" line="314"/>
         <source>Enter B Private Key</source>
         <translation>Bitte privaten Schlüssel B eingeben</translation>
     </message>
     <message>
-        <location filename="../key_agree_dlg.cpp" line="314"/>
+        <location filename="../key_agree_dlg.cpp" line="321"/>
         <source>Enter A Public Key</source>
         <translation>Bitte öffentlichen Schlüssel A eingeben</translation>
     </message>
     <message>
-        <location filename="../key_agree_dlg.cpp" line="349"/>
+        <location filename="../key_agree_dlg.cpp" line="358"/>
         <source>Enter ECDH B Private Key</source>
         <translation>Bitte privaten Schlüssel von ECDH B eingeben</translation>
     </message>
     <message>
-        <location filename="../key_agree_dlg.cpp" line="356"/>
+        <location filename="../key_agree_dlg.cpp" line="365"/>
         <source>Enter ECDH A Public Key</source>
         <translation>Bitte öffentlichen Schlüssel von ECDH A eingeben</translation>
     </message>
     <message>
-        <location filename="../key_agree_dlg.cpp" line="433"/>
-        <location filename="../key_agree_dlg.cpp" line="434"/>
-        <location filename="../key_agree_dlg.cpp" line="436"/>
-        <location filename="../key_agree_dlg.cpp" line="437"/>
-        <location filename="../key_agree_dlg.cpp" line="438"/>
-        <location filename="../key_agree_dlg.cpp" line="439"/>
-        <location filename="../key_agree_dlg.cpp" line="440"/>
-        <location filename="../key_agree_dlg.cpp" line="441"/>
-        <location filename="../key_agree_dlg.cpp" line="442"/>
-        <location filename="../key_agree_dlg.cpp" line="443"/>
+        <location filename="../key_agree_dlg.cpp" line="448"/>
+        <location filename="../key_agree_dlg.cpp" line="449"/>
+        <location filename="../key_agree_dlg.cpp" line="451"/>
+        <location filename="../key_agree_dlg.cpp" line="452"/>
+        <location filename="../key_agree_dlg.cpp" line="453"/>
+        <location filename="../key_agree_dlg.cpp" line="454"/>
+        <location filename="../key_agree_dlg.cpp" line="455"/>
+        <location filename="../key_agree_dlg.cpp" line="456"/>
+        <location filename="../key_agree_dlg.cpp" line="457"/>
+        <location filename="../key_agree_dlg.cpp" line="458"/>
         <source>Hex value</source>
         <translation>Hexadezimalwert</translation>
     </message>
     <message>
-        <location filename="../key_agree_dlg.cpp" line="555"/>
-        <location filename="../key_agree_dlg.cpp" line="660"/>
-        <location filename="../key_agree_dlg.cpp" line="717"/>
+        <location filename="../key_agree_dlg.cpp" line="570"/>
+        <location filename="../key_agree_dlg.cpp" line="675"/>
+        <location filename="../key_agree_dlg.cpp" line="732"/>
         <source>Parameter value is required</source>
         <translation>Ein Parameterwert ist erforderlich</translation>
     </message>
@@ -12074,67 +12091,67 @@ Use %2</source>
         <translation type="vanished">Dekodieren der DH-Parameter fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../key_agree_dlg.cpp" line="601"/>
+        <location filename="../key_agree_dlg.cpp" line="616"/>
         <source>failed to decode DH parameters: %1</source>
         <translation>Dekodieren der DH-Parameter fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../key_agree_dlg.cpp" line="848"/>
-        <location filename="../key_agree_dlg.cpp" line="873"/>
+        <location filename="../key_agree_dlg.cpp" line="863"/>
+        <location filename="../key_agree_dlg.cpp" line="888"/>
         <source>The public key is correct</source>
         <translation>Der öffentliche Schlüssel stimmt überein</translation>
     </message>
     <message>
-        <location filename="../key_agree_dlg.cpp" line="850"/>
-        <location filename="../key_agree_dlg.cpp" line="875"/>
+        <location filename="../key_agree_dlg.cpp" line="865"/>
+        <location filename="../key_agree_dlg.cpp" line="890"/>
         <source>The public key is incorrect</source>
         <translation>Der öffentliche Schlüssel stimmt nicht überein</translation>
     </message>
     <message>
-        <location filename="../key_agree_dlg.cpp" line="901"/>
-        <location filename="../key_agree_dlg.cpp" line="930"/>
+        <location filename="../key_agree_dlg.cpp" line="916"/>
+        <location filename="../key_agree_dlg.cpp" line="945"/>
         <source>The key pair is correct</source>
         <translation>Das Schlüsselpaar stimmt überein</translation>
     </message>
     <message>
-        <location filename="../key_agree_dlg.cpp" line="903"/>
-        <location filename="../key_agree_dlg.cpp" line="932"/>
+        <location filename="../key_agree_dlg.cpp" line="918"/>
+        <location filename="../key_agree_dlg.cpp" line="947"/>
         <source>The key pair is incorrect</source>
         <translation>Das Schlüsselpaar stimmt nicht überein</translation>
     </message>
     <message>
-        <location filename="../key_agree_dlg.cpp" line="968"/>
+        <location filename="../key_agree_dlg.cpp" line="983"/>
         <source>A private key value is required</source>
         <translation>Der Wert des privaten Schlüssels A ist erforderlich</translation>
     </message>
     <message>
-        <location filename="../key_agree_dlg.cpp" line="1012"/>
-        <location filename="../key_agree_dlg.cpp" line="1204"/>
+        <location filename="../key_agree_dlg.cpp" line="1027"/>
+        <location filename="../key_agree_dlg.cpp" line="1219"/>
         <source>Invalid PrivateKey Type: %1</source>
         <translation>Ungültiger Typ des privaten Schlüssels:%1</translation>
     </message>
     <message>
-        <location filename="../key_agree_dlg.cpp" line="1043"/>
-        <location filename="../key_agree_dlg.cpp" line="1236"/>
+        <location filename="../key_agree_dlg.cpp" line="1058"/>
+        <location filename="../key_agree_dlg.cpp" line="1251"/>
         <source>Select a certificate</source>
         <translation>Bitte Zertifikat auswählen</translation>
     </message>
     <message>
-        <location filename="../key_agree_dlg.cpp" line="1062"/>
-        <location filename="../key_agree_dlg.cpp" line="1113"/>
-        <location filename="../key_agree_dlg.cpp" line="1254"/>
-        <location filename="../key_agree_dlg.cpp" line="1306"/>
+        <location filename="../key_agree_dlg.cpp" line="1077"/>
+        <location filename="../key_agree_dlg.cpp" line="1128"/>
+        <location filename="../key_agree_dlg.cpp" line="1269"/>
+        <location filename="../key_agree_dlg.cpp" line="1321"/>
         <source>This key algorithm (%1) is not supported</source>
         <translation>Dieser Schlüsselalgorithmus (%1) wird nicht unterstützt</translation>
     </message>
     <message>
-        <location filename="../key_agree_dlg.cpp" line="1094"/>
-        <location filename="../key_agree_dlg.cpp" line="1286"/>
+        <location filename="../key_agree_dlg.cpp" line="1109"/>
+        <location filename="../key_agree_dlg.cpp" line="1301"/>
         <source>Select keypair</source>
         <translation>Bitte Schlüsselpaar auswählen</translation>
     </message>
     <message>
-        <location filename="../key_agree_dlg.cpp" line="1160"/>
+        <location filename="../key_agree_dlg.cpp" line="1175"/>
         <source>B private key value is required</source>
         <translation>Der Wert des privaten Schlüssels B ist erforderlich</translation>
     </message>
@@ -13705,7 +13722,7 @@ Use %2</source>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="419"/>
-        <location filename="../lcn_info_dlg.cpp" line="766"/>
+        <location filename="../lcn_info_dlg.cpp" line="788"/>
         <source>Get</source>
         <translation>Abrufen</translation>
     </message>
@@ -13752,17 +13769,17 @@ Use %2</source>
         <translation type="vanished">Bitte E-Mail-Adresse eingeben</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="555"/>
+        <location filename="../lcn_info_dlg.cpp" line="577"/>
         <source>Please enter a license key</source>
         <translation>Bitte Lizenzschlüssel eingeben</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="564"/>
+        <location filename="../lcn_info_dlg.cpp" line="586"/>
         <source>failed to get license %1 : %2</source>
         <translation>Abrufen der Lizenz fehlgeschlagen %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="700"/>
+        <location filename="../lcn_info_dlg.cpp" line="722"/>
         <source>failed to renew license %1 : %2</source>
         <translation>Erneuern der Lizenz fehlgeschlagen %1 : %2</translation>
     </message>
@@ -13794,44 +13811,44 @@ Use %2</source>
         <translation>Dies ist die %1-Edition</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="219"/>
+        <location filename="../lcn_info_dlg.cpp" line="225"/>
         <source>Notice: </source>
         <translation>Hinweis:</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="548"/>
+        <location filename="../lcn_info_dlg.cpp" line="570"/>
         <source>Please enter an email</source>
         <translation>Bitte E-Mail-Adresse eingeben</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="575"/>
+        <location filename="../lcn_info_dlg.cpp" line="597"/>
         <source>failed to parse license [%1]</source>
         <translation>Parsen der Lizenz fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="583"/>
+        <location filename="../lcn_info_dlg.cpp" line="605"/>
         <source>The license is not valid:%1</source>
         <translation>Die Lizenz ist ungültig: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="595"/>
-        <location filename="../lcn_info_dlg.cpp" line="711"/>
+        <location filename="../lcn_info_dlg.cpp" line="617"/>
+        <location filename="../lcn_info_dlg.cpp" line="733"/>
         <source>Your current license has a longer usage period.</source>
         <translation>Die aktuelle Lizenz hat eine längere Laufzeit.</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="613"/>
-        <location filename="../lcn_info_dlg.cpp" line="736"/>
+        <location filename="../lcn_info_dlg.cpp" line="635"/>
+        <location filename="../lcn_info_dlg.cpp" line="758"/>
         <source>The license changed. Restart now to apply it?</source>
         <translation>Die Lizenz wurde geändert. Jetzt neu starten, um sie zu übernehmen?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="634"/>
+        <location filename="../lcn_info_dlg.cpp" line="656"/>
         <source>An email address is required to issue a free license.</source>
         <translation>Für eine kostenlose Lizenz ist eine E-Mail-Adresse erforderlich</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="639"/>
+        <location filename="../lcn_info_dlg.cpp" line="661"/>
         <source>Would you like to request a free license?</source>
         <translation>Kostenlose Lizenz anfordern?</translation>
     </message>
@@ -13840,27 +13857,27 @@ Use %2</source>
         <translation type="vanished">Bitte E-Mail eingeben</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="646"/>
+        <location filename="../lcn_info_dlg.cpp" line="668"/>
         <source>failed to get free license %1 : %2</source>
         <translation>Abrufen der kostenlosen Lizenz fehlgeschlagen %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="659"/>
+        <location filename="../lcn_info_dlg.cpp" line="681"/>
         <source>A free license has been issued. Restart to apply it?</source>
         <translation>Die kostenlose Lizenz wurde ausgestellt. Jetzt neu starten?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="688"/>
+        <location filename="../lcn_info_dlg.cpp" line="710"/>
         <source>There is currently no license.</source>
         <translation>Derzeit ist keine Lizenz vorhanden</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="762"/>
+        <location filename="../lcn_info_dlg.cpp" line="784"/>
         <source>Find</source>
         <translation>Durchsuchen</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="724"/>
+        <location filename="../lcn_info_dlg.cpp" line="746"/>
         <source>License is invalid : %1</source>
         <translation>Die Lizenz ist ungültig: %1</translation>
     </message>
@@ -13869,19 +13886,19 @@ Use %2</source>
         <translation type="vanished">Dieses %1 ist eine nicht lizenzierte Version</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="745"/>
+        <location filename="../lcn_info_dlg.cpp" line="767"/>
         <source>Are you sure you want to remove invalid license information?</source>
         <translation>Ungültige Lizenz entfernen?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="752"/>
+        <location filename="../lcn_info_dlg.cpp" line="774"/>
         <source>Remove invalid license settings</source>
         <translation>Ungültige Lizenzeinstellungen entfernen</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="449"/>
-        <location filename="../lcn_info_dlg.cpp" line="539"/>
-        <location filename="../lcn_info_dlg.cpp" line="680"/>
+        <location filename="../lcn_info_dlg.cpp" line="467"/>
+        <location filename="../lcn_info_dlg.cpp" line="561"/>
+        <location filename="../lcn_info_dlg.cpp" line="702"/>
         <source>This service is not yet supported.</source>
         <translation>Dieser Dienst wird noch nicht unterstützt</translation>
     </message>
@@ -14806,22 +14823,22 @@ Use %2</source>
         <translation type="vanished">Diese Datei ist ein öffentlicher Schlüssel. Als öffentlichen Schlüssel öffnen?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1975"/>
-        <location filename="../mainwindow.cpp" line="2022"/>
-        <location filename="../mainwindow.cpp" line="2052"/>
+        <location filename="../mainwindow.cpp" line="1976"/>
+        <location filename="../mainwindow.cpp" line="2024"/>
+        <location filename="../mainwindow.cpp" line="2054"/>
         <source>Do you want to change the original key to the changed key?</source>
         <translation>Ursprünglichen Schlüssel durch den geänderten Schlüssel ersetzen?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1949"/>
-        <location filename="../mainwindow.cpp" line="1979"/>
-        <location filename="../mainwindow.cpp" line="2026"/>
-        <location filename="../mainwindow.cpp" line="2056"/>
+        <location filename="../mainwindow.cpp" line="1950"/>
+        <location filename="../mainwindow.cpp" line="1980"/>
+        <location filename="../mainwindow.cpp" line="2028"/>
+        <location filename="../mainwindow.cpp" line="2058"/>
         <source>Key change saved.</source>
         <translation>Schlüsseländerung wurde gespeichert</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1959"/>
+        <location filename="../mainwindow.cpp" line="1960"/>
         <source>Invalid Private Key</source>
         <translation>Ungültiger privater Schlüssel</translation>
     </message>
@@ -14830,21 +14847,21 @@ Use %2</source>
         <translation type="vanished">Diese Datei ist ein privater Schlüssel. Als privaten Schlüssel öffnen?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2036"/>
+        <location filename="../mainwindow.cpp" line="2038"/>
         <source>Invalid Public Key</source>
-        <translation>Ungültiger privater Schlüssel</translation>
+        <translation>Ungültiger öffentlicher Schlüssel</translation>
     </message>
     <message>
         <source>This CMS type is not supported.</source>
         <translation type="vanished">Dieser CMS-Typ wird nicht unterstützt</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3075"/>
+        <location filename="../mainwindow.cpp" line="3089"/>
         <source>The current data has been changed. Do you want to save the changed data?</source>
         <translation>Die aktuellen Daten wurden geändert. Geänderte Daten speichern?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4135"/>
+        <location filename="../mainwindow.cpp" line="4149"/>
         <source>Would you like to change to the initial toolbar view?</source>
         <translation>Symbolleisten auf den Ausgangszustand zurücksetzen?</translation>
     </message>
@@ -14853,14 +14870,14 @@ Use %2</source>
         <translation type="vanished">Die Symbolleisteneinstellungen wurden geändert. Jetzt neu starten?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4180"/>
-        <location filename="../mainwindow.cpp" line="4237"/>
+        <location filename="../mainwindow.cpp" line="4194"/>
+        <location filename="../mainwindow.cpp" line="4251"/>
         <source>Saved to file [%1]</source>
         <translation>In Datei gespeichert [%1]</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4184"/>
-        <location filename="../mainwindow.cpp" line="4241"/>
+        <location filename="../mainwindow.cpp" line="4198"/>
+        <location filename="../mainwindow.cpp" line="4255"/>
         <source>failed to save file: %1</source>
         <translation>Speichern der Datei fehlgeschlagen: %1</translation>
     </message>
@@ -14869,17 +14886,17 @@ Use %2</source>
         <translation type="vanished">Datei (%1) überschreiben?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4259"/>
+        <location filename="../mainwindow.cpp" line="4273"/>
         <source>Start logging</source>
         <translation>Protokollierung gestartet</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4266"/>
+        <location filename="../mainwindow.cpp" line="4280"/>
         <source>Stop logging</source>
         <translation>Protokollierung angehalten</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4363"/>
+        <location filename="../mainwindow.cpp" line="4377"/>
         <source>The data is not TTLV format</source>
         <translation>Diese Daten haben nicht das TTLV-Format</translation>
     </message>
@@ -14963,17 +14980,17 @@ Use %2</source>
         <translation type="vanished">Dieses BER hat das TTLV-Format. Im TTLV-Format öffnen?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2238"/>
+        <location filename="../mainwindow.cpp" line="2240"/>
         <source>TTLV decoding requires a license.</source>
         <translation>Für die TTLV-Dekodierung ist eine Lizenz erforderlich</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2245"/>
+        <location filename="../mainwindow.cpp" line="2247"/>
         <source>The data is not BER format</source>
         <translation>Diese Daten haben ein ungültiges BER-Format</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3019"/>
+        <location filename="../mainwindow.cpp" line="3030"/>
         <source>Certificate Management</source>
         <translation>Zertifikatsverwaltung</translation>
     </message>
@@ -15216,42 +15233,42 @@ Use %2</source>
         <translation>Ungültige CSR-Datei</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1931"/>
+        <location filename="../mainwindow.cpp" line="1932"/>
         <source>This file is a Public Key. Open it as Public Key?</source>
         <translation>Diese Datei ist ein öffentlicher Schlüssel. Als öffentlichen Schlüssel öffnen?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1945"/>
+        <location filename="../mainwindow.cpp" line="1946"/>
         <source>Replace the original key with the modified key?</source>
         <translation>Ursprünglichen Schlüssel durch den geänderten Schlüssel ersetzen?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2008"/>
+        <location filename="../mainwindow.cpp" line="2010"/>
         <source>This file is a Private Key. Open it as Private Key?</source>
         <translation>Diese Datei ist ein privater Schlüssel. Als privaten Schlüssel öffnen?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2083"/>
+        <location filename="../mainwindow.cpp" line="2085"/>
         <source>This message is not CMS</source>
         <translation>Keine CMS-Nachricht</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2229"/>
+        <location filename="../mainwindow.cpp" line="2231"/>
         <source>This data is in TTLV format. Open it as TTLV?</source>
         <translation>Diese Daten liegen im TTLV-Format vor. Als TTLV öffnen?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3087"/>
+        <location filename="../mainwindow.cpp" line="3101"/>
         <source>Copy</source>
         <translation>Kopieren</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3090"/>
+        <location filename="../mainwindow.cpp" line="3104"/>
         <source>Select All</source>
         <translation>Alles auswählen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3093"/>
+        <location filename="../mainwindow.cpp" line="3107"/>
         <source>Unselect All</source>
         <translation>Auswahl aufheben</translation>
     </message>
@@ -15260,9 +15277,9 @@ Use %2</source>
         <translation type="vanished">Die Lizenz wurde geändert. Jetzt neu starten, um sie zu übernehmen?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4318"/>
-        <location filename="../mainwindow.cpp" line="4343"/>
+        <location filename="../mainwindow.cpp" line="4332"/>
         <location filename="../mainwindow.cpp" line="4357"/>
+        <location filename="../mainwindow.cpp" line="4371"/>
         <source>There is no data</source>
         <translation>Keine Daten vorhanden</translation>
     </message>
@@ -15362,17 +15379,17 @@ Use %2</source>
         <translation>Fehler oder Problem melden</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4147"/>
+        <location filename="../mainwindow.cpp" line="4161"/>
         <source>Toolbar settings changed. Restart now to apply it?</source>
         <translation>Die Symbolleisteneinstellungen wurden geändert. Jetzt neu starten, um sie zu übernehmen?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4212"/>
+        <location filename="../mainwindow.cpp" line="4226"/>
         <source>Do you want to overwrite %1?</source>
         <translation>Möchten Sie %1 überschreiben?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4396"/>
+        <location filename="../mainwindow.cpp" line="4410"/>
         <source>Print Document</source>
         <translation>Dokument drucken</translation>
     </message>
@@ -17317,17 +17334,17 @@ Use %2</source>
         <translation type="vanished">OID-Informationen</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.ui" line="278"/>
+        <location filename="../oid_info_dlg.ui" line="281"/>
         <source>OID</source>
         <translation>OID</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.ui" line="164"/>
+        <location filename="../oid_info_dlg.ui" line="167"/>
         <source>Nid</source>
         <translation>Nid</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.ui" line="103"/>
+        <location filename="../oid_info_dlg.ui" line="106"/>
         <source>OID Value Hex</source>
         <translation>OID-Wert hexadezimal</translation>
     </message>
@@ -17336,29 +17353,29 @@ Use %2</source>
         <translation type="vanished">Ergebnis leeren</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.ui" line="484"/>
+        <location filename="../oid_info_dlg.ui" line="487"/>
         <source>Close</source>
         <translation>Schließen</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.ui" line="464"/>
+        <location filename="../oid_info_dlg.ui" line="467"/>
         <source>Create</source>
         <translation>Erzeugen</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.ui" line="157"/>
+        <location filename="../oid_info_dlg.ui" line="160"/>
         <location filename="../oid_info_dlg.cpp" line="65"/>
         <source>Long Name</source>
         <translation>Langer Name</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.ui" line="265"/>
+        <location filename="../oid_info_dlg.ui" line="268"/>
         <location filename="../oid_info_dlg.cpp" line="64"/>
         <source>Short Name</source>
         <translation>Kurzer Name</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.ui" line="457"/>
+        <location filename="../oid_info_dlg.ui" line="460"/>
         <source>Clear</source>
         <translation>Leeren</translation>
     </message>
@@ -17373,7 +17390,7 @@ Use %2</source>
         <translation>OID-Informationen</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.ui" line="379"/>
+        <location filename="../oid_info_dlg.ui" line="382"/>
         <source>OID Hex</source>
         <translation>OID hexadezimal</translation>
     </message>
@@ -17884,39 +17901,39 @@ Use %2</source>
     </message>
     <message>
         <location filename="../pdf_signer_dlg.cpp" line="918"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1564"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1851"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2000"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2085"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2172"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2222"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2263"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2717"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2772"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2848"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2923"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3151"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3388"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3436"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1568"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1858"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2007"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2092"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2179"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2229"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2270"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2724"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2779"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2855"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2930"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3158"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3395"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3443"/>
         <source>find a source pdf</source>
         <translation>Bitte Quell-PDF auswählen</translation>
     </message>
     <message>
         <location filename="../pdf_signer_dlg.cpp" line="926"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1572"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1859"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2008"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2093"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2180"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2230"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2271"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2725"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2780"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2856"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2931"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3166"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3396"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3444"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1576"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1866"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2015"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2100"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2187"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2237"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2278"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2732"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2787"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2863"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2938"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3173"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3403"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3451"/>
         <source>There is no file</source>
         <translation>Keine Datei vorhanden</translation>
     </message>
@@ -17971,140 +17988,145 @@ Use %2</source>
         <translation>Erstellungszeitpunkt</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1359"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1362"/>
         <source>TSP ByteRange</source>
         <translation>TSP-Bereich</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1370"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1373"/>
         <source>DocTSP Hash</source>
         <translation>Zeitstempel-Hash</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1388"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1391"/>
         <source>PDF Type</source>
         <translation>PDF-Typ</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1397"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1400"/>
         <source>PDF information import complete</source>
         <translation>PDF-Informationen erfolgreich abgerufen</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1415"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1418"/>
         <source>Select the certificate for which to build a path tree.</source>
         <translation>Bitte Zertifikat auswählen, für das der Pfadbaum erstellt werden soll.</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1600"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2050"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2116"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2448"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2521"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2667"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1604"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2057"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2123"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2455"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2528"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2674"/>
         <source>The target file already exists. Do you want to continue?</source>
         <translation>Die Zieldatei ist bereits vorhanden. Fortfahren?</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1622"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2016"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2101"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1626"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2023"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2108"/>
         <source>Enter a password</source>
         <translation>Passwort muss eingegeben werden</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1635"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1871"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2943"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3178"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1639"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1878"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2950"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3185"/>
         <source>Invalid PDF file: %1</source>
         <translation>Ungültige PDF-Datei: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1642"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1646"/>
         <source>This PDF is already signed</source>
         <translation>Diese PDF ist bereits signiert</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1671"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1675"/>
         <source>failed to make unsigned: %1</source>
         <translation>Erstellen von Unsigned fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1678"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1905"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2980"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3215"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1682"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1912"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2987"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3222"/>
         <source>failed to get byte range: %1</source>
         <translation>Abrufen des Bytebereichs fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1685"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1689"/>
         <source>failed to apply byte range: %1</source>
         <translation>Anwenden des Bytebereichs fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1698"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1930"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3047"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3278"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1702"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1937"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3054"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3285"/>
         <source>failed to get body: %1</source>
         <translation>Abrufen des Body fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1720"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1724"/>
         <source>failed to make signed with TSP: %1</source>
         <translation>Erstellen von TSP und Signed fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1737"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1741"/>
         <source>failed to apply CMS: %1</source>
         <translation>Anwenden des CMS fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1744"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1748"/>
         <source>failed to write file: %1</source>
         <translation>Schreiben der Datei fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1759"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1763"/>
         <source>failed to append DSS VRI: %1</source>
         <translation>Hinzufügen der DSS-VRI fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1768"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1772"/>
         <source>failed to append DSS: %1</source>
         <translation>Hinzufügen des DSS fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1789"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2692"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1793"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2699"/>
         <source>failed to append DocTSP: %1</source>
         <translation>Hinzufügen des Dokumentzeitstempels fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1805"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1810"/>
         <source>PDF signing was successful</source>
         <translation>PDF erfolgreich signiert</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1878"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2950"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3185"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1812"/>
+        <source>failed to generate PDF sign</source>
+        <translation>Erzeugen der PDF-Signatur fehlgeschlagen</translation>
+    </message>
+    <message>
+        <location filename="../pdf_signer_dlg.cpp" line="1885"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2957"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3192"/>
         <source>This PDF is not signed</source>
         <translation>Diese PDF ist nicht signiert</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1888"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2960"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3195"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1895"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2967"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3202"/>
         <source>failed to get the public key: %1</source>
         <translation>Abrufen des öffentlichen Schlüssels fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1921"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2996"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3231"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1928"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3003"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3238"/>
         <source>failed to get CMS: %1</source>
         <translation>Abrufen des CMS fehlgeschlagen: %1</translation>
     </message>
@@ -18113,54 +18135,54 @@ Use %2</source>
         <translation type="vanished">Überprüfung erfolgreich</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1957"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3088"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3357"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1964"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3095"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3364"/>
         <source>failed to verify CMS: %1(%2)</source>
         <translation>CMS-Überprüfung fehlgeschlagen: %1(%2)</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2030"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2037"/>
         <source>The PDF is already encrypted</source>
         <translation>Die PDF ist bereits verschlüsselt</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2036"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2043"/>
         <source>This PDF is signed. Encrypting it will invalidate the signature. Would you like to continue?</source>
         <translation>Diese PDF ist signiert. Durch die Verschlüsselung wird die Signatur ungültig. Möchten Sie fortfahren?</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2133"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2140"/>
         <source>The PDF is not encrypted</source>
         <translation>Die PDF ist nicht verschlüsselt</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2433"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2506"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2652"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2440"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2513"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2659"/>
         <source>Select a PDF file</source>
         <translation>Bitte PDF-Datei auswählen</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2685"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2692"/>
         <source>DocTSP appended successfully</source>
         <translation>DocTSP erfolgreich angehängt</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2805"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3030"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3263"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2812"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3037"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3270"/>
         <source>failed to get TST information: %1</source>
         <translation>Abrufen der TST-Informationen fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2819"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2826"/>
         <source>failed to verify DocTimeStamp: %1(%2)</source>
         <translation>Überprüfung des Dokumentzeitstempels fehlgeschlagen: %1(%2)</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2024"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2127"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2031"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2134"/>
         <source> failed to get PDF information: %1</source>
         <translation>Abrufen der PDF-Informationen fehlgeschlagen: %1</translation>
     </message>
@@ -18173,12 +18195,12 @@ Use %2</source>
         <translation type="vanished">Es ist eine elektronische Signatur vorhanden. Durch die Verschlüsselung wird der Signaturwert ungültig. Fortfahren?</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2064"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2071"/>
         <source>PDF encryption successful</source>
         <translation>PDF erfolgreich verschlüsselt</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2068"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2075"/>
         <source>PDF encryption failed: %1</source>
         <translation>PDF-Verschlüsselung fehlgeschlagen: %1</translation>
     </message>
@@ -18187,58 +18209,58 @@ Use %2</source>
         <translation type="vanished">Nicht verschlüsselt</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2139"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2146"/>
         <source>This PDF is signed. Decrypting it will invalidate the signature. Would you like to continue?</source>
         <translation>Es ist eine elektronische Signatur vorhanden. Durch die Entschlüsselung wird der Signaturwert ungültig. Fortfahren?</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2149"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2156"/>
         <source>PDF decryption successful</source>
         <translation>PDF erfolgreich entschlüsselt</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2153"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2160"/>
         <source>PDF decryption failed: %1</source>
         <translation>PDF-Entschlüsselung fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2191"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2241"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2282"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2198"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2248"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2289"/>
         <source>Failed to retrieve CMS information: %1</source>
         <translation>Abrufen der CMS-Informationen fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2198"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2205"/>
         <source>failed to get CMS signer: %1</source>
         <translation>Abrufen des CMS-Unterzeichners fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2461"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2534"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2468"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2541"/>
         <source>The DSS value already exists.</source>
         <translation>Der DSS-Wert ist bereits vorhanden</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2469"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2541"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2476"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2548"/>
         <source>failed to get the certificate: %1</source>
         <translation>Abrufen des Zertifikats fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2477"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2561"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2484"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2568"/>
         <source>DSS added successfully</source>
         <translation>DSS-Wert erfolgreich hinzugefügt</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2481"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2565"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2488"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2572"/>
         <source>failed to add DSS: %1</source>
         <translation>Hinzufügen des DSS fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2552"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2559"/>
         <source>failed to get the CMS contents: %1</source>
         <translation>Abrufen des CMS-Inhalts fehlgeschlagen: %1</translation>
     </message>
@@ -18247,9 +18269,9 @@ Use %2</source>
         <translation type="vanished">Dokumentzeitstempel erfolgreich hinzugefügt</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2736"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2791"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2867"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2743"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2798"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2874"/>
         <source>failed to get DocTimeStamp: %1</source>
         <translation>Abrufen des Dokumentzeitstempels fehlgeschlagen: %1</translation>
     </message>
@@ -18258,73 +18280,73 @@ Use %2</source>
         <translation type="vanished">Dokumentzeitstempel erfolgreich überprüft</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2798"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2874"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3021"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3256"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2805"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2881"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3028"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3263"/>
         <source>failed to get TST: %1</source>
         <translation>Abrufen des TST fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1713"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3005"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3240"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1717"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3012"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3247"/>
         <source>failed to get TSP: %1</source>
         <translation>Abrufen des TSP fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1955"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3084"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3355"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1962"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3091"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3362"/>
         <source>Verification succeeded</source>
         <translation>Überprüfung erfolgreich</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2815"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2822"/>
         <source>DocTimeStamp Verification succeeded</source>
         <translation>DocTimeStamp-Überprüfung erfolgreich</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3014"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3249"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3021"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3256"/>
         <source>failed to verify TSP: %1(%2)</source>
         <translation>TSP-Überprüfung fehlgeschlagen: %1(%2)</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3039"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3271"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3046"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3278"/>
         <source>There is no TSP</source>
         <translation>Kein TSP vorhanden</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3057"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3288"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3064"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3295"/>
         <source>failed to get DSS: %1</source>
         <translation>Abrufen des DSS fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3067"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3340"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3074"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3347"/>
         <source>There is no signer certificate.</source>
         <translation>Kein Unterzeichnerzertifikat vorhanden.</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3158"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3165"/>
         <source>Enter a VRI</source>
         <translation>Bitte VRI eingeben</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3306"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3313"/>
         <source>There is no corresponding VRI value.</source>
         <translation>Kein passender VRI-Wert vorhanden</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3407"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3414"/>
         <source>Failed to retrieve range: %1</source>
         <translation>Abrufen des Bereichs fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3455"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3462"/>
         <source>Failed to retrieve DocTimeStamp range: %1</source>
         <translation>Abrufen des Dokumentzeitstempelbereichs fehlgeschlagen: %1</translation>
     </message>
@@ -18935,7 +18957,7 @@ Only RSA is supported.</source>
     <message>
         <location filename="../pri_key_info_dlg.ui" line="14"/>
         <location filename="../pri_key_info_dlg.ui" line="77"/>
-        <location filename="../pri_key_info_dlg.cpp" line="931"/>
+        <location filename="../pri_key_info_dlg.cpp" line="937"/>
         <source>Private Key Information</source>
         <translation>Informationen zum privaten Schlüssel</translation>
     </message>
@@ -19119,60 +19141,60 @@ Only RSA is supported.</source>
         <translation>Schließen</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="565"/>
-        <location filename="../pri_key_info_dlg.cpp" line="589"/>
-        <location filename="../pri_key_info_dlg.cpp" line="616"/>
-        <location filename="../pri_key_info_dlg.cpp" line="640"/>
+        <location filename="../pri_key_info_dlg.cpp" line="571"/>
+        <location filename="../pri_key_info_dlg.cpp" line="595"/>
+        <location filename="../pri_key_info_dlg.cpp" line="622"/>
+        <location filename="../pri_key_info_dlg.cpp" line="646"/>
         <source>Not available in edit mode</source>
         <translation>Im Bearbeitungsmodus nicht verfügbar</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="574"/>
+        <location filename="../pri_key_info_dlg.cpp" line="580"/>
         <source>Private Key</source>
         <translation>Privater Schlüssel</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="581"/>
+        <location filename="../pri_key_info_dlg.cpp" line="587"/>
         <source>Public Key</source>
         <translation>Öffentlicher Schlüssel</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="607"/>
+        <location filename="../pri_key_info_dlg.cpp" line="613"/>
         <source>PublicKey is valid</source>
         <translation>Gültiger öffentlicher Schlüssel</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="609"/>
+        <location filename="../pri_key_info_dlg.cpp" line="615"/>
         <source>PublicKey is invalid</source>
         <translation>Kein gültiger öffentlicher Schlüssel</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="781"/>
+        <location filename="../pri_key_info_dlg.cpp" line="787"/>
         <source>Key value changed successfully</source>
         <translation>Schlüsselwert erfolgreich geändert</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="799"/>
+        <location filename="../pri_key_info_dlg.cpp" line="805"/>
         <source>failed to apply change: %1</source>
         <translation>Übernehmen der Änderungen fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="655"/>
+        <location filename="../pri_key_info_dlg.cpp" line="661"/>
         <source>The key pair matches</source>
         <translation>Das Schlüsselpaar stimmt überein</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="657"/>
+        <location filename="../pri_key_info_dlg.cpp" line="663"/>
         <source>The key pair does not match</source>
         <translation>Das Schlüsselpaar stimmt nicht überein</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="667"/>
+        <location filename="../pri_key_info_dlg.cpp" line="673"/>
         <source>Do you want to save the key value?</source>
         <translation>Schlüsselwert wirklich speichern?</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="775"/>
+        <location filename="../pri_key_info_dlg.cpp" line="781"/>
         <source>Invalid keytype [%1]</source>
         <translation>Ungültiger Schlüsseltyp [%1]</translation>
     </message>
@@ -19185,22 +19207,22 @@ Only RSA is supported.</source>
         <translation type="vanished">Übernehmen der Änderungen fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="899"/>
+        <location filename="../pri_key_info_dlg.cpp" line="905"/>
         <source>Would you like to revert to the state before editing?</source>
         <translation>Zum Zustand vor der Bearbeitung zurückkehren?</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="988"/>
+        <location filename="../pri_key_info_dlg.cpp" line="994"/>
         <source>Private key algorithm(%1) not supported</source>
         <translation>Nicht unterstützter Algorithmus für private Schlüssel (%1)</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="998"/>
+        <location filename="../pri_key_info_dlg.cpp" line="1004"/>
         <source>Public Key Information</source>
         <translation>Informationen zum öffentlichen Schlüssel</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="1050"/>
+        <location filename="../pri_key_info_dlg.cpp" line="1056"/>
         <source>Public key algorithm(%1) not supported</source>
         <translation>Nicht unterstützter Algorithmus für öffentliche Schlüssel (%1)</translation>
     </message>
@@ -20220,7 +20242,7 @@ Only RSA is supported.</source>
     </message>
     <message>
         <location filename="../scep_client_dlg.cpp" line="540"/>
-        <location filename="../scep_client_dlg.cpp" line="1204"/>
+        <location filename="../scep_client_dlg.cpp" line="1207"/>
         <source>No request available</source>
         <translation>Keine Anfrage vorhanden</translation>
     </message>
@@ -20244,7 +20266,7 @@ Only RSA is supported.</source>
         <translation>Erstellen der Anfrage fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../scep_client_dlg.cpp" line="1119"/>
+        <location filename="../scep_client_dlg.cpp" line="1122"/>
         <source>failed to make GetCRL request: %1</source>
         <translation>Erstellen der GetCRL-Anfrage fehlgeschlagen: %1</translation>
     </message>
@@ -20253,7 +20275,7 @@ Only RSA is supported.</source>
         <translation type="vanished">Lesen der CRL-Informationen fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../scep_client_dlg.cpp" line="1234"/>
+        <location filename="../scep_client_dlg.cpp" line="1237"/>
         <source>SCEP message sent</source>
         <translation>SCEP-Nachricht wurde gesendet</translation>
     </message>
@@ -20276,7 +20298,7 @@ Only RSA is supported.</source>
         <location filename="../scep_client_dlg.cpp" line="674"/>
         <location filename="../scep_client_dlg.cpp" line="845"/>
         <location filename="../scep_client_dlg.cpp" line="1034"/>
-        <location filename="../scep_client_dlg.cpp" line="1198"/>
+        <location filename="../scep_client_dlg.cpp" line="1201"/>
         <source>Enter SCEP URL</source>
         <translation>Bitte SCEP-URL eingeben</translation>
     </message>
@@ -20341,7 +20363,7 @@ Only RSA is supported.</source>
     </message>
     <message>
         <location filename="../scep_client_dlg.cpp" line="560"/>
-        <location filename="../scep_client_dlg.cpp" line="1260"/>
+        <location filename="../scep_client_dlg.cpp" line="1263"/>
         <source>There is no response</source>
         <translation>Keine Antwort</translation>
     </message>
@@ -20779,7 +20801,7 @@ Only RSA is supported.</source>
         <translation type="vanished">Bitte URL eingeben</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="872"/>
+        <location filename="../ssl_check_dlg.cpp" line="873"/>
         <source>Invalid URL: %1</source>
         <translation>Ungültige URL: %1</translation>
     </message>
@@ -20788,7 +20810,7 @@ Only RSA is supported.</source>
         <translation type="vanished">Überprüfung erfolgreich: %1</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="893"/>
+        <location filename="../ssl_check_dlg.cpp" line="894"/>
         <source>Verify failed : %1(%2)</source>
         <translation>Überprüfung fehlgeschlagen: %1(%2)</translation>
     </message>
@@ -20797,29 +20819,29 @@ Only RSA is supported.</source>
         <translation type="vanished">Überprüfung fehlgeschlagen : %1</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="929"/>
-        <location filename="../ssl_check_dlg.cpp" line="957"/>
+        <location filename="../ssl_check_dlg.cpp" line="930"/>
+        <location filename="../ssl_check_dlg.cpp" line="958"/>
         <source>Invalid certificate : %1</source>
         <translation>Ungültige Zertifikatsdatei : %1</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="936"/>
+        <location filename="../ssl_check_dlg.cpp" line="937"/>
         <source>There is no root certificate in SSL. Would you like to retrieve the root certificate from certificate information?</source>
         <translation>Die SSL-Nachricht enthält kein Root-Zertifikat. Root-Zertifikat aus den Zertifikatsinformationen abrufen?</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="947"/>
+        <location filename="../ssl_check_dlg.cpp" line="948"/>
         <source>failed to get RootCA : %1</source>
         <translation>Abrufen der Root-CA fehlgeschlagen : %1</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="989"/>
-        <location filename="../ssl_check_dlg.cpp" line="1314"/>
+        <location filename="../ssl_check_dlg.cpp" line="990"/>
+        <location filename="../ssl_check_dlg.cpp" line="1315"/>
         <source>The file(%1) already exists</source>
         <translation>Die Datei (%1) ist bereits vorhanden</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1238"/>
+        <location filename="../ssl_check_dlg.cpp" line="1239"/>
         <source>Cert PVD</source>
         <translation>Zertifikatspfad validieren</translation>
     </message>
@@ -20836,70 +20858,70 @@ Only RSA is supported.</source>
         <translation type="vanished">Dieses Zertifikat ist kein Root-Zertifikat (DN: %1)</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="977"/>
+        <location filename="../ssl_check_dlg.cpp" line="978"/>
         <source>Would you like to add that root certificate to the trust list and verify it again?</source>
         <translation>Root-Zertifikat zur Vertrauensliste hinzufügen und erneut überprüfen?</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="996"/>
+        <location filename="../ssl_check_dlg.cpp" line="997"/>
         <source>The Certificate failed to save to trustedCA folder:%1</source>
         <translation>Speichern des Zertifikats in der Liste vertrauenswürdiger CAs fehlgeschlagen : %1</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1007"/>
-        <location filename="../ssl_check_dlg.cpp" line="1039"/>
+        <location filename="../ssl_check_dlg.cpp" line="1008"/>
+        <location filename="../ssl_check_dlg.cpp" line="1040"/>
         <source>Verify failed: %1(%2)</source>
         <translation>Überprüfung fehlgeschlagen: %1(%2)</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1117"/>
+        <location filename="../ssl_check_dlg.cpp" line="1118"/>
         <source>Trust RootCA List</source>
         <translation>Liste vertrauenswürdiger Root-CAs</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1155"/>
+        <location filename="../ssl_check_dlg.cpp" line="1156"/>
         <source>Verify</source>
         <translation>Überprüfen</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1156"/>
+        <location filename="../ssl_check_dlg.cpp" line="1157"/>
         <source>Delete</source>
         <translation>Löschen</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1157"/>
-        <location filename="../ssl_check_dlg.cpp" line="1235"/>
+        <location filename="../ssl_check_dlg.cpp" line="1158"/>
+        <location filename="../ssl_check_dlg.cpp" line="1236"/>
         <source>View Cert</source>
         <translation>Zertifikat anzeigen</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1158"/>
-        <location filename="../ssl_check_dlg.cpp" line="1236"/>
+        <location filename="../ssl_check_dlg.cpp" line="1159"/>
+        <location filename="../ssl_check_dlg.cpp" line="1237"/>
         <source>Decode Cert</source>
         <translation>Zertifikat dekodieren</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1237"/>
+        <location filename="../ssl_check_dlg.cpp" line="1238"/>
         <source>Save to trustedCA</source>
         <translation>In vertrauenswürdigen CAs speichern</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1295"/>
+        <location filename="../ssl_check_dlg.cpp" line="1296"/>
         <source>This certificate is not self-signed</source>
         <translation>Das Zertifikat ist nicht selbstsigniert</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1303"/>
+        <location filename="../ssl_check_dlg.cpp" line="1304"/>
         <source>failed to create folder: %1</source>
         <translation>Erstellen des Ordners fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1320"/>
+        <location filename="../ssl_check_dlg.cpp" line="1321"/>
         <source>The certificate has been saved to the trusted CA folder</source>
         <translation>Zertifikat wurde im Ordner für vertrauenswürdige CAs gespeichert</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1322"/>
+        <location filename="../ssl_check_dlg.cpp" line="1323"/>
         <source>Failed to save the certificate to the trusted CA folder: %1</source>
         <translation>Speichern des Zertifikats im Ordner für vertrauenswürdige CAs fehlgeschlagen: %1</translation>
     </message>
@@ -20913,19 +20935,19 @@ Only RSA is supported.</source>
         <translation>Bitte URL eingeben (z. B. https://www.google.com, www.naver.com)</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="854"/>
+        <location filename="../ssl_check_dlg.cpp" line="855"/>
         <source>Enter URL</source>
         <translation>Bitte URL eingeben</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="889"/>
-        <location filename="../ssl_check_dlg.cpp" line="1003"/>
-        <location filename="../ssl_check_dlg.cpp" line="1037"/>
+        <location filename="../ssl_check_dlg.cpp" line="890"/>
+        <location filename="../ssl_check_dlg.cpp" line="1004"/>
+        <location filename="../ssl_check_dlg.cpp" line="1038"/>
         <source>Verification succeeded: %1</source>
         <translation>Überprüfung erfolgreich: %1</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="968"/>
+        <location filename="../ssl_check_dlg.cpp" line="969"/>
         <source>This certificate is not a root certificate (DN: %1)</source>
         <translation>Dieses Zertifikat ist kein Stammzertifikat (DN: %1)</translation>
     </message>
@@ -20938,49 +20960,49 @@ Only RSA is supported.</source>
         <translation type="vanished">Speichern des Zertifikats in der Liste vertrauenswürdiger CAs fehlgeschlagen [%1]</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1398"/>
+        <location filename="../ssl_check_dlg.cpp" line="1399"/>
         <source>select a private key</source>
         <translation>Bitte privaten Schlüssel auswählen</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1406"/>
+        <location filename="../ssl_check_dlg.cpp" line="1407"/>
         <source>failed to read private key: %1</source>
         <translation>Lesen des privaten Schlüssels fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1416"/>
+        <location filename="../ssl_check_dlg.cpp" line="1417"/>
         <source>Enter a password</source>
         <translation>Passwort muss eingegeben werden</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1425"/>
+        <location filename="../ssl_check_dlg.cpp" line="1426"/>
         <source>failed to decrypt private key:%1</source>
         <translation>Entschlüsselung des privaten Schlüssels fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1479"/>
-        <location filename="../ssl_check_dlg.cpp" line="1554"/>
-        <location filename="../ssl_check_dlg.cpp" line="1629"/>
-        <location filename="../ssl_check_dlg.cpp" line="1689"/>
+        <location filename="../ssl_check_dlg.cpp" line="1480"/>
+        <location filename="../ssl_check_dlg.cpp" line="1555"/>
+        <location filename="../ssl_check_dlg.cpp" line="1630"/>
+        <location filename="../ssl_check_dlg.cpp" line="1690"/>
         <source>failed to read data</source>
         <translation>Lesen der Daten fehlgeschlagen</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1498"/>
-        <location filename="../ssl_check_dlg.cpp" line="1573"/>
-        <location filename="../ssl_check_dlg.cpp" line="1648"/>
+        <location filename="../ssl_check_dlg.cpp" line="1499"/>
+        <location filename="../ssl_check_dlg.cpp" line="1574"/>
+        <location filename="../ssl_check_dlg.cpp" line="1649"/>
         <source>Select a certificate</source>
         <translation>Bitte Zertifikat auswählen</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1508"/>
-        <location filename="../ssl_check_dlg.cpp" line="1583"/>
-        <location filename="../ssl_check_dlg.cpp" line="1658"/>
+        <location filename="../ssl_check_dlg.cpp" line="1509"/>
+        <location filename="../ssl_check_dlg.cpp" line="1584"/>
+        <location filename="../ssl_check_dlg.cpp" line="1659"/>
         <source>Certificate Type is %1</source>
         <translation>Der Zertifikatstyp ist %1</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1724"/>
+        <location filename="../ssl_check_dlg.cpp" line="1725"/>
         <source>KM Private Key Type is %1</source>
         <translation>Der Typ des privaten Schlüssels für KM ist %1</translation>
     </message>
@@ -21832,12 +21854,12 @@ Only RSA is supported.</source>
         <translation type="vanished">Die Sprache wurde geändert. Jetzt neu starten, um sie zu übernehmen?</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.cpp" line="133"/>
+        <location filename="../settings_dlg.cpp" line="150"/>
         <source>Language changed. Restart now to apply it?</source>
         <translation>Die Sprache wurde geändert. Jetzt neu starten, um sie zu übernehmen?</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.cpp" line="144"/>
+        <location filename="../settings_dlg.cpp" line="133"/>
         <source>This font(%1) is not available</source>
         <translation>Diese Schriftart (%1) ist nicht verfügbar</translation>
     </message>
@@ -21955,7 +21977,7 @@ Only RSA is supported.</source>
     </message>
     <message>
         <location filename="../sign_verify_dlg.ui" line="919"/>
-        <location filename="../sign_verify_dlg.cpp" line="1374"/>
+        <location filename="../sign_verify_dlg.cpp" line="1387"/>
         <source>Status</source>
         <translation>Status</translation>
     </message>
@@ -22014,7 +22036,7 @@ Only RSA is supported.</source>
     </message>
     <message>
         <location filename="../sign_verify_dlg.ui" line="32"/>
-        <location filename="../sign_verify_dlg.cpp" line="1509"/>
+        <location filename="../sign_verify_dlg.cpp" line="1522"/>
         <source>Use KeyPairMan key</source>
         <translation>KeyPairMan-Schlüssel verwenden</translation>
     </message>
@@ -22064,7 +22086,7 @@ Only RSA is supported.</source>
     <message>
         <location filename="../sign_verify_dlg.ui" line="1220"/>
         <location filename="../sign_verify_dlg.ui" line="1227"/>
-        <location filename="../sign_verify_dlg.cpp" line="1157"/>
+        <location filename="../sign_verify_dlg.cpp" line="1170"/>
         <source>Sign</source>
         <translation>Signatur</translation>
     </message>
@@ -22085,7 +22107,7 @@ Only RSA is supported.</source>
         <translation>Update</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1353"/>
+        <location filename="../sign_verify_dlg.cpp" line="1366"/>
         <source>Certificate</source>
         <translation>Zertifikat</translation>
     </message>
@@ -22127,7 +22149,7 @@ Only RSA is supported.</source>
     </message>
     <message>
         <location filename="../sign_verify_dlg.cpp" line="207"/>
-        <location filename="../sign_verify_dlg.cpp" line="1231"/>
+        <location filename="../sign_verify_dlg.cpp" line="1244"/>
         <source>select a private key</source>
         <translation>Bitte privaten Schlüssel auswählen</translation>
     </message>
@@ -22164,7 +22186,7 @@ Only RSA is supported.</source>
     <message>
         <location filename="../sign_verify_dlg.cpp" line="179"/>
         <location filename="../sign_verify_dlg.cpp" line="353"/>
-        <location filename="../sign_verify_dlg.cpp" line="1293"/>
+        <location filename="../sign_verify_dlg.cpp" line="1306"/>
         <source>Select a certificate</source>
         <translation>Bitte Zertifikat auswählen</translation>
     </message>
@@ -22196,18 +22218,18 @@ Only RSA is supported.</source>
         <translation>Bitte öffentlichen Schlüssel auswählen</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="447"/>
+        <location filename="../sign_verify_dlg.cpp" line="455"/>
         <source>%1 does not support this feature[Init-Update-Final]
 Use %2</source>
         <translation>%1 unterstützt das Verfahren [Init-Update-Final] nicht\nBitte %2 verwenden</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="635"/>
+        <location filename="../sign_verify_dlg.cpp" line="643"/>
         <source>Verification successful</source>
         <translation>Überprüfung erfolgreich</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="637"/>
+        <location filename="../sign_verify_dlg.cpp" line="645"/>
         <source>Verification failed [%1]</source>
         <translation>Überprüfung fehlgeschlagen [%1]</translation>
     </message>
@@ -22222,49 +22244,49 @@ Use %2</source>
         <translation>Lesen des Zertifikats oder öffentlichen Schlüssels fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="457"/>
-        <location filename="../sign_verify_dlg.cpp" line="737"/>
+        <location filename="../sign_verify_dlg.cpp" line="465"/>
+        <location filename="../sign_verify_dlg.cpp" line="745"/>
         <source>SM2 must use SM3 hash. Would you like to change the hash to SM3?</source>
         <translation>SM2 muss den SM3-Hash verwenden. Hash auf SM3 ändern?</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="467"/>
-        <location filename="../sign_verify_dlg.cpp" line="727"/>
+        <location filename="../sign_verify_dlg.cpp" line="475"/>
+        <location filename="../sign_verify_dlg.cpp" line="735"/>
         <source>Please specify a hash</source>
         <translation>Bitte Hash angeben</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="603"/>
+        <location filename="../sign_verify_dlg.cpp" line="611"/>
         <source>Signature creation successful</source>
         <translation>Signatur erfolgreich erzeugt</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="611"/>
+        <location filename="../sign_verify_dlg.cpp" line="619"/>
         <source>Signature generation failed: %1</source>
         <translation>Erzeugen der Signatur fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="809"/>
+        <location filename="../sign_verify_dlg.cpp" line="817"/>
         <source>Signature value creation succeeded</source>
         <translation>Signaturwert erfolgreich erzeugt</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="815"/>
+        <location filename="../sign_verify_dlg.cpp" line="823"/>
         <source>Failed to generate Signature value : %1</source>
         <translation>Erzeugen des Signaturwerts fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="875"/>
+        <location filename="../sign_verify_dlg.cpp" line="883"/>
         <source>Verification was successful</source>
         <translation>Überprüfung erfolgreich</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="881"/>
+        <location filename="../sign_verify_dlg.cpp" line="889"/>
         <source>Verification failed : %1</source>
         <translation>Überprüfung fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="912"/>
+        <location filename="../sign_verify_dlg.cpp" line="920"/>
         <source>Select a source file</source>
         <translation>Quelldatei auswählen</translation>
     </message>
@@ -22273,7 +22295,7 @@ Use %2</source>
         <translation type="vanished">Bitte Quelldatei auswählen</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="954"/>
+        <location filename="../sign_verify_dlg.cpp" line="962"/>
         <source>failed to read file: %1</source>
         <translation>Lesen der Datei fehlgeschlagen: %1</translation>
     </message>
@@ -22282,99 +22304,99 @@ Use %2</source>
         <translation type="vanished">Lesen der Datei fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1036"/>
+        <location filename="../sign_verify_dlg.cpp" line="1045"/>
         <source>Enter your data</source>
         <translation>Bitte Daten eingeben</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1047"/>
+        <location filename="../sign_verify_dlg.cpp" line="1056"/>
         <source>The input length(%1) and digest length(%2) do not match. Do you want to continue?</source>
         <translation>Die Eingabelänge (%1) stimmt nicht mit der Digest-Länge (%2) überein. Fortfahren?</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1061"/>
-        <location filename="../sign_verify_dlg.cpp" line="1099"/>
+        <location filename="../sign_verify_dlg.cpp" line="1070"/>
+        <location filename="../sign_verify_dlg.cpp" line="1112"/>
         <source>This key algorithm (%1) is not supported</source>
         <translation>Dieser Schlüsselalgorithmus (%1) wird nicht unterstützt</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1122"/>
+        <location filename="../sign_verify_dlg.cpp" line="1135"/>
         <source>VerifyDigest successful</source>
         <translation>VerifyDigest erfolgreich</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1124"/>
+        <location filename="../sign_verify_dlg.cpp" line="1137"/>
         <source>VerifyDigest failure</source>
         <translation>VerifyDigest fehlgeschlagen</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1155"/>
+        <location filename="../sign_verify_dlg.cpp" line="1168"/>
         <source>Asymmetric Signature</source>
         <translation>Asymmetrische Signatur</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1177"/>
+        <location filename="../sign_verify_dlg.cpp" line="1190"/>
         <source>Asymmetric Verification</source>
         <translation>Asymmetrische Überprüfung</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1507"/>
+        <location filename="../sign_verify_dlg.cpp" line="1520"/>
         <source>Use CertMan key</source>
         <translation>CertMan-Schlüssel verwenden</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1516"/>
+        <location filename="../sign_verify_dlg.cpp" line="1529"/>
         <source>Use file key</source>
         <translation>Schlüssel aus Datei verwenden</translation>
     </message>
     <message>
         <location filename="../sign_verify_dlg.cpp" line="322"/>
-        <location filename="../sign_verify_dlg.cpp" line="1257"/>
+        <location filename="../sign_verify_dlg.cpp" line="1270"/>
         <source>Select a certificate or public key</source>
         <translation>Bitte Zertifikat oder öffentlichen Schlüssel auswählen</translation>
     </message>
     <message>
         <location filename="../sign_verify_dlg.ui" line="1234"/>
-        <location filename="../sign_verify_dlg.cpp" line="1158"/>
+        <location filename="../sign_verify_dlg.cpp" line="1171"/>
         <source>SignDigest</source>
         <translation>SignDigest</translation>
     </message>
     <message>
         <location filename="../sign_verify_dlg.ui" line="1194"/>
-        <location filename="../sign_verify_dlg.cpp" line="1179"/>
+        <location filename="../sign_verify_dlg.cpp" line="1192"/>
         <source>Verify</source>
         <translation>Überprüfen</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1180"/>
+        <location filename="../sign_verify_dlg.cpp" line="1193"/>
         <source>VerifyDigest</source>
         <translation>VerifyDigest</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1240"/>
-        <location filename="../sign_verify_dlg.cpp" line="1265"/>
-        <location filename="../sign_verify_dlg.cpp" line="1302"/>
-        <location filename="../sign_verify_dlg.cpp" line="1346"/>
+        <location filename="../sign_verify_dlg.cpp" line="1253"/>
+        <location filename="../sign_verify_dlg.cpp" line="1278"/>
+        <location filename="../sign_verify_dlg.cpp" line="1315"/>
+        <location filename="../sign_verify_dlg.cpp" line="1359"/>
         <source>failed to read data</source>
         <translation>Lesen der Daten fehlgeschlagen</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1337"/>
+        <location filename="../sign_verify_dlg.cpp" line="1350"/>
         <source>Select certificate or public key</source>
         <translation>Bitte Zertifikat oder öffentlichen Schlüssel auswählen</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1358"/>
+        <location filename="../sign_verify_dlg.cpp" line="1371"/>
         <source>Public key</source>
         <translation>Öffentlicher Schlüssel</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1362"/>
+        <location filename="../sign_verify_dlg.cpp" line="1375"/>
         <source>%1 type is %2</source>
         <translation>Der Typ %1 ist %2</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1451"/>
+        <location filename="../sign_verify_dlg.cpp" line="1464"/>
         <source>Find source file</source>
         <translation>Bitte Quelldatei auswählen</translation>
     </message>
@@ -22383,7 +22405,7 @@ Use %2</source>
         <translation type="vanished">Lesen der Daten fehlgeschlagen</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1320"/>
+        <location filename="../sign_verify_dlg.cpp" line="1333"/>
         <source>Private Key Type is %1</source>
         <translation>Der Typ des privaten Schlüssels ist %1</translation>
     </message>
@@ -22993,7 +23015,7 @@ Use %2</source>
     </message>
     <message>
         <location filename="../ttlv_client_dlg.cpp" line="282"/>
-        <location filename="../ttlv_client_dlg.cpp" line="655"/>
+        <location filename="../ttlv_client_dlg.cpp" line="657"/>
         <source>No request available</source>
         <translation>Keine Anfrage vorhanden</translation>
     </message>
@@ -23007,14 +23029,14 @@ Use %2</source>
         <translation>TTLV-Verbindung fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../ttlv_client_dlg.cpp" line="391"/>
-        <location filename="../ttlv_client_dlg.cpp" line="407"/>
+        <location filename="../ttlv_client_dlg.cpp" line="393"/>
+        <location filename="../ttlv_client_dlg.cpp" line="409"/>
         <source>failed to send TTLV: %1</source>
         <translation>Senden von TTLV fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../ttlv_client_dlg.cpp" line="398"/>
-        <location filename="../ttlv_client_dlg.cpp" line="414"/>
+        <location filename="../ttlv_client_dlg.cpp" line="400"/>
+        <location filename="../ttlv_client_dlg.cpp" line="416"/>
         <source>failed to receive TTLV: %1</source>
         <translation>Empfangen von TTLV fehlgeschlagen: %1</translation>
     </message>
@@ -23029,17 +23051,17 @@ Use %2</source>
     </message>
     <message>
         <location filename="../ttlv_client_dlg.cpp" line="334"/>
-        <location filename="../ttlv_client_dlg.cpp" line="474"/>
-        <location filename="../ttlv_client_dlg.cpp" line="598"/>
+        <location filename="../ttlv_client_dlg.cpp" line="476"/>
+        <location filename="../ttlv_client_dlg.cpp" line="600"/>
         <source>Find a CA certificate</source>
         <translation>Bitte CA-Zertifikat auswählen</translation>
     </message>
     <message>
         <location filename="../ttlv_client_dlg.cpp" line="349"/>
-        <location filename="../ttlv_client_dlg.cpp" line="499"/>
-        <location filename="../ttlv_client_dlg.cpp" line="539"/>
-        <location filename="../ttlv_client_dlg.cpp" line="561"/>
-        <location filename="../ttlv_client_dlg.cpp" line="617"/>
+        <location filename="../ttlv_client_dlg.cpp" line="501"/>
+        <location filename="../ttlv_client_dlg.cpp" line="541"/>
+        <location filename="../ttlv_client_dlg.cpp" line="563"/>
+        <location filename="../ttlv_client_dlg.cpp" line="619"/>
         <source>Find a certificate</source>
         <translation>Bitte Zertifikat auswählen</translation>
     </message>
@@ -23057,23 +23079,23 @@ Use %2</source>
         <translation type="vanished">Empfangen von TTLV fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../ttlv_client_dlg.cpp" line="428"/>
+        <location filename="../ttlv_client_dlg.cpp" line="430"/>
         <source>TTLV message sent</source>
         <translation>TTLV-Nachricht wurde gesendet</translation>
     </message>
     <message>
-        <location filename="../ttlv_client_dlg.cpp" line="483"/>
-        <location filename="../ttlv_client_dlg.cpp" line="508"/>
+        <location filename="../ttlv_client_dlg.cpp" line="485"/>
+        <location filename="../ttlv_client_dlg.cpp" line="510"/>
         <source>The certificate type is %1</source>
         <translation>Der Zertifikatstyp ist %1.</translation>
     </message>
     <message>
-        <location filename="../ttlv_client_dlg.cpp" line="675"/>
+        <location filename="../ttlv_client_dlg.cpp" line="677"/>
         <source>There is no response</source>
         <translation>Keine Antwort</translation>
     </message>
     <message>
-        <location filename="../ttlv_client_dlg.cpp" line="721"/>
+        <location filename="../ttlv_client_dlg.cpp" line="723"/>
         <source>There is no TTLV data</source>
         <translation>Keine TTLV-Daten vorhanden</translation>
     </message>
@@ -23082,12 +23104,12 @@ Use %2</source>
         <translation type="vanished">Bitte privaten Schlüssel zum Signieren auswählen</translation>
     </message>
     <message>
-        <location filename="../ttlv_client_dlg.cpp" line="524"/>
+        <location filename="../ttlv_client_dlg.cpp" line="526"/>
         <source>The private key type is %1</source>
         <translation>Der Typ des privaten Schlüssels ist %1</translation>
     </message>
     <message>
-        <location filename="../ttlv_client_dlg.cpp" line="636"/>
+        <location filename="../ttlv_client_dlg.cpp" line="638"/>
         <source>Find a private key</source>
         <translation>Bitte privaten Schlüssel auswählen</translation>
     </message>

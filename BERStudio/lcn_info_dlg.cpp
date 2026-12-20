@@ -190,21 +190,27 @@ void LCNInfoDlg::notifyCheck()
 
     QString strSysInfo = getSysInfo();
     QString strProduct = berApplet->getBrand();
+    QString strVersion = STRINGIZE(BER_STUDIO_VERSION);
 
     strURL = getLicenseURI();
     strURL += JS_LCN_NOTIFY_PATH;
 
-    QString strBody = QString( "uuid=%1&product=%2&sysinfo=%3")
-                          .arg( strUUID.simplified() )
-                          .arg( strProduct.simplified() )
-                          .arg( strSysInfo.simplified() );
+    QByteArray body;
+    body.append( "uuid=" );
+    body.append( QUrl::toPercentEncoding( strUUID.simplified() ));
+    body.append( "&product=" );
+    body.append( QUrl::toPercentEncoding( strProduct.simplified()));
+    body.append( "&version=" );
+    body.append( QUrl::toPercentEncoding( strVersion ));
+    body.append( "&sysinfo=" );
+    body.append( QUrl::toPercentEncoding(strSysInfo.simplified() ));
 
     ret = JS_HTTP_requestPost2(
         strURL.toStdString().c_str(),
         NULL,
         NULL,
         "application/x-www-form-urlencoded",
-        strBody.toStdString().c_str(),
+        body.data(),
         &status,
         &pRsp );
 
@@ -305,22 +311,34 @@ int LCNInfoDlg::getLCN( const QString& strEmail, const QString& strKey, BIN *pLC
     strURL = getLicenseURI();
     strURL += JS_LCN_PATH;
 
+    QByteArray body;
+    body.append( "email=" );
+    body.append( QUrl::toPercentEncoding( strEmail.simplified() ));
+    body.append( "&key=" );
+    body.append( QUrl::toPercentEncoding( strKey.simplified() ));
+    body.append( "&product=" );
+    body.append( QUrl::toPercentEncoding( strProduct.simplified()));
+    body.append( "&sid=" );
+    body.append( QUrl::toPercentEncoding( SID_.simplified() ));
+    body.append( "&version=" );
+    body.append( QUrl::toPercentEncoding( strVersion ));
+    body.append( "&sysinfo=" );
+    body.append( QUrl::toPercentEncoding(strSysInfo.simplified() ));
+/*
     QString strBody = QString( "email=%1&key=%2&product=%3&sid=%4&version=%5&sysinfo=%6")
                           .arg( strEmail.simplified() )
                           .arg( strKey.simplified() )
                           .arg(strProduct).arg( SID_.simplified() )
                           .arg( strVersion )
                           .arg( strSysInfo.simplified() );
-#ifdef QT_DEBUG
-    berApplet->log( QString( "Body: %1" ).arg( strBody ));
-#endif
+*/
 
     ret = JS_HTTP_requestPost2(
         strURL.toStdString().c_str(),
         NULL,
         NULL,
         "application/x-www-form-urlencoded",
-        strBody.toStdString().c_str(),
+        body.data(),
         &status,
         &pRsp );
 
@@ -377,22 +395,24 @@ int LCNInfoDlg::getFreeLCN( const QString& strEmail, BIN *pLCN, QString& strErro
     strURL = getLicenseURI();
     strURL += JS_LCN_FREE_PATH;
 
-    QString strBody = QString( "email=%1&product=%3&sid=%4&version=%5&sysinfo=%6")
-                          .arg( strEmail.simplified() )
-                          .arg(strProduct).arg( SID_.simplified() )
-                          .arg( strVersion )
-                          .arg(strSysInfo.simplified());
-
-#ifdef QT_DEBUG
-    berApplet->log( QString( "Body: %1" ).arg( strBody ));
-#endif
+    QByteArray body;
+    body.append( "email=" );
+    body.append( QUrl::toPercentEncoding( strEmail.simplified() ));
+    body.append( "&product=" );
+    body.append( QUrl::toPercentEncoding( strProduct.simplified()));
+    body.append( "&sid=" );
+    body.append( QUrl::toPercentEncoding( SID_.simplified() ));
+    body.append( "&version=" );
+    body.append( QUrl::toPercentEncoding( strVersion ));
+    body.append( "&sysinfo=" );
+    body.append( QUrl::toPercentEncoding(strSysInfo.simplified() ));
 
     ret = JS_HTTP_requestPost2(
         strURL.toStdString().c_str(),
         NULL,
         NULL,
         "application/x-www-form-urlencoded",
-        strBody.toStdString().c_str(),
+        body.data(),
         &status,
         &pRsp );
 
@@ -454,22 +474,26 @@ int LCNInfoDlg::updateLCN( const QString strEmail, const QString strKey, BIN *pL
     strURL = getLicenseURI();
     strURL += JS_LCN_UPDATE_PATH;
 
-    QString strBody = QString( "email=%1&key=%2&product=%3&sid=%4&sysinfo=%5")
-                          .arg( strEmail.simplified() )
-                          .arg( strKey.simplified() )
-                          .arg(strProduct).arg( SID_.simplified() )
-                          .arg( strSysInfo.simplified() );
-
-#ifdef QT_DEBUG
-    berApplet->log( QString( "Body: %1" ).arg( strBody ));
-#endif
+    QByteArray body;
+    body.append( "email=" );
+    body.append( QUrl::toPercentEncoding( strEmail.simplified() ));
+    body.append( "&key=" );
+    body.append( QUrl::toPercentEncoding( strKey.simplified() ));
+    body.append( "&product=" );
+    body.append( QUrl::toPercentEncoding( strProduct.simplified()));
+    body.append( "&sid=" );
+    body.append( QUrl::toPercentEncoding( SID_.simplified() ));
+    body.append( "&version=" );
+    body.append( QUrl::toPercentEncoding( strVersion ));
+    body.append( "&sysinfo=" );
+    body.append( QUrl::toPercentEncoding(strSysInfo.simplified() ));
 
     ret = JS_HTTP_requestPost2(
         strURL.toStdString().c_str(),
         NULL,
         NULL,
         "application/x-www-form-urlencoded",
-        strBody.toStdString().c_str(),
+        body.data(),
         &status,
         &pRsp );
 
