@@ -1397,20 +1397,15 @@ void BerModel::DeleteBER()
     bool bVal = berApplet->yesOrCancelBox( tr("Are you sure you want to delete it?"), tree_view_, true );
     if( bVal == false ) return;
 
+    QStringList listPos;
+    if( parent ) listPos = getPosition( parent );   // 삭제·재로드 전에
     ret = removeItem( item );
+
     if( ret == JSR_OK )
     {
-        if( parent )
-        {
-            int nOffset = parent->GetOffset();
-
-            QStringList listPos;
-            berApplet->mainWindow()->reloadData();
-
-            listPos = getPosition( parent );
-            const BerItem *findItem = findItemByPostion( listPos );
-            if( findItem ) setCurrentItem( findItem );
-        }
+        berApplet->mainWindow()->reloadData();
+        const BerItem *findItem = findItemByPostion( listPos );
+        if( findItem ) setCurrentItem( findItem );
     }
     else
     {

@@ -252,9 +252,7 @@ void TSPClientDlg::clickEncode()
     QString strHash = mHashCombo->currentText();
     QString strInput = mInputText->toPlainText();
     QString strPolicy = mPolicyText->text();
-    const char *pPolicy = NULL;
     int nUseNonce = 0;
-
 
     if( strInput.length() < 1 )
     {
@@ -275,12 +273,10 @@ void TSPClientDlg::clickEncode()
     ret = getBINFromString( &binInput, mInputTypeCombo->currentText(), strInput );
     FORMAT_WARN_GO(ret);
 
-    if( strPolicy.length() > 0 ) pPolicy = strPolicy.toStdString().c_str();
-
     if( mUseNonceCheck->isChecked() == true )
         nUseNonce = 1;
 
-    ret = JS_TSP_encodeRequest( &binInput, strHash.toStdString().c_str(), pPolicy, nUseNonce, &binReq );
+    ret = JS_TSP_encodeRequest( &binInput, strHash.toStdString().c_str(), strPolicy.length() > 0 ? strPolicy.toStdString().c_str(): NULL, nUseNonce, &binReq );
     if( ret != 0 )
     {
         berApplet->warningBox( tr("failed to encode TSP request: %1").arg( JERR(ret) ), this);

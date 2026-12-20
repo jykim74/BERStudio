@@ -135,7 +135,8 @@ SignVerifyDlg::SignVerifyDlg(QWidget *parent) :
 SignVerifyDlg::~SignVerifyDlg()
 {
     if( sctx_ ) JS_PKI_signFree( &sctx_ );
-    if( thread_ ) delete thread_;
+//    if( thread_ ) delete thread_;
+    if( thread_ ) thread_->deleteLater();
 }
 
 void SignVerifyDlg::dragEnterEvent(QDragEnterEvent *event)
@@ -1454,9 +1455,18 @@ void SignVerifyDlg::fileRunThread()
 
 void SignVerifyDlg::startTask()
 {
-    if( thread_ != nullptr ) delete thread_;
+//    if( thread_ != nullptr ) delete thread_;
+
+    if( thread_ && thread_->isRunning() ) {
+        berApplet->warningBox( tr("A file task is running"), this );
+        return;
+    }
 
     thread_ = new SignVerifyThread;
+
+    connect( thread_, &QThread::finished, thread_, &QObject::deleteLater );
+    connect( thread_, &QThread::finished, this, [this]{ thread_ = nullptr; } );
+
     QString strSrcFile = mSrcFileText->text();
 
     if( strSrcFile.length() < 1)

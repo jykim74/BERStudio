@@ -828,12 +828,13 @@ void TTLVTreeModel::deleteNode()
     bool bVal = berApplet->yesOrCancelBox( tr("Are you sure you want to delete it?"), ttlv_view_, true );
     if( bVal == false ) return;
 
+    QStringList listPos;
+    if( pParent ) listPos = getPosition( (TTLVTreeItem *)pParent );   // 삭제·재로드 전에
     ret = removeItem( pItem );
+
     if( ret == JSR_OK )
     {
-        QStringList listPos = getPosition( (TTLVTreeItem *)pParent );
         berApplet->mainWindow()->reloadTTLV();
-
         const TTLVTreeItem *findItem = findItemByPostion( listPos );
         if( findItem ) setCurrentItem( findItem );
     }

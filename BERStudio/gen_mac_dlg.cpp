@@ -90,7 +90,8 @@ GenMacDlg::GenMacDlg(QWidget *parent) :
 
 GenMacDlg::~GenMacDlg()
 {
-    if( thread_ ) delete thread_;
+//    if( thread_ ) delete thread_;
+    if( thread_ ) thread_->deleteLater();
 
     freeCTX();
 }
@@ -957,9 +958,18 @@ void GenMacDlg::clickMacSrcFileThread()
 
 void GenMacDlg::startTask()
 {
-    if( thread_ != nullptr ) delete thread_;
+//    if( thread_ != nullptr ) delete thread_;
+
+    if( thread_ && thread_->isRunning() ) {
+        berApplet->warningBox( tr("A file task is running"), this );
+        return;
+    }
 
     thread_ = new MacThread;
+
+    connect( thread_, &QThread::finished, thread_, &QObject::deleteLater );
+    connect( thread_, &QThread::finished, this, [this]{ thread_ = nullptr; } );
+
     QString strSrcFile = mSrcFileText->text();
 
     if( strSrcFile.length() < 1)

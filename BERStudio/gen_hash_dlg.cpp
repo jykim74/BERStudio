@@ -78,7 +78,8 @@ GenHashDlg::~GenHashDlg()
 {
 //    delete ui;
     if( pctx_ ) JS_PKI_hashFree( &pctx_ );
-    if( thread_ ) delete thread_;
+//    if( thread_ ) delete thread_;
+    if( thread_ ) thread_->deleteLater();
 }
 
 void GenHashDlg::dragEnterEvent(QDragEnterEvent *event)
@@ -541,9 +542,17 @@ void GenHashDlg::clickDigestSrcFileThread()
 
 void GenHashDlg::startTask()
 {
-    if( thread_ != nullptr ) delete thread_;
+//    if( thread_ != nullptr ) delete thread_;
+
+    if( thread_ && thread_->isRunning() ) {
+        berApplet->warningBox( tr("A file task is running"), this );
+        return;
+    }
 
     thread_ = new HashThread;
+    connect( thread_, &QThread::finished, thread_, &QObject::deleteLater );
+    connect( thread_, &QThread::finished, this, [this]{ thread_ = nullptr; } );
+
     QString strSrcFile = mSrcFileText->text();
 
     if( strSrcFile.length() < 1)

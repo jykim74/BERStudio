@@ -771,7 +771,7 @@ void CMSInfoDlg::setSigned()
 
         while( pCurList )
         {
-            if( strAlg.length() < 1 )
+            if( strAlg.isEmpty() )
                 strAlg = pCurList->pStr;
             else
                 strAlg += QString( ";%1" ).arg( pCurList->pStr );
@@ -1039,7 +1039,7 @@ void CMSInfoDlg::setSignedCMS()
 
         while( pCurList )
         {
-            if( strAlg.length() < 1 )
+            if( strAlg.isEmpty() )
                 strAlg = pCurList->pStr;
             else
                 strAlg += QString( ";%1" ).arg( pCurList->pStr );

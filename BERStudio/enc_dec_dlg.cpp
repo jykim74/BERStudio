@@ -101,7 +101,8 @@ EncDecDlg::EncDecDlg(QWidget *parent) :
 EncDecDlg::~EncDecDlg()
 {
     if( ctx_ ) JS_PKI_encryptFree( &ctx_ );
-    if( thread_ ) delete thread_;
+//    if( thread_ ) delete thread_;
+    if( thread_ ) thread_->deleteLater();
 }
 
 void EncDecDlg::dragEnterEvent(QDragEnterEvent *event)
@@ -1527,9 +1528,19 @@ void EncDecDlg::fileRunThread()
 
 void EncDecDlg::startTask()
 {
-    if( thread_ != nullptr ) delete thread_;
+//    if( thread_ != nullptr ) delete thread_;
+
+    if( thread_ && thread_->isRunning() ) {
+        berApplet->warningBox( tr("A file task is running"), this );
+        return;
+    }
 
     thread_ = new EncDecThread;
+
+    connect( thread_, &QThread::finished, thread_, &QObject::deleteLater );
+    connect( thread_, &QThread::finished, this, [this]{ thread_ = nullptr; } );
+
+
     QString strSrcFile = mSrcFileText->text();
     QFileInfo fileInfo;
     fileInfo.setFile( strSrcFile );

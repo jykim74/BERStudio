@@ -198,7 +198,6 @@ int PDFSignerDlg::getTSP( const BIN *pSrc, BIN *pTSP )
 
     QString strHash;
     QString strPolicy;
-    const char *pPolicy = NULL;
     QString strURL;
 
     BIN binReq = {0,0};
@@ -239,9 +238,7 @@ int PDFSignerDlg::getTSP( const BIN *pSrc, BIN *pTSP )
     if( tspDlg.mUseNonceCheck->isChecked() == true )
         nUseNonce = 1;
 
-    if( strPolicy.length() > 0 ) pPolicy = strPolicy.toStdString().c_str();
-
-    ret = JS_TSP_encodeRequest( pSrc, strHash.toStdString().c_str(), pPolicy, nUseNonce, &binReq );
+    ret = JS_TSP_encodeRequest( pSrc, strHash.toStdString().c_str(), strPolicy.length() > 0 ? strPolicy.toStdString().c_str() : NULL, nUseNonce, &binReq );
     if( ret != 0 ) goto end;
 
     if( tspDlg.mAuthGroup->isChecked() == true )
