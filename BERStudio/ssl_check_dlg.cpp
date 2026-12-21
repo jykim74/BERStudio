@@ -540,7 +540,7 @@ int SSLCheckDlg::verifyURL( const QString strHost, int nPort, QString& strMsg, B
     if( nSockFd < 0 )
     {
         berApplet->elog( QString("failed to connect to Server(%1:%2)").arg( strHost ).arg( nPort ));
-        ret = ret = JSR_CONNECT_SERVER_FAIL;
+        ret = JSR_CONNECT_SERVER_FAIL;
         goto end;
     }
 
@@ -985,7 +985,7 @@ void SSLCheckDlg::checkRootAndTrust( const BIN *pCA, const QString strHost, int 
 
     strFileName = QString( "%1.0" ).arg( uHash, 8, 16, QLatin1Char('0'));
     strSaveName = QString( "%1/%2" ).arg( strTrustPath ).arg( strFileName );
-    if( QFileInfo::exists( strFileName ) == true )
+    if( QFileInfo::exists( strSaveName ) == true )
     {
         berApplet->warningBox( tr( "The file(%1) already exists").arg( strSaveName ), this );
         goto end;

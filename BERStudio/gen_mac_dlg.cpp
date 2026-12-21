@@ -961,7 +961,7 @@ void GenMacDlg::startTask()
 //    if( thread_ != nullptr ) delete thread_;
 
     if( thread_ && thread_->isRunning() ) {
-        berApplet->warningBox( tr("A file task is running"), this );
+        berApplet->warningBox( tr("Thread task is running"), this );
         return;
     }
 

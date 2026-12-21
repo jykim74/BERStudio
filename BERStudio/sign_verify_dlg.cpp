@@ -464,7 +464,11 @@ int SignVerifyDlg::signVerifyInit()
         if( strHash != "SM3" )
         {
             bool bVal = berApplet->yesOrNoBox( tr("SM2 must use SM3 hash. Would you like to change the hash to SM3?"), this );
-            if( bVal == false ) goto end;
+            if( bVal == false )
+            {
+                ret = JSR_ERR;
+                goto end;
+            }
 
             mHashTypeCombo->setCurrentText( "SM3" );
         }
@@ -1458,7 +1462,7 @@ void SignVerifyDlg::startTask()
 //    if( thread_ != nullptr ) delete thread_;
 
     if( thread_ && thread_->isRunning() ) {
-        berApplet->warningBox( tr("A file task is running"), this );
+        berApplet->warningBox( tr("Thread task is running"), this );
         return;
     }
 
