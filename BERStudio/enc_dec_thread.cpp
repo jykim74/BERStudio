@@ -95,6 +95,8 @@ void EncDecThread::run()
 
     while( nLeft > 0 )
     {
+        if( isInterruptionRequested() ) break;
+
         if( nLeft < nPartSize )
             nPartSize = nLeft;
 
@@ -164,11 +166,7 @@ void EncDecThread::run()
 
 end :
     if( fp ) fclose( fp );
-    if( nReadSize == fileSize )
-    {
-        emit taskFinished();
-    }
-
     JS_BIN_reset( &binPart );
     JS_BIN_reset( &binDst );
+    emit taskFinished();
 }

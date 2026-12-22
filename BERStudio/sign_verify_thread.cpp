@@ -64,6 +64,8 @@ void SignVerifyThread::run()
 
     while( nLeft > 0 )
     {
+        if( isInterruptionRequested() ) break;
+
         if( nLeft < nPartSize )
             nPartSize = nLeft;
 
@@ -100,10 +102,6 @@ void SignVerifyThread::run()
 
 end :
     if( fp ) fclose( fp );
-    if( nReadSize == fileSize )
-    {
-        emit taskFinished();
-    }
-
     JS_BIN_reset( &binPart );
+    emit taskFinished();
 }

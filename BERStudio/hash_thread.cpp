@@ -59,6 +59,8 @@ void HashThread::run()
 
     while( nLeft > 0 )
     {
+        if( isInterruptionRequested() ) break;
+
         if( nLeft < nPartSize )
             nPartSize = nLeft;
 
@@ -89,10 +91,7 @@ void HashThread::run()
 
 end :
     if( fp ) fclose( fp );
-    if( nReadSize == fileSize )
-    {
-        emit taskFinished();
-    }
 
     JS_BIN_reset( &binPart );
+    emit taskFinished();
 }

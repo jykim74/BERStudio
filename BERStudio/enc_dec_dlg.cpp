@@ -102,7 +102,13 @@ EncDecDlg::~EncDecDlg()
 {
     if( ctx_ ) JS_PKI_encryptFree( &ctx_ );
 //    if( thread_ ) delete thread_;
-    if( thread_ ) thread_->deleteLater();
+    if( thread_ )
+    {
+        thread_->requestInterruption();   // run() 루프에서 isInterruptionRequested() 확인
+        thread_->wait();
+        delete thread_;
+        thread_ = nullptr;
+    }
 }
 
 void EncDecDlg::dragEnterEvent(QDragEnterEvent *event)
@@ -865,6 +871,7 @@ int EncDecDlg::encDecInit()
                     {
                         berApplet->warningBox( tr( "Enter the data length"), this );
                         mCCMDataLenText->setFocus();
+                        ret = JSR_ERR;
                         goto end;
                     }
                 }

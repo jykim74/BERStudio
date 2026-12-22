@@ -91,7 +91,14 @@ GenMacDlg::GenMacDlg(QWidget *parent) :
 GenMacDlg::~GenMacDlg()
 {
 //    if( thread_ ) delete thread_;
-    if( thread_ ) thread_->deleteLater();
+    if( thread_ )
+    {
+        thread_->requestInterruption();   // run() 루프에서 isInterruptionRequested() 확인
+        thread_->wait();
+        delete thread_;
+        thread_ = nullptr;
+    }
+
 
     freeCTX();
 }

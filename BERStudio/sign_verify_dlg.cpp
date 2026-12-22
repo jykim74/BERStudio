@@ -136,7 +136,13 @@ SignVerifyDlg::~SignVerifyDlg()
 {
     if( sctx_ ) JS_PKI_signFree( &sctx_ );
 //    if( thread_ ) delete thread_;
-    if( thread_ ) thread_->deleteLater();
+    if( thread_ )
+    {
+        thread_->requestInterruption();   // run() 루프에서 isInterruptionRequested() 확인
+        thread_->wait();
+        delete thread_;
+        thread_ = nullptr;
+    }
 }
 
 void SignVerifyDlg::dragEnterEvent(QDragEnterEvent *event)
@@ -479,6 +485,7 @@ int SignVerifyDlg::signVerifyInit()
     {
         berApplet->warningBox( tr( "Please specify a hash" ), this );
         mHashTypeCombo->setFocus();
+        ret = JSR_ERR;
         goto end;
     }
 
