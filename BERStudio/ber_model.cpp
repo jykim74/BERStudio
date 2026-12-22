@@ -1380,13 +1380,15 @@ void BerModel::DeleteBER()
     int ret = 0;
 
     BerItem* item = tree_view_->currentItem();
-    BerItem* parent = (BerItem *)item->parent();
+    BerItem* parent = nullptr;
 
     if( item == NULL )
     {
         berApplet->warningBox( tr( "No items available" ), tree_view_ );
         return;
     }
+
+    parent = (BerItem *)item->parent();
 
     if( item->parent() == nullptr )
     {
