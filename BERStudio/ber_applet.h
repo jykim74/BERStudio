@@ -24,7 +24,7 @@ public:
 
     void start();
     int checkLicense();
-    JS_LICENSE_INFO& LicenseInfo() { return license_info_; };
+    JS_LICENSE& License() { return license_; };
 
     MainWindow* mainWindow() { return main_win_; };
     SettingsMgr *settingsMgr() { return settings_mgr_; };
@@ -91,7 +91,7 @@ private:
     SettingsMgr* settings_mgr_ = nullptr;
 
     bool is_license_;
-    JS_LICENSE_INFO license_info_;
+    JS_LICENSE license_;
 
     QString cmd_;
     QString cur_file_;

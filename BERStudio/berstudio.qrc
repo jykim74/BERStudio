@@ -147,5 +147,6 @@
         <file>images/logo/BERStudio_64.svg</file>
         <file>BERStudio_64.icns</file>
         <file>BERStudio_64.ico</file>
+        <file>lcn/ECDSA_P256_pub.pem</file>
     </qresource>
 </RCC>

@@ -34,6 +34,7 @@
 #include "js_error.h"
 #include "lcn_info_dlg.h"
 #include "js_gen.h"
+#include "js_license.h"
 
 #include "ai_assist.h"
 #include "ai_dlg.h"
@@ -51,7 +52,7 @@ BerApplet::BerApplet(QObject *parent) : QObject(parent)
 #endif
 
     is_license_ = false;
-    memset( &license_info_, 0x00, sizeof(license_info_));
+    memset( &license_, 0x00, sizeof(license_));
 }
 
 BerApplet::~BerApplet()
@@ -60,6 +61,7 @@ BerApplet::~BerApplet()
     AutoUpdateService::instance()->stop();
 #endif
 
+    JS_LCN_resetLicense( &license_ );
     if( main_win_ != nullptr ) delete main_win_;
     if( settings_mgr_ != nullptr ) delete settings_mgr_;
 }
@@ -191,6 +193,7 @@ int BerApplet::checkLicense()
 
     BIN binLCN = {0,0};
     BIN binEncLCN = {0,0};
+    BIN binPubKey = {0,0};
 
     QString strEmail = settings_mgr_->getEmail();
     QString strLicense = settings_mgr_->getLicense();
@@ -199,6 +202,7 @@ int BerApplet::checkLicense()
 
     QString strSID = GetSystemID();
 
+    GetLCNPubKey( &binPubKey );
     JS_BIN_decodeHex( strLicense.toStdString().c_str(), &binEncLCN );
 
     if( binEncLCN.nLen > 0 )
@@ -213,7 +217,8 @@ int BerApplet::checkLicense()
     else
         goto end;
 
-    ret = JS_LCN_ParseBIN( &binLCN, &license_info_ );
+//    ret = JS_LCN_ParseBIN( &binLCN, &license_info_ );
+    ret = JS_LCN_decodeJSON( (const char *)binLCN.pVal, &license_ );
     if( ret != 0 )
     {
  //       elog( QString( "failed to parse license: %1" ).arg( JERR(ret)));
@@ -231,7 +236,8 @@ int BerApplet::checkLicense()
         }
     }
 
-    ret = JS_LCN_IsValid( &license_info_, strEmail.toStdString().c_str(), JS_APP_NAME_BER_STUDIO, strSID.toStdString().c_str(), now_t );
+//    ret = JS_LCN_IsValid( &license_info_, strEmail.toStdString().c_str(), JS_APP_NAME_BER_STUDIO, strSID.toStdString().c_str(), now_t );
+    ret = JS_LCN_isLicenseValid( &license_, &binPubKey, strEmail.toStdString().c_str(), JS_APP_NAME_BER_STUDIO, strSID.toStdString().c_str(), now_t );
     if( ret == JSR_VALID )
     {
         is_license_ = true;
@@ -245,6 +251,8 @@ int BerApplet::checkLicense()
 end :
     JS_BIN_reset( &binLCN );
     JS_BIN_reset( &binEncLCN );
+    JS_BIN_reset( &binPubKey );
+
     return is_license_;
 }
 

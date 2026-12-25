@@ -377,6 +377,7 @@ static QString kPrivateFile = "private.pem";
 static QString kPublicFile = "public.pem";
 
 const QString GetSystemID();
+int GetLCNPubKey( BIN *pPubKey );
 
 int setOIDList( const QString& strOIDPath );
 QString getHexString( const QString& strVal );
