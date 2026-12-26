@@ -1630,11 +1630,6 @@ void EncDecDlg::onTaskFinished()
     {
         berApplet->messageLog( tr( "File (%1) saved successfully" ).arg( strDstFile ), this );
     }
-
-    thread_->quit();
-    thread_->wait();
-    thread_->deleteLater();
-    thread_ = nullptr;
 }
 
 void EncDecDlg::onTaskUpdate( qint64 nUpdate )

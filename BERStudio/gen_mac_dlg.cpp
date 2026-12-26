@@ -1011,11 +1011,6 @@ void GenMacDlg::onTaskFinished()
 
     macFinal();
     freeCTX();
-
-    thread_->quit();
-    thread_->wait();
-    thread_->deleteLater();
-    thread_ = nullptr;
 }
 
 void GenMacDlg::onTaskUpdate( qint64 nUpdate )

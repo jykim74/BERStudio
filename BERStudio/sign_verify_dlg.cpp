@@ -1511,11 +1511,6 @@ void SignVerifyDlg::onTaskFinished()
     berApplet->log("Task finished");
 
     signVerifyFinal();
-
-    thread_->quit();
-    thread_->wait();
-    thread_->deleteLater();
-    thread_ = nullptr;
 }
 
 void SignVerifyDlg::onTaskUpdate( qint64 nUpdate )

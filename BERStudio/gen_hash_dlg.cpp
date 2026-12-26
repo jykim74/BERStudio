@@ -610,11 +610,6 @@ void GenHashDlg::onTaskFinished() {
     mFinalText->setText( "OK" );
 
     hashFinal();
-
-    thread_->quit();
-    thread_->wait();
-    thread_->deleteLater();
-    thread_ = nullptr;
 }
 
 void GenHashDlg::onTaskUpdate( qint64 nUpdate )
