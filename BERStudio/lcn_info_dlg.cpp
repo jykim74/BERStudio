@@ -588,7 +588,7 @@ void LCNInfoDlg::clickGet()
 
         if( ret != 0 )
         {
-            strErr = tr( "failed to get license %1 : %2").arg( ret ).arg( strErr );
+            strErr = tr( "failed to get license %1 : %2").arg( JERR(ret) ).arg( strErr );
             berApplet->warnLog( strErr, this );
             goto end;
         }
@@ -597,7 +597,7 @@ void LCNInfoDlg::clickGet()
     ret = JS_LCN_decodeJSON( (const char *)binLCN.pVal, &sNewLicense );
     if( ret != 0 )
     {
-        strErr = tr( "failed to parse license [%1]").arg( ret );
+        strErr = tr( "failed to parse license [%1]").arg( JERR(ret) );
         berApplet->warnLog( strErr, this );
         goto end;
     }
@@ -607,7 +607,7 @@ void LCNInfoDlg::clickGet()
     ret = JS_LCN_isLicenseValid( &sNewLicense, &binPub, sNewLicense.sInfo.sUser, JS_APP_NAME_BER_STUDIO, SID_.toStdString().c_str(), time(NULL) );
     if( ret != JSR_VALID )
     {
-        strErr = tr("The license is not valid:%1").arg(ret);
+        strErr = tr("The license is not valid:%1").arg(JERR(ret));
         berApplet->warnLog( strErr, this );
         ret = -1;
         goto end;
@@ -668,7 +668,7 @@ void LCNInfoDlg::clickFree()
     ret = getFreeLCN( strEmail, &binLCN, strErr );
     if( ret != 0 )
     {
-        strErr = tr( "failed to get free license %1 : %2").arg( ret ).arg( strErr );
+        strErr = tr( "failed to get free license %1 : %2").arg( JERR(ret) ).arg( strErr );
         berApplet->warnLog( strErr, this );
         goto end;
     }
@@ -722,7 +722,7 @@ void LCNInfoDlg::clickUpdate()
         ret = updateLCN( sNewLicense.sInfo.sUser, sNewLicense.sInfo.sAuthKey, &binNewLCN, strErr );
         if( ret != 0 )
         {
-            strErr = tr( "failed to renew license %1 : %2").arg( ret ).arg( strErr );
+            strErr = tr( "failed to renew license %1 : %2").arg( JERR(ret) ).arg( strErr );
             berApplet->warnLog( strErr, this );
             goto end;
         }

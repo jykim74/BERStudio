@@ -254,6 +254,12 @@ void SSSDlg::clickSplit()
         goto end;
     }
 
+    if( binSrc.pVal[0] == 0x00 )
+    {
+        bool bVal = berApplet->yesOrCancelBox( tr("If it begins with a 0x00 value, that 0x00 value will be ignored. Would you like to continue?"), this, true );
+        if( bVal == false ) goto end;
+    }
+
     berApplet->logLine();
     berApplet->log( "-- Split Key" );
     berApplet->logLine2();
