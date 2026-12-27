@@ -1881,6 +1881,13 @@ int ACMEClientDlg::clickSend()
         strCmdURL = selList.getURL();
     }
 
+    if( strCmdType.length() < 1 )
+    {
+        berApplet->warningBox( tr( "No command type available"), this );
+        ret = -1;
+        goto end;
+    }
+
     if( strCmdURL.length() < 1 )
     {
         berApplet->warningBox( tr( "No command URL available"), this );
@@ -2041,6 +2048,14 @@ int ACMEClientDlg::runCmd( const QString strCmd )
     int ret = 0;
 
     mCmdCombo->setCurrentText( strCmd );
+    QString strCurCmd = mCmdCombo->currentText();
+
+    if( strCmd.compare( strCurCmd, Qt::CaseInsensitive ) != 0 )
+    {
+        berApplet->warningBox( tr( "The command %1 does not exist" ).arg( strCmd ), this );
+        return JSR_INVALID_VALUE;
+    }
+
     ret = clickMake();
     if( ret != 0 ) return ret;
 
