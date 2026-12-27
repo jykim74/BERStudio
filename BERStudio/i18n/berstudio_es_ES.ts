@@ -342,13 +342,13 @@
     </message>
     <message>
         <location filename="../acme_client_dlg.cpp" line="1653"/>
-        <location filename="../acme_client_dlg.cpp" line="2180"/>
+        <location filename="../acme_client_dlg.cpp" line="2195"/>
         <source>Select account certificate</source>
         <translation>Seleccione el certificado de la cuenta</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.cpp" line="1672"/>
-        <location filename="../acme_client_dlg.cpp" line="2199"/>
+        <location filename="../acme_client_dlg.cpp" line="2214"/>
         <source>Select account keypair</source>
         <translation>Seleccione el par de claves de la cuenta</translation>
     </message>
@@ -374,7 +374,7 @@
         <translation type="vanished">Haga clic en Obtener Nonce</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2082"/>
+        <location filename="../acme_client_dlg.cpp" line="2097"/>
         <source>Enter an email</source>
         <translation>Introduzca el correo</translation>
     </message>
@@ -383,19 +383,19 @@
         <translation type="vanished">Agregar DNS</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2104"/>
-        <location filename="../acme_client_dlg.cpp" line="2109"/>
-        <location filename="../acme_client_dlg.cpp" line="2114"/>
         <location filename="../acme_client_dlg.cpp" line="2119"/>
         <location filename="../acme_client_dlg.cpp" line="2124"/>
+        <location filename="../acme_client_dlg.cpp" line="2129"/>
         <location filename="../acme_client_dlg.cpp" line="2134"/>
         <location filename="../acme_client_dlg.cpp" line="2139"/>
-        <location filename="../acme_client_dlg.cpp" line="2144"/>
+        <location filename="../acme_client_dlg.cpp" line="2149"/>
+        <location filename="../acme_client_dlg.cpp" line="2154"/>
+        <location filename="../acme_client_dlg.cpp" line="2159"/>
         <source>Continue %1?</source>
         <translation>%1 ¿Desea continuar?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2156"/>
+        <location filename="../acme_client_dlg.cpp" line="2171"/>
         <source>Certificate issuance completed</source>
         <translation>Se ha emitido el certificado</translation>
     </message>
@@ -527,7 +527,7 @@
     <message>
         <location filename="../acme_client_dlg.cpp" line="876"/>
         <location filename="../acme_client_dlg.cpp" line="941"/>
-        <location filename="../acme_client_dlg.cpp" line="1895"/>
+        <location filename="../acme_client_dlg.cpp" line="1902"/>
         <source>No request available</source>
         <translation>No hay solicitud</translation>
     </message>
@@ -618,7 +618,7 @@
     <message>
         <location filename="../acme_client_dlg.cpp" line="1203"/>
         <location filename="../acme_client_dlg.cpp" line="1239"/>
-        <location filename="../acme_client_dlg.cpp" line="1934"/>
+        <location filename="../acme_client_dlg.cpp" line="1941"/>
         <source>failed to send a request to the ACME server: %1</source>
         <translation>Error al enviar la solicitud al servidor ACME: %1</translation>
     </message>
@@ -649,32 +649,42 @@
         <translation>Solo se admiten los algoritmos RSA ECDSA EDDSA [algoritmo de clave actual: %1]</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1951"/>
+        <location filename="../acme_client_dlg.cpp" line="1886"/>
+        <source>No command type available</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../acme_client_dlg.cpp" line="1958"/>
         <source>Change Nonce to %1?</source>
         <translation>¿Cambiar el Nonce a %1?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1966"/>
+        <location filename="../acme_client_dlg.cpp" line="1973"/>
         <source>Change KID to %1?</source>
         <translation>¿Cambiar el KID a %1?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2007"/>
+        <location filename="../acme_client_dlg.cpp" line="2014"/>
         <source>Do you want to save the private key and certificate?</source>
         <translation>¿Desea guardar la clave privada y el certificado?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2027"/>
+        <location filename="../acme_client_dlg.cpp" line="2034"/>
         <source>The private key and certificate were saved successfully</source>
         <translation>La clave privada y el certificado se guardaron correctamente</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2066"/>
+        <location filename="../acme_client_dlg.cpp" line="2055"/>
+        <source>The command %1 does not exist</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../acme_client_dlg.cpp" line="2081"/>
         <source>Click Directory first</source>
         <translation>Haga clic primero en Directory</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2098"/>
+        <location filename="../acme_client_dlg.cpp" line="2113"/>
         <source>Only one DNS name is supported</source>
         <translation>Solo se admite un nombre DNS</translation>
     </message>
@@ -687,12 +697,12 @@
         <translation type="vanished">Solo se admite un DNS</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2150"/>
+        <location filename="../acme_client_dlg.cpp" line="2165"/>
         <source>There is no certificate command</source>
         <translation>No hay comando de certificado</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2218"/>
+        <location filename="../acme_client_dlg.cpp" line="2233"/>
         <source>Thumbprint: %1</source>
         <translation>Huella digital: %1</translation>
     </message>
@@ -712,12 +722,12 @@
         <translation>Seleccione la URL de %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1886"/>
+        <location filename="../acme_client_dlg.cpp" line="1893"/>
         <source>No command URL available</source>
         <translation>No hay URL de comando</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1927"/>
+        <location filename="../acme_client_dlg.cpp" line="1934"/>
         <source>The key pair has been changed.</source>
         <translation>El par de claves ha cambiado</translation>
     </message>
@@ -730,7 +740,7 @@
         <translation type="vanished">¿Desea cambiar el KID a %1?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2029"/>
+        <location filename="../acme_client_dlg.cpp" line="2036"/>
         <source>failed to save the private key and certificate</source>
         <translation>Error al guardar la clave privada y el certificado</translation>
     </message>
@@ -739,12 +749,12 @@
         <translation type="vanished">Haga clic en Directorio</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2073"/>
+        <location filename="../acme_client_dlg.cpp" line="2088"/>
         <source>Click Get Nonce</source>
         <translation>Haga clic en Obtener Nonce</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2090"/>
+        <location filename="../acme_client_dlg.cpp" line="2105"/>
         <source>Add a DNS record</source>
         <translation>Agregar DNS</translation>
     </message>
@@ -1964,39 +1974,39 @@
         <translation type="vanished">La licencia no es válida: %1</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="274"/>
-        <location filename="../ber_applet.cpp" line="348"/>
+        <location filename="../ber_applet.cpp" line="282"/>
+        <location filename="../ber_applet.cpp" line="356"/>
         <source>OK</source>
         <translation>Aceptar</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="279"/>
+        <location filename="../ber_applet.cpp" line="287"/>
         <source>Diagnose with AI</source>
         <translation>Diagnosticar con IA</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="358"/>
-        <location filename="../ber_applet.cpp" line="372"/>
-        <location filename="../ber_applet.cpp" line="404"/>
-        <location filename="../ber_applet.cpp" line="428"/>
+        <location filename="../ber_applet.cpp" line="366"/>
+        <location filename="../ber_applet.cpp" line="380"/>
+        <location filename="../ber_applet.cpp" line="412"/>
+        <location filename="../ber_applet.cpp" line="436"/>
         <source>Yes</source>
         <translation>Sí</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="359"/>
-        <location filename="../ber_applet.cpp" line="405"/>
-        <location filename="../ber_applet.cpp" line="429"/>
+        <location filename="../ber_applet.cpp" line="367"/>
+        <location filename="../ber_applet.cpp" line="413"/>
+        <location filename="../ber_applet.cpp" line="437"/>
         <source>No</source>
         <translation>No</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="373"/>
-        <location filename="../ber_applet.cpp" line="406"/>
+        <location filename="../ber_applet.cpp" line="381"/>
+        <location filename="../ber_applet.cpp" line="414"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="394"/>
+        <location filename="../ber_applet.cpp" line="402"/>
         <source>There is an invalid format character: %1</source>
         <translation>Hay caracteres que no cumplen el formato: %1</translation>
     </message>
@@ -2081,17 +2091,17 @@
         <translation type="vanished">Este nodo no admite la visualización: %1</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1393"/>
+        <location filename="../ber_model.cpp" line="1395"/>
         <source>Top-level items cannot be deleted</source>
         <translation>No se puede eliminar el elemento superior.</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1397"/>
+        <location filename="../ber_model.cpp" line="1399"/>
         <source>Are you sure you want to delete it?</source>
         <translation>¿Realmente desea eliminar?</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1412"/>
+        <location filename="../ber_model.cpp" line="1414"/>
         <source>failed to delete: %1</source>
         <translation>Error al eliminar: %1</translation>
     </message>
@@ -9721,7 +9731,7 @@
     </message>
     <message>
         <location filename="../enc_dec_dlg.ui" line="1335"/>
-        <location filename="../enc_dec_dlg.cpp" line="1505"/>
+        <location filename="../enc_dec_dlg.cpp" line="1512"/>
         <source>Authenticated Encryption</source>
         <translation>Cifrado autenticado</translation>
     </message>
@@ -9819,7 +9829,7 @@
     </message>
     <message>
         <location filename="../enc_dec_dlg.ui" line="955"/>
-        <location filename="../enc_dec_dlg.cpp" line="1428"/>
+        <location filename="../enc_dec_dlg.cpp" line="1435"/>
         <source>Status</source>
         <translation>Estado</translation>
     </message>
@@ -9834,7 +9844,7 @@
     <message>
         <location filename="../enc_dec_dlg.ui" line="1573"/>
         <location filename="../enc_dec_dlg.ui" line="1610"/>
-        <location filename="../enc_dec_dlg.cpp" line="1504"/>
+        <location filename="../enc_dec_dlg.cpp" line="1511"/>
         <source>Encrypt</source>
         <translation>Cifrar</translation>
     </message>
@@ -9927,29 +9937,29 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">El archivo de destino [%1] ya existe. ¿Desea eliminarlo y continuar?</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="147"/>
+        <location filename="../enc_dec_dlg.cpp" line="153"/>
         <source>Select KeyList key</source>
         <translation>Seleccionar clave de la lista de claves</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="148"/>
+        <location filename="../enc_dec_dlg.cpp" line="154"/>
         <source>Find the target file</source>
         <translation>Seleccione el archivo de destino</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="233"/>
-        <location filename="../enc_dec_dlg.cpp" line="770"/>
+        <location filename="../enc_dec_dlg.cpp" line="239"/>
+        <location filename="../enc_dec_dlg.cpp" line="776"/>
         <source>Select symmetric key</source>
         <translation>Seleccione la clave simétrica</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="256"/>
+        <location filename="../enc_dec_dlg.cpp" line="262"/>
         <source>Please enter key value</source>
         <translation>Introduzca el valor de la clave</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="266"/>
-        <location filename="../enc_dec_dlg.cpp" line="803"/>
+        <location filename="../enc_dec_dlg.cpp" line="272"/>
+        <location filename="../enc_dec_dlg.cpp" line="809"/>
         <source>Please enter an IV</source>
         <translation>Introduzca el IV</translation>
     </message>
@@ -9970,17 +9980,17 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">AD %1 error de descifrado: %2</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="453"/>
+        <location filename="../enc_dec_dlg.cpp" line="459"/>
         <source>%1 Encryption success</source>
         <translation>Cifrado %1 correcto</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="457"/>
+        <location filename="../enc_dec_dlg.cpp" line="463"/>
         <source>%1 Encryption error: %2</source>
         <translation>Error de cifrado %1: %2</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="495"/>
+        <location filename="../enc_dec_dlg.cpp" line="501"/>
         <source>%1 Decryption success</source>
         <translation>Descifrado %1 correcto</translation>
     </message>
@@ -9989,7 +9999,7 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Error de descifrado AD %1: %2</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="543"/>
+        <location filename="../enc_dec_dlg.cpp" line="549"/>
         <source>Select an input file</source>
         <translation>Seleccione el archivo de entrada</translation>
     </message>
@@ -9998,47 +10008,47 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Seleccione el archivo de destino</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="140"/>
+        <location filename="../enc_dec_dlg.cpp" line="146"/>
         <source>Hex value</source>
         <translation>Valor hexadecimal</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="285"/>
-        <location filename="../enc_dec_dlg.cpp" line="829"/>
+        <location filename="../enc_dec_dlg.cpp" line="291"/>
+        <location filename="../enc_dec_dlg.cpp" line="835"/>
         <source>failed to get cipher name: %1</source>
         <translation>Error al obtener el nombre del cifrado: %1</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="351"/>
-        <location filename="../enc_dec_dlg.cpp" line="408"/>
+        <location filename="../enc_dec_dlg.cpp" line="357"/>
+        <location filename="../enc_dec_dlg.cpp" line="414"/>
         <source>AEAD %1 success</source>
         <translation>AEAD %1 correcto</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="355"/>
+        <location filename="../enc_dec_dlg.cpp" line="361"/>
         <source>AEAD %1 encryption error: %2</source>
         <translation>Error de cifrado AEAD %1: %2</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="412"/>
+        <location filename="../enc_dec_dlg.cpp" line="418"/>
         <source>AEAD %1 decryption error: %2</source>
         <translation>Error de descifrado AEAD %1: %2</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="499"/>
+        <location filename="../enc_dec_dlg.cpp" line="505"/>
         <source>%1 Decryption error: %2</source>
         <translation>Error de descifrado %1: %2</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="579"/>
-        <location filename="../enc_dec_dlg.cpp" line="1575"/>
+        <location filename="../enc_dec_dlg.cpp" line="585"/>
+        <location filename="../enc_dec_dlg.cpp" line="1582"/>
         <source>The target file[%1] already exists.
 Do you want to delete the file and continue?</source>
         <translation>El archivo de destino [%1] ya existe. ¿Desea eliminarlo y continuar?</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="708"/>
-        <location filename="../enc_dec_dlg.cpp" line="1624"/>
+        <location filename="../enc_dec_dlg.cpp" line="714"/>
+        <location filename="../enc_dec_dlg.cpp" line="1631"/>
         <source>File (%1) saved successfully</source>
         <translation>Archivo (%1) guardado correctamente</translation>
     </message>
@@ -10047,7 +10057,7 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Error al leer el archivo: %1</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="651"/>
+        <location filename="../enc_dec_dlg.cpp" line="657"/>
         <source>Encryption/decryption update failed [%1]</source>
         <translation>Error en la actualización de cifrado/descifrado [%1]</translation>
     </message>
@@ -10056,12 +10066,12 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Error al añadir al archivo: %1</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="613"/>
+        <location filename="../enc_dec_dlg.cpp" line="619"/>
         <source>failed to read file: %1</source>
         <translation>Error al leer el archivo: %1</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="666"/>
+        <location filename="../enc_dec_dlg.cpp" line="672"/>
         <source>failed to append file: %1</source>
         <translation>Error al añadir al archivo: %1</translation>
     </message>
@@ -10070,7 +10080,7 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Archivo (%1) guardado correctamente</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="762"/>
+        <location filename="../enc_dec_dlg.cpp" line="768"/>
         <source>%1 does not support this feature[Init-Update-Final]
 Use %2</source>
         <translation>%1 no admite el modo [Init-Update-Final]\nUse %2</translation>
@@ -10080,38 +10090,38 @@ Use %2</source>
         <translation type="vanished">¿Desea establecer la longitud total en la longitud del valor de entrada actual (%1)?</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="855"/>
-        <location filename="../enc_dec_dlg.cpp" line="866"/>
+        <location filename="../enc_dec_dlg.cpp" line="861"/>
+        <location filename="../enc_dec_dlg.cpp" line="872"/>
         <source>Enter the data length</source>
         <translation>Introduzca la longitud de los datos</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="1392"/>
+        <location filename="../enc_dec_dlg.cpp" line="1399"/>
         <source>IV length is 12 bytes</source>
         <translation>La longitud del IV es de 12 bytes</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="1396"/>
+        <location filename="../enc_dec_dlg.cpp" line="1403"/>
         <source>If IV is less than 12 bytes in %1, the rest are set to 0</source>
         <translation>En %1, si el IV tiene menos de 12 bytes, el resto se rellena con 0</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="1403"/>
+        <location filename="../enc_dec_dlg.cpp" line="1410"/>
         <source>No IV required in %1</source>
         <translation>En %1 no se necesita IV</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="1407"/>
+        <location filename="../enc_dec_dlg.cpp" line="1414"/>
         <source>If IV is less than 16 bytes in %1, the rest are set to 0</source>
         <translation>En %1, si el IV tiene menos de 16 bytes, el resto se rellena con 0</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="1411"/>
+        <location filename="../enc_dec_dlg.cpp" line="1418"/>
         <source>IV length is arbitrary in %1</source>
         <translation>En %1 la longitud del IV es arbitraria</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="1415"/>
+        <location filename="../enc_dec_dlg.cpp" line="1422"/>
         <source>IV length ranges from 7 to 13 bytes in %1</source>
         <translation>En %1 la longitud del IV es de 7 a 13 bytes</translation>
     </message>
@@ -10125,28 +10135,28 @@ Use %2</source>
         <translation type="vanished">Si el IV tiene menos de 16 bytes, el resto se rellena con 0</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="1499"/>
+        <location filename="../enc_dec_dlg.cpp" line="1506"/>
         <source>Symmetric Encryption</source>
         <translation>Cifrado simétrico</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="1501"/>
+        <location filename="../enc_dec_dlg.cpp" line="1508"/>
         <source>Source data</source>
         <translation>Datos de origen</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="1502"/>
-        <location filename="../enc_dec_dlg.cpp" line="1512"/>
+        <location filename="../enc_dec_dlg.cpp" line="1509"/>
+        <location filename="../enc_dec_dlg.cpp" line="1519"/>
         <source>Encrypted data</source>
         <translation>Datos cifrados</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="1510"/>
+        <location filename="../enc_dec_dlg.cpp" line="1517"/>
         <source>Symmetric Decryption</source>
         <translation>Descifrado simétrico</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="1513"/>
+        <location filename="../enc_dec_dlg.cpp" line="1520"/>
         <source>Decrypted data</source>
         <translation>Datos descifrados</translation>
     </message>
@@ -10155,43 +10165,43 @@ Use %2</source>
         <translation type="vanished">Error al escribir el archivo: %1</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="793"/>
+        <location filename="../enc_dec_dlg.cpp" line="799"/>
         <source>Please enter a key value</source>
         <translation>Introduzca el valor de la clave</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="850"/>
+        <location filename="../enc_dec_dlg.cpp" line="856"/>
         <source>Use the input length (%1) as the total data length?</source>
         <translation>¿Usar la longitud de entrada (%1) como longitud total de los datos?</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="888"/>
+        <location filename="../enc_dec_dlg.cpp" line="895"/>
         <source>Please enter request tag length</source>
         <translation>Introduzca la longitud de etiqueta solicitada</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="923"/>
+        <location filename="../enc_dec_dlg.cpp" line="930"/>
         <source>Please enter tag</source>
         <translation>Introduzca la etiqueta</translation>
     </message>
     <message>
         <location filename="../enc_dec_dlg.ui" line="1580"/>
-        <location filename="../enc_dec_dlg.cpp" line="1515"/>
+        <location filename="../enc_dec_dlg.cpp" line="1522"/>
         <source>Decrypt</source>
         <translation>Descifrar</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="1516"/>
+        <location filename="../enc_dec_dlg.cpp" line="1523"/>
         <source>Authenticated Decryption</source>
         <translation>Descifrado autenticado</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="1535"/>
+        <location filename="../enc_dec_dlg.cpp" line="1542"/>
         <source>Thread task is running</source>
         <translation>La tarea del hilo se está ejecutando</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="1551"/>
+        <location filename="../enc_dec_dlg.cpp" line="1558"/>
         <source>Find source file</source>
         <translation>Seleccione el archivo de origen</translation>
     </message>
@@ -10700,8 +10710,8 @@ Use %2</source>
     </message>
     <message>
         <location filename="../gen_hash_dlg.ui" line="686"/>
-        <location filename="../gen_hash_dlg.cpp" line="258"/>
-        <location filename="../gen_hash_dlg.cpp" line="389"/>
+        <location filename="../gen_hash_dlg.cpp" line="264"/>
+        <location filename="../gen_hash_dlg.cpp" line="395"/>
         <source>Status</source>
         <translation>Estado</translation>
     </message>
@@ -10778,64 +10788,64 @@ Use %2</source>
         <translation type="vanished">Seleccione el archivo de origen</translation>
     </message>
     <message>
-        <location filename="../gen_hash_dlg.cpp" line="126"/>
+        <location filename="../gen_hash_dlg.cpp" line="132"/>
         <source>Hex value</source>
         <translation>Valor hexadecimal</translation>
     </message>
     <message>
-        <location filename="../gen_hash_dlg.cpp" line="129"/>
+        <location filename="../gen_hash_dlg.cpp" line="135"/>
         <source>Find the target file</source>
         <translation>Seleccione el archivo de destino</translation>
     </message>
     <message>
-        <location filename="../gen_hash_dlg.cpp" line="225"/>
+        <location filename="../gen_hash_dlg.cpp" line="231"/>
         <source>Digest creation successful</source>
         <translation>Digest generado correctamente</translation>
     </message>
     <message>
-        <location filename="../gen_hash_dlg.cpp" line="231"/>
+        <location filename="../gen_hash_dlg.cpp" line="237"/>
         <source>Digest generation failed: %1</source>
         <translation>Error al generar Digest: %1</translation>
     </message>
     <message>
-        <location filename="../gen_hash_dlg.cpp" line="329"/>
+        <location filename="../gen_hash_dlg.cpp" line="335"/>
         <source>Digest value creation succeeded</source>
         <translation>Resumen generado correctamente</translation>
     </message>
     <message>
-        <location filename="../gen_hash_dlg.cpp" line="334"/>
+        <location filename="../gen_hash_dlg.cpp" line="340"/>
         <source>Failed to generate Digest value : %1</source>
         <translation>Error al generar el valor de resumen: %1</translation>
     </message>
     <message>
-        <location filename="../gen_hash_dlg.cpp" line="445"/>
+        <location filename="../gen_hash_dlg.cpp" line="451"/>
         <source>Select input file</source>
         <translation>Seleccione el archivo de entrada</translation>
     </message>
     <message>
-        <location filename="../gen_hash_dlg.cpp" line="456"/>
-        <location filename="../gen_hash_dlg.cpp" line="585"/>
+        <location filename="../gen_hash_dlg.cpp" line="462"/>
+        <location filename="../gen_hash_dlg.cpp" line="591"/>
         <source>file is empty</source>
         <translation>El archivo está vacío</translation>
     </message>
     <message>
-        <location filename="../gen_hash_dlg.cpp" line="469"/>
-        <location filename="../gen_hash_dlg.cpp" line="550"/>
+        <location filename="../gen_hash_dlg.cpp" line="475"/>
+        <location filename="../gen_hash_dlg.cpp" line="556"/>
         <source>failed to run init: %1</source>
         <translation>Error al ejecutar la inicialización (Init): %1</translation>
     </message>
     <message>
-        <location filename="../gen_hash_dlg.cpp" line="477"/>
+        <location filename="../gen_hash_dlg.cpp" line="483"/>
         <source>failed to read file:%1</source>
         <translation>Error al leer el archivo: %1</translation>
     </message>
     <message>
-        <location filename="../gen_hash_dlg.cpp" line="493"/>
+        <location filename="../gen_hash_dlg.cpp" line="499"/>
         <source>failed to read file: %1</source>
         <translation>Error al leer el archivo: %1</translation>
     </message>
     <message>
-        <location filename="../gen_hash_dlg.cpp" line="562"/>
+        <location filename="../gen_hash_dlg.cpp" line="568"/>
         <source>Thread task is running</source>
         <translation>La tarea del hilo se está ejecutando</translation>
     </message>
@@ -10844,7 +10854,7 @@ Use %2</source>
         <translation type="vanished">Error al leer el archivo: %1</translation>
     </message>
     <message>
-        <location filename="../gen_hash_dlg.cpp" line="574"/>
+        <location filename="../gen_hash_dlg.cpp" line="580"/>
         <source>Find source file</source>
         <translation>Seleccione el archivo de origen</translation>
     </message>
@@ -11052,7 +11062,7 @@ Use %2</source>
     </message>
     <message>
         <location filename="../gen_mac_dlg.ui" line="1052"/>
-        <location filename="../gen_mac_dlg.cpp" line="880"/>
+        <location filename="../gen_mac_dlg.cpp" line="887"/>
         <source>MAC</source>
         <translation>MAC</translation>
     </message>
@@ -11141,7 +11151,7 @@ Use %2</source>
     </message>
     <message>
         <location filename="../gen_mac_dlg.ui" line="1045"/>
-        <location filename="../gen_mac_dlg.cpp" line="888"/>
+        <location filename="../gen_mac_dlg.cpp" line="895"/>
         <source>Verify</source>
         <translation>Verificar</translation>
     </message>
@@ -11152,8 +11162,8 @@ Use %2</source>
     </message>
     <message>
         <location filename="../gen_mac_dlg.ui" line="815"/>
-        <location filename="../gen_mac_dlg.cpp" line="479"/>
-        <location filename="../gen_mac_dlg.cpp" line="937"/>
+        <location filename="../gen_mac_dlg.cpp" line="486"/>
+        <location filename="../gen_mac_dlg.cpp" line="944"/>
         <source>Status</source>
         <translation>Estado</translation>
     </message>
@@ -11162,93 +11172,93 @@ Use %2</source>
         <translation type="vanished">Seleccione el archivo de origen</translation>
     </message>
     <message>
-        <location filename="../gen_mac_dlg.cpp" line="132"/>
+        <location filename="../gen_mac_dlg.cpp" line="139"/>
         <source>Hex value</source>
         <translation>Valor hexadecimal</translation>
     </message>
     <message>
-        <location filename="../gen_mac_dlg.cpp" line="133"/>
+        <location filename="../gen_mac_dlg.cpp" line="140"/>
         <source>Select KeyList key</source>
         <translation>Seleccionar clave de la lista de claves</translation>
     </message>
     <message>
-        <location filename="../gen_mac_dlg.cpp" line="134"/>
+        <location filename="../gen_mac_dlg.cpp" line="141"/>
         <source>Find the target file</source>
         <translation>Seleccione el archivo de destino</translation>
     </message>
     <message>
-        <location filename="../gen_mac_dlg.cpp" line="200"/>
-        <location filename="../gen_mac_dlg.cpp" line="579"/>
+        <location filename="../gen_mac_dlg.cpp" line="207"/>
+        <location filename="../gen_mac_dlg.cpp" line="586"/>
         <source>Select symmetric key</source>
         <translation>Seleccione la clave simétrica</translation>
     </message>
     <message>
-        <location filename="../gen_mac_dlg.cpp" line="223"/>
+        <location filename="../gen_mac_dlg.cpp" line="230"/>
         <source>Enter a key value</source>
         <translation>Introduzca el valor de la clave</translation>
     </message>
     <message>
-        <location filename="../gen_mac_dlg.cpp" line="242"/>
-        <location filename="../gen_mac_dlg.cpp" line="264"/>
-        <location filename="../gen_mac_dlg.cpp" line="618"/>
+        <location filename="../gen_mac_dlg.cpp" line="249"/>
+        <location filename="../gen_mac_dlg.cpp" line="271"/>
+        <location filename="../gen_mac_dlg.cpp" line="625"/>
         <source>failed to get cipher name: %1</source>
         <translation>Error al obtener el nombre del cifrado: %1</translation>
     </message>
     <message>
-        <location filename="../gen_mac_dlg.cpp" line="270"/>
-        <location filename="../gen_mac_dlg.cpp" line="638"/>
+        <location filename="../gen_mac_dlg.cpp" line="277"/>
+        <location filename="../gen_mac_dlg.cpp" line="645"/>
         <source>Enter an IV value</source>
         <translation>Introduzca el IV</translation>
     </message>
     <message>
-        <location filename="../gen_mac_dlg.cpp" line="386"/>
-        <location filename="../gen_mac_dlg.cpp" line="561"/>
+        <location filename="../gen_mac_dlg.cpp" line="393"/>
+        <location filename="../gen_mac_dlg.cpp" line="568"/>
         <source>Enter MAC value</source>
         <translation>Introduzca el valor MAC</translation>
     </message>
     <message>
-        <location filename="../gen_mac_dlg.cpp" line="441"/>
-        <location filename="../gen_mac_dlg.cpp" line="675"/>
+        <location filename="../gen_mac_dlg.cpp" line="448"/>
+        <location filename="../gen_mac_dlg.cpp" line="682"/>
         <source>MAC verification successful</source>
         <translation>Verificación MAC correcta</translation>
     </message>
     <message>
-        <location filename="../gen_mac_dlg.cpp" line="446"/>
-        <location filename="../gen_mac_dlg.cpp" line="462"/>
-        <location filename="../gen_mac_dlg.cpp" line="680"/>
-        <location filename="../gen_mac_dlg.cpp" line="694"/>
+        <location filename="../gen_mac_dlg.cpp" line="453"/>
+        <location filename="../gen_mac_dlg.cpp" line="469"/>
+        <location filename="../gen_mac_dlg.cpp" line="687"/>
+        <location filename="../gen_mac_dlg.cpp" line="701"/>
         <source>Failed to verify MAC value: %1</source>
         <translation>Error en la verificación MAC: %1</translation>
     </message>
     <message>
-        <location filename="../gen_mac_dlg.cpp" line="452"/>
-        <location filename="../gen_mac_dlg.cpp" line="686"/>
+        <location filename="../gen_mac_dlg.cpp" line="459"/>
+        <location filename="../gen_mac_dlg.cpp" line="693"/>
         <source>MAC value generation succeeded</source>
         <translation>MAC generado correctamente</translation>
     </message>
     <message>
-        <location filename="../gen_mac_dlg.cpp" line="466"/>
-        <location filename="../gen_mac_dlg.cpp" line="699"/>
+        <location filename="../gen_mac_dlg.cpp" line="473"/>
+        <location filename="../gen_mac_dlg.cpp" line="706"/>
         <source>Failed to generate MAC value: %1</source>
         <translation>Error al generar el valor MAC: %1</translation>
     </message>
     <message>
-        <location filename="../gen_mac_dlg.cpp" line="602"/>
+        <location filename="../gen_mac_dlg.cpp" line="609"/>
         <source>Please Enter a key value</source>
         <translation>Introduzca el valor de la clave</translation>
     </message>
     <message>
-        <location filename="../gen_mac_dlg.cpp" line="736"/>
+        <location filename="../gen_mac_dlg.cpp" line="743"/>
         <source>Select an input file</source>
         <translation>Seleccione el archivo de entrada</translation>
     </message>
     <message>
-        <location filename="../gen_mac_dlg.cpp" line="778"/>
+        <location filename="../gen_mac_dlg.cpp" line="785"/>
         <source>failed to read file: %1</source>
         <translation>Error al leer el archivo: %1</translation>
     </message>
     <message>
-        <location filename="../gen_mac_dlg.cpp" line="964"/>
+        <location filename="../gen_mac_dlg.cpp" line="971"/>
         <source>Thread task is running</source>
         <translation>La tarea del hilo se está ejecutando</translation>
     </message>
@@ -11257,7 +11267,7 @@ Use %2</source>
         <translation type="vanished">Error al leer el archivo: %1</translation>
     </message>
     <message>
-        <location filename="../gen_mac_dlg.cpp" line="977"/>
+        <location filename="../gen_mac_dlg.cpp" line="984"/>
         <source>Find source file</source>
         <translation>Seleccione el archivo de origen</translation>
     </message>
@@ -13743,7 +13753,7 @@ Use %2</source>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="419"/>
-        <location filename="../lcn_info_dlg.cpp" line="788"/>
+        <location filename="../lcn_info_dlg.cpp" line="791"/>
         <source>Get</source>
         <translation>Obtener</translation>
     </message>
@@ -13790,17 +13800,17 @@ Use %2</source>
         <translation type="vanished">Introduzca el correo electrónico</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="577"/>
+        <location filename="../lcn_info_dlg.cpp" line="582"/>
         <source>Please enter a license key</source>
         <translation>Introduzca la clave de licencia</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="586"/>
+        <location filename="../lcn_info_dlg.cpp" line="591"/>
         <source>failed to get license %1 : %2</source>
         <translation>Error al obtener la licencia %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="722"/>
+        <location filename="../lcn_info_dlg.cpp" line="725"/>
         <source>failed to renew license %1 : %2</source>
         <translation>Error al renovar la licencia %1 : %2</translation>
     </message>
@@ -13813,7 +13823,7 @@ Use %2</source>
         <translation type="vanished">Este %1 es una versión con licencia</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="131"/>
+        <location filename="../lcn_info_dlg.cpp" line="134"/>
         <source>[Expired:%1]</source>
         <translation>[Fecha de caducidad: %1]</translation>
     </message>
@@ -13826,50 +13836,50 @@ Use %2</source>
         <translation type="vanished">Esta es la versión %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="117"/>
-        <location filename="../lcn_info_dlg.cpp" line="122"/>
+        <location filename="../lcn_info_dlg.cpp" line="120"/>
+        <location filename="../lcn_info_dlg.cpp" line="125"/>
         <source>This is the %1 edition</source>
         <translation>Esta es la edición %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="225"/>
+        <location filename="../lcn_info_dlg.cpp" line="229"/>
         <source>Notice: </source>
         <translation>Aviso:</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="570"/>
+        <location filename="../lcn_info_dlg.cpp" line="575"/>
         <source>Please enter an email</source>
         <translation>Introduzca el correo electrónico</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="597"/>
+        <location filename="../lcn_info_dlg.cpp" line="600"/>
         <source>failed to parse license [%1]</source>
         <translation>Error al analizar la licencia: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="605"/>
+        <location filename="../lcn_info_dlg.cpp" line="610"/>
         <source>The license is not valid:%1</source>
         <translation>La licencia no es válida: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="617"/>
-        <location filename="../lcn_info_dlg.cpp" line="733"/>
+        <location filename="../lcn_info_dlg.cpp" line="622"/>
+        <location filename="../lcn_info_dlg.cpp" line="736"/>
         <source>Your current license has a longer usage period.</source>
         <translation>La licencia actual tiene un periodo más largo.</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="635"/>
-        <location filename="../lcn_info_dlg.cpp" line="758"/>
+        <location filename="../lcn_info_dlg.cpp" line="642"/>
+        <location filename="../lcn_info_dlg.cpp" line="761"/>
         <source>The license changed. Restart now to apply it?</source>
         <translation>La licencia ha cambiado. ¿Desea reiniciar para aplicarla?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="656"/>
+        <location filename="../lcn_info_dlg.cpp" line="659"/>
         <source>An email address is required to issue a free license.</source>
         <translation>Se necesita una dirección de correo electrónico para la licencia gratuita</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="661"/>
+        <location filename="../lcn_info_dlg.cpp" line="664"/>
         <source>Would you like to request a free license?</source>
         <translation>¿Desea solicitar una licencia gratuita?</translation>
     </message>
@@ -13878,27 +13888,27 @@ Use %2</source>
         <translation type="vanished">Introduzca el correo</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="668"/>
+        <location filename="../lcn_info_dlg.cpp" line="671"/>
         <source>failed to get free license %1 : %2</source>
         <translation>Error al obtener la licencia gratuita %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="681"/>
+        <location filename="../lcn_info_dlg.cpp" line="684"/>
         <source>A free license has been issued. Restart to apply it?</source>
         <translation>Se emitió la licencia gratuita. ¿Desea reiniciar?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="710"/>
+        <location filename="../lcn_info_dlg.cpp" line="713"/>
         <source>There is currently no license.</source>
         <translation>Actualmente no hay licencia</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="784"/>
+        <location filename="../lcn_info_dlg.cpp" line="787"/>
         <source>Find</source>
         <translation>Examinar</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="746"/>
+        <location filename="../lcn_info_dlg.cpp" line="749"/>
         <source>License is invalid : %1</source>
         <translation>La licencia no es válida: %1</translation>
     </message>
@@ -13907,19 +13917,19 @@ Use %2</source>
         <translation type="vanished">Este %1 es una versión sin licencia</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="767"/>
+        <location filename="../lcn_info_dlg.cpp" line="770"/>
         <source>Are you sure you want to remove invalid license information?</source>
         <translation>¿Desea quitar la licencia no válida?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="774"/>
+        <location filename="../lcn_info_dlg.cpp" line="777"/>
         <source>Remove invalid license settings</source>
         <translation>Quitar configuración de licencia no válida</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="467"/>
-        <location filename="../lcn_info_dlg.cpp" line="561"/>
-        <location filename="../lcn_info_dlg.cpp" line="702"/>
+        <location filename="../lcn_info_dlg.cpp" line="471"/>
+        <location filename="../lcn_info_dlg.cpp" line="566"/>
+        <location filename="../lcn_info_dlg.cpp" line="705"/>
         <source>This service is not yet supported.</source>
         <translation>Este servicio aún no es compatible</translation>
     </message>
@@ -19653,107 +19663,107 @@ Only RSA is supported.</source>
         <translation type="vanished">Todos los archivos (*.*)</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="543"/>
+        <location filename="../ber_applet.cpp" line="551"/>
         <source>Cert Files</source>
         <translation>Archivos de certificado</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="548"/>
+        <location filename="../ber_applet.cpp" line="556"/>
         <source>CRL Files</source>
         <translation>Archivos CRL</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="553"/>
+        <location filename="../ber_applet.cpp" line="561"/>
         <source>CSR Files</source>
         <translation>Archivos de solicitud</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="558"/>
-        <location filename="../ber_applet.cpp" line="623"/>
+        <location filename="../ber_applet.cpp" line="566"/>
+        <location filename="../ber_applet.cpp" line="631"/>
         <source>PrivateKey Files</source>
         <translation>Archivos de clave privada</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="563"/>
-        <location filename="../ber_applet.cpp" line="627"/>
+        <location filename="../ber_applet.cpp" line="571"/>
+        <location filename="../ber_applet.cpp" line="635"/>
         <source>PKCS8 Files</source>
         <translation>Archivos PKCS8</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="568"/>
+        <location filename="../ber_applet.cpp" line="576"/>
         <source>Text Files</source>
         <translation>Archivos de texto</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="573"/>
+        <location filename="../ber_applet.cpp" line="581"/>
         <source>BER Files</source>
         <translation>Archivos BER</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="578"/>
+        <location filename="../ber_applet.cpp" line="586"/>
         <source>Config Files</source>
         <translation>Archivos de configuración</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="583"/>
-        <location filename="../ber_applet.cpp" line="631"/>
+        <location filename="../ber_applet.cpp" line="591"/>
+        <location filename="../ber_applet.cpp" line="639"/>
         <source>PFX Files</source>
         <translation>Archivos PFX</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="588"/>
+        <location filename="../ber_applet.cpp" line="596"/>
         <source>Binary Files</source>
         <translation>Archivos binarios</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="593"/>
+        <location filename="../ber_applet.cpp" line="601"/>
         <source>PKCS7 Files</source>
         <translation>Archivos PKCS7</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="598"/>
+        <location filename="../ber_applet.cpp" line="606"/>
         <source>JSON Files</source>
         <translation>Archivos JSON</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="603"/>
+        <location filename="../ber_applet.cpp" line="611"/>
         <source>XML Files</source>
         <translation>Archivos XML</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="608"/>
+        <location filename="../ber_applet.cpp" line="616"/>
         <source>PDF Files</source>
         <translation>Archivos PDF</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="613"/>
+        <location filename="../ber_applet.cpp" line="621"/>
         <source>License Files</source>
         <translation>Archivos de licencia</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="618"/>
+        <location filename="../ber_applet.cpp" line="626"/>
         <source>DH Parameter Files</source>
         <translation>Archivos de parámetros DH</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="636"/>
+        <location filename="../ber_applet.cpp" line="644"/>
         <source>All Files (*.*)</source>
         <translation>Todos los archivos (*.*)</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="655"/>
-        <location filename="../ber_applet.cpp" line="679"/>
+        <location filename="../ber_applet.cpp" line="663"/>
+        <location filename="../ber_applet.cpp" line="687"/>
         <source>Open %1</source>
         <translation>Abrir %1</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="704"/>
-        <location filename="../ber_applet.cpp" line="733"/>
+        <location filename="../ber_applet.cpp" line="712"/>
+        <location filename="../ber_applet.cpp" line="741"/>
         <source>Save %1</source>
         <translation>Guardar %1</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="754"/>
+        <location filename="../ber_applet.cpp" line="762"/>
         <source>Open Directory</source>
         <translation>Abrir directorio</translation>
     </message>
@@ -21546,17 +21556,22 @@ Only RSA is supported.</source>
         <translation>Introduzca la parte compartida</translation>
     </message>
     <message>
-        <location filename="../sss_dlg.cpp" line="296"/>
+        <location filename="../sss_dlg.cpp" line="259"/>
+        <source>If it begins with a 0x00 value, that 0x00 value will be ignored. Would you like to continue?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sss_dlg.cpp" line="302"/>
         <source>Key split successfully</source>
         <translation>Clave dividida correctamente</translation>
     </message>
     <message>
-        <location filename="../sss_dlg.cpp" line="339"/>
+        <location filename="../sss_dlg.cpp" line="345"/>
         <source>%1 shares are required</source>
         <translation>Se requieren %1 partes</translation>
     </message>
     <message>
-        <location filename="../sss_dlg.cpp" line="382"/>
+        <location filename="../sss_dlg.cpp" line="388"/>
         <source>Key joined successfully</source>
         <translation>Clave combinada correctamente</translation>
     </message>
@@ -21566,7 +21581,7 @@ Only RSA is supported.</source>
     </message>
     <message>
         <location filename="../sss_dlg.cpp" line="224"/>
-        <location filename="../sss_dlg.cpp" line="318"/>
+        <location filename="../sss_dlg.cpp" line="324"/>
         <source>Enter a threshold</source>
         <translation>Introduzca el umbral</translation>
     </message>
@@ -21595,12 +21610,12 @@ Only RSA is supported.</source>
         <translation>Introduzca el número de partes</translation>
     </message>
     <message>
-        <location filename="../sss_dlg.cpp" line="264"/>
+        <location filename="../sss_dlg.cpp" line="270"/>
         <source>Prime value must be greater than the source value</source>
         <translation>El valor primo debe ser mayor que el valor de origen</translation>
     </message>
     <message>
-        <location filename="../sss_dlg.cpp" line="272"/>
+        <location filename="../sss_dlg.cpp" line="278"/>
         <source>failed to split key: %1</source>
         <translation>Error al dividir la clave : %1</translation>
     </message>
@@ -21613,7 +21628,7 @@ Only RSA is supported.</source>
         <translation type="vanished">Se requieren datos %1</translation>
     </message>
     <message>
-        <location filename="../sss_dlg.cpp" line="372"/>
+        <location filename="../sss_dlg.cpp" line="378"/>
         <source>failed to join key: %1</source>
         <translation>Error al combinar la clave : %1</translation>
     </message>
@@ -21622,12 +21637,12 @@ Only RSA is supported.</source>
         <translation type="vanished">Clave combinada correctamente</translation>
     </message>
     <message>
-        <location filename="../sss_dlg.cpp" line="420"/>
+        <location filename="../sss_dlg.cpp" line="426"/>
         <source>Copy</source>
         <translation>Copiar</translation>
     </message>
     <message>
-        <location filename="../sss_dlg.cpp" line="486"/>
+        <location filename="../sss_dlg.cpp" line="492"/>
         <source>Enter a prime value</source>
         <translation>Introduzca un valor primo</translation>
     </message>
@@ -21636,12 +21651,12 @@ Only RSA is supported.</source>
         <translation type="vanished">Introduzca el número primo</translation>
     </message>
     <message>
-        <location filename="../sss_dlg.cpp" line="502"/>
+        <location filename="../sss_dlg.cpp" line="508"/>
         <source>The value is prime</source>
         <translation>Este valor es un número primo.</translation>
     </message>
     <message>
-        <location filename="../sss_dlg.cpp" line="504"/>
+        <location filename="../sss_dlg.cpp" line="510"/>
         <source>The value is not prime</source>
         <translation>Este valor no es un número primo.</translation>
     </message>
@@ -21650,13 +21665,13 @@ Only RSA is supported.</source>
         <translation type="vanished">Error al dividir la clave : %1</translation>
     </message>
     <message>
-        <location filename="../sss_dlg.cpp" line="332"/>
+        <location filename="../sss_dlg.cpp" line="338"/>
         <source>Two or more shared values are required</source>
         <translation>Se requieren al menos 2 partes compartidas</translation>
     </message>
     <message>
         <location filename="../sss_dlg.cpp" line="231"/>
-        <location filename="../sss_dlg.cpp" line="325"/>
+        <location filename="../sss_dlg.cpp" line="331"/>
         <source>Enter a prime number</source>
         <translation>Introduzca el valor primo</translation>
     </message>
@@ -21687,7 +21702,7 @@ Only RSA is supported.</source>
         <translation type="vanished">Introduzca el valor de origen</translation>
     </message>
     <message>
-        <location filename="../sss_dlg.cpp" line="417"/>
+        <location filename="../sss_dlg.cpp" line="423"/>
         <source>Delete</source>
         <translation>Eliminar</translation>
     </message>
@@ -21998,7 +22013,7 @@ Only RSA is supported.</source>
     </message>
     <message>
         <location filename="../sign_verify_dlg.ui" line="919"/>
-        <location filename="../sign_verify_dlg.cpp" line="1392"/>
+        <location filename="../sign_verify_dlg.cpp" line="1399"/>
         <source>Status</source>
         <translation>Estado</translation>
     </message>
@@ -22057,7 +22072,7 @@ Only RSA is supported.</source>
     </message>
     <message>
         <location filename="../sign_verify_dlg.ui" line="32"/>
-        <location filename="../sign_verify_dlg.cpp" line="1536"/>
+        <location filename="../sign_verify_dlg.cpp" line="1538"/>
         <source>Use KeyPairMan key</source>
         <translation>Usar claves de KeyPairMan</translation>
     </message>
@@ -22107,7 +22122,7 @@ Only RSA is supported.</source>
     <message>
         <location filename="../sign_verify_dlg.ui" line="1220"/>
         <location filename="../sign_verify_dlg.ui" line="1227"/>
-        <location filename="../sign_verify_dlg.cpp" line="1175"/>
+        <location filename="../sign_verify_dlg.cpp" line="1182"/>
         <source>Sign</source>
         <translation>Firma</translation>
     </message>
@@ -22128,7 +22143,7 @@ Only RSA is supported.</source>
         <translation>Update</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1371"/>
+        <location filename="../sign_verify_dlg.cpp" line="1378"/>
         <source>Certificate</source>
         <translation>Certificado</translation>
     </message>
@@ -22169,23 +22184,23 @@ Only RSA is supported.</source>
         <translation type="vanished">Seleccione el certificado</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="208"/>
-        <location filename="../sign_verify_dlg.cpp" line="1249"/>
+        <location filename="../sign_verify_dlg.cpp" line="214"/>
+        <location filename="../sign_verify_dlg.cpp" line="1256"/>
         <source>select a private key</source>
         <translation>Seleccione la clave privada</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="216"/>
+        <location filename="../sign_verify_dlg.cpp" line="222"/>
         <source>failed to read private key: %1</source>
         <translation>Error al leer la clave privada: %1</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="226"/>
+        <location filename="../sign_verify_dlg.cpp" line="232"/>
         <source>Enter a password</source>
         <translation>Debe introducir la contraseña</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="235"/>
+        <location filename="../sign_verify_dlg.cpp" line="241"/>
         <source>failed to decrypt private key:%1</source>
         <translation>Error al descifrar la clave privada: %1</translation>
     </message>
@@ -22198,16 +22213,16 @@ Only RSA is supported.</source>
         <translation type="vanished">Seleccione el certificado de firma</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="179"/>
-        <location filename="../sign_verify_dlg.cpp" line="277"/>
-        <location filename="../sign_verify_dlg.cpp" line="290"/>
+        <location filename="../sign_verify_dlg.cpp" line="185"/>
+        <location filename="../sign_verify_dlg.cpp" line="283"/>
+        <location filename="../sign_verify_dlg.cpp" line="296"/>
         <source>Select a private key</source>
         <translation>Seleccione la clave privada</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="180"/>
-        <location filename="../sign_verify_dlg.cpp" line="354"/>
-        <location filename="../sign_verify_dlg.cpp" line="1311"/>
+        <location filename="../sign_verify_dlg.cpp" line="186"/>
+        <location filename="../sign_verify_dlg.cpp" line="360"/>
+        <location filename="../sign_verify_dlg.cpp" line="1318"/>
         <source>Select a certificate</source>
         <translation>Seleccione el certificado</translation>
     </message>
@@ -22220,7 +22235,7 @@ Only RSA is supported.</source>
         <translation type="vanished">Seleccionar certificado del gestor de certificados</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="181"/>
+        <location filename="../sign_verify_dlg.cpp" line="187"/>
         <source>Find the target file</source>
         <translation>Seleccione el archivo de destino</translation>
     </message>
@@ -22229,85 +22244,85 @@ Only RSA is supported.</source>
         <translation type="vanished">Seleccione el par de claves</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="177"/>
+        <location filename="../sign_verify_dlg.cpp" line="183"/>
         <source>Hex value</source>
         <translation>Valor hexadecimal</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="371"/>
+        <location filename="../sign_verify_dlg.cpp" line="377"/>
         <source>Select a public key</source>
         <translation>Seleccione la clave pública</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="456"/>
+        <location filename="../sign_verify_dlg.cpp" line="462"/>
         <source>%1 does not support this feature[Init-Update-Final]
 Use %2</source>
         <translation>%1 no admite el modo [Init-Update-Final]\nUse %2</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="648"/>
+        <location filename="../sign_verify_dlg.cpp" line="655"/>
         <source>Verification successful</source>
         <translation>Verificación correcta</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="650"/>
+        <location filename="../sign_verify_dlg.cpp" line="657"/>
         <source>Verification failed [%1]</source>
         <translation>Error de verificación [%1]</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="172"/>
+        <location filename="../sign_verify_dlg.cpp" line="178"/>
         <source>This combo is for RSA, ECDSA, and DSA</source>
         <translation>Esta lista es para RSA, ECDSA y DSA</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="332"/>
+        <location filename="../sign_verify_dlg.cpp" line="338"/>
         <source>failed to read a certificate or public key: %1</source>
         <translation>Error al leer el certificado o la clave pública: %1</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="466"/>
-        <location filename="../sign_verify_dlg.cpp" line="750"/>
+        <location filename="../sign_verify_dlg.cpp" line="472"/>
+        <location filename="../sign_verify_dlg.cpp" line="757"/>
         <source>SM2 must use SM3 hash. Would you like to change the hash to SM3?</source>
         <translation>SM2 debe usar el hash SM3. ¿Desea cambiar el hash a SM3?</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="480"/>
-        <location filename="../sign_verify_dlg.cpp" line="740"/>
+        <location filename="../sign_verify_dlg.cpp" line="486"/>
+        <location filename="../sign_verify_dlg.cpp" line="747"/>
         <source>Please specify a hash</source>
         <translation>Especifique el hash</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="616"/>
+        <location filename="../sign_verify_dlg.cpp" line="623"/>
         <source>Signature creation successful</source>
         <translation>Firma generada correctamente</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="624"/>
+        <location filename="../sign_verify_dlg.cpp" line="631"/>
         <source>Signature generation failed: %1</source>
         <translation>Error al generar la firma: %1</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="822"/>
+        <location filename="../sign_verify_dlg.cpp" line="829"/>
         <source>Signature value creation succeeded</source>
         <translation>Valor de firma generado correctamente</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="828"/>
+        <location filename="../sign_verify_dlg.cpp" line="835"/>
         <source>Failed to generate Signature value : %1</source>
         <translation>Error al generar el valor de firma: %1</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="888"/>
+        <location filename="../sign_verify_dlg.cpp" line="895"/>
         <source>Verification was successful</source>
         <translation>Verificación correcta</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="894"/>
+        <location filename="../sign_verify_dlg.cpp" line="901"/>
         <source>Verification failed : %1</source>
         <translation>Error de verificación: %1</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="925"/>
+        <location filename="../sign_verify_dlg.cpp" line="932"/>
         <source>Select a source file</source>
         <translation>Seleccione un archivo de origen</translation>
     </message>
@@ -22316,7 +22331,7 @@ Use %2</source>
         <translation type="vanished">Seleccione el archivo de origen</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="967"/>
+        <location filename="../sign_verify_dlg.cpp" line="974"/>
         <source>failed to read file: %1</source>
         <translation>Error al leer el archivo: %1</translation>
     </message>
@@ -22325,104 +22340,104 @@ Use %2</source>
         <translation type="vanished">Error al leer el archivo: %1</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1050"/>
+        <location filename="../sign_verify_dlg.cpp" line="1057"/>
         <source>Enter your data</source>
         <translation>Introduzca los datos</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1061"/>
+        <location filename="../sign_verify_dlg.cpp" line="1068"/>
         <source>The input length(%1) and digest length(%2) do not match. Do you want to continue?</source>
         <translation>La longitud de entrada (%1) no coincide con la longitud del resumen (%2). ¿Desea continuar?</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1075"/>
-        <location filename="../sign_verify_dlg.cpp" line="1117"/>
+        <location filename="../sign_verify_dlg.cpp" line="1082"/>
+        <location filename="../sign_verify_dlg.cpp" line="1124"/>
         <source>This key algorithm (%1) is not supported</source>
         <translation>Este algoritmo de clave (%1) no es compatible</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1140"/>
+        <location filename="../sign_verify_dlg.cpp" line="1147"/>
         <source>VerifyDigest successful</source>
         <translation>VerifyDigest correcto</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1142"/>
+        <location filename="../sign_verify_dlg.cpp" line="1149"/>
         <source>VerifyDigest failure</source>
         <translation>Error de VerifyDigest</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1173"/>
+        <location filename="../sign_verify_dlg.cpp" line="1180"/>
         <source>Asymmetric Signature</source>
         <translation>Firma asimétrica</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1195"/>
+        <location filename="../sign_verify_dlg.cpp" line="1202"/>
         <source>Asymmetric Verification</source>
         <translation>Verificación asimétrica</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1465"/>
+        <location filename="../sign_verify_dlg.cpp" line="1472"/>
         <source>Thread task is running</source>
         <translation>La tarea del hilo se está ejecutando</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1534"/>
+        <location filename="../sign_verify_dlg.cpp" line="1536"/>
         <source>Use CertMan key</source>
         <translation>Usar claves de CertMan</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1543"/>
+        <location filename="../sign_verify_dlg.cpp" line="1545"/>
         <source>Use file key</source>
         <translation>Usar clave de archivo</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="323"/>
-        <location filename="../sign_verify_dlg.cpp" line="1275"/>
+        <location filename="../sign_verify_dlg.cpp" line="329"/>
+        <location filename="../sign_verify_dlg.cpp" line="1282"/>
         <source>Select a certificate or public key</source>
         <translation>Seleccione el certificado o la clave pública</translation>
     </message>
     <message>
         <location filename="../sign_verify_dlg.ui" line="1234"/>
-        <location filename="../sign_verify_dlg.cpp" line="1176"/>
+        <location filename="../sign_verify_dlg.cpp" line="1183"/>
         <source>SignDigest</source>
         <translation>SignDigest</translation>
     </message>
     <message>
         <location filename="../sign_verify_dlg.ui" line="1194"/>
-        <location filename="../sign_verify_dlg.cpp" line="1197"/>
+        <location filename="../sign_verify_dlg.cpp" line="1204"/>
         <source>Verify</source>
         <translation>Verificar</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1198"/>
+        <location filename="../sign_verify_dlg.cpp" line="1205"/>
         <source>VerifyDigest</source>
         <translation>VerifyDigest</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1258"/>
-        <location filename="../sign_verify_dlg.cpp" line="1283"/>
-        <location filename="../sign_verify_dlg.cpp" line="1320"/>
-        <location filename="../sign_verify_dlg.cpp" line="1364"/>
+        <location filename="../sign_verify_dlg.cpp" line="1265"/>
+        <location filename="../sign_verify_dlg.cpp" line="1290"/>
+        <location filename="../sign_verify_dlg.cpp" line="1327"/>
+        <location filename="../sign_verify_dlg.cpp" line="1371"/>
         <source>failed to read data</source>
         <translation>Error al leer los datos</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1355"/>
+        <location filename="../sign_verify_dlg.cpp" line="1362"/>
         <source>Select certificate or public key</source>
         <translation>Seleccione el certificado o la clave pública</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1376"/>
+        <location filename="../sign_verify_dlg.cpp" line="1383"/>
         <source>Public key</source>
         <translation>Clave pública</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1380"/>
+        <location filename="../sign_verify_dlg.cpp" line="1387"/>
         <source>%1 type is %2</source>
         <translation>El tipo %1 es %2</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1478"/>
+        <location filename="../sign_verify_dlg.cpp" line="1485"/>
         <source>Find source file</source>
         <translation>Seleccione el archivo de origen</translation>
     </message>
@@ -22431,7 +22446,7 @@ Use %2</source>
         <translation type="vanished">Error al leer los datos</translation>
     </message>
     <message>
-        <location filename="../sign_verify_dlg.cpp" line="1338"/>
+        <location filename="../sign_verify_dlg.cpp" line="1345"/>
         <source>Private Key Type is %1</source>
         <translation>El tipo de clave privada es %1</translation>
     </message>
