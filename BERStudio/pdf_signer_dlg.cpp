@@ -1604,8 +1604,6 @@ void PDFSignerDlg::clickMakeSign()
             mDstPathText->setFocus();
             return;
         }
-
-        QFile::remove( strDstPath );
     }
 
     JS_PDF_getUTCTime( now_t, sUTCTime, sizeof(sUTCTime));
@@ -1791,6 +1789,8 @@ void PDFSignerDlg::clickMakeSign()
             goto end;
         }
     }
+
+    if( dstInfo.exists() ) QFile::remove( strDstPath );;
 
     if( mDSSCheck->isChecked() == true || mDocTimeStampCheck->isChecked() == true )
     {
