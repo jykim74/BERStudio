@@ -201,6 +201,7 @@ int BerApplet::checkLicense()
     time_t now_t = time(NULL);
 
     QString strSID = GetSystemID();
+    char *pJson = NULL;
 
     GetLCNPubKey( &binPubKey );
     JS_BIN_decodeHex( strLicense.toStdString().c_str(), &binEncLCN );
@@ -218,7 +219,8 @@ int BerApplet::checkLicense()
         goto end;
 
 //    ret = JS_LCN_ParseBIN( &binLCN, &license_info_ );
-    ret = JS_LCN_decodeJSON( (const char *)binLCN.pVal, &license_ );
+    JS_BIN_string( &binLCN, &pJson );
+    ret = JS_LCN_decodeJSON( pJson, &license_ );
     if( ret != 0 )
     {
  //       elog( QString( "failed to parse license: %1" ).arg( JERR(ret)));
@@ -252,6 +254,7 @@ end :
     JS_BIN_reset( &binLCN );
     JS_BIN_reset( &binEncLCN );
     JS_BIN_reset( &binPubKey );
+    if( pJson ) JS_free( pJson );
 
     return is_license_;
 }
