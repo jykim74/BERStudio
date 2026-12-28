@@ -651,7 +651,7 @@
     <message>
         <location filename="../acme_client_dlg.cpp" line="1886"/>
         <source>No command type available</source>
-        <translation type="unfinished"></translation>
+        <translation>No hay ningún tipo de comando disponible</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.cpp" line="1958"/>
@@ -676,7 +676,7 @@
     <message>
         <location filename="../acme_client_dlg.cpp" line="2055"/>
         <source>The command %1 does not exist</source>
-        <translation type="unfinished"></translation>
+        <translation>El comando %1 no existe</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.cpp" line="2081"/>
@@ -1974,39 +1974,39 @@
         <translation type="vanished">La licencia no es válida: %1</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="282"/>
-        <location filename="../ber_applet.cpp" line="356"/>
+        <location filename="../ber_applet.cpp" line="285"/>
+        <location filename="../ber_applet.cpp" line="359"/>
         <source>OK</source>
         <translation>Aceptar</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="287"/>
+        <location filename="../ber_applet.cpp" line="290"/>
         <source>Diagnose with AI</source>
         <translation>Diagnosticar con IA</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="366"/>
-        <location filename="../ber_applet.cpp" line="380"/>
-        <location filename="../ber_applet.cpp" line="412"/>
-        <location filename="../ber_applet.cpp" line="436"/>
+        <location filename="../ber_applet.cpp" line="369"/>
+        <location filename="../ber_applet.cpp" line="383"/>
+        <location filename="../ber_applet.cpp" line="415"/>
+        <location filename="../ber_applet.cpp" line="439"/>
         <source>Yes</source>
         <translation>Sí</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="367"/>
-        <location filename="../ber_applet.cpp" line="413"/>
-        <location filename="../ber_applet.cpp" line="437"/>
+        <location filename="../ber_applet.cpp" line="370"/>
+        <location filename="../ber_applet.cpp" line="416"/>
+        <location filename="../ber_applet.cpp" line="440"/>
         <source>No</source>
         <translation>No</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="381"/>
-        <location filename="../ber_applet.cpp" line="414"/>
+        <location filename="../ber_applet.cpp" line="384"/>
+        <location filename="../ber_applet.cpp" line="417"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="402"/>
+        <location filename="../ber_applet.cpp" line="405"/>
         <source>There is an invalid format character: %1</source>
         <translation>Hay caracteres que no cumplen el formato: %1</translation>
     </message>
@@ -13753,7 +13753,7 @@ Use %2</source>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="419"/>
-        <location filename="../lcn_info_dlg.cpp" line="791"/>
+        <location filename="../lcn_info_dlg.cpp" line="794"/>
         <source>Get</source>
         <translation>Obtener</translation>
     </message>
@@ -13800,17 +13800,17 @@ Use %2</source>
         <translation type="vanished">Introduzca el correo electrónico</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="582"/>
+        <location filename="../lcn_info_dlg.cpp" line="583"/>
         <source>Please enter a license key</source>
         <translation>Introduzca la clave de licencia</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="591"/>
+        <location filename="../lcn_info_dlg.cpp" line="592"/>
         <source>failed to get license %1 : %2</source>
         <translation>Error al obtener la licencia %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="725"/>
+        <location filename="../lcn_info_dlg.cpp" line="728"/>
         <source>failed to renew license %1 : %2</source>
         <translation>Error al renovar la licencia %1 : %2</translation>
     </message>
@@ -13847,39 +13847,39 @@ Use %2</source>
         <translation>Aviso:</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="575"/>
+        <location filename="../lcn_info_dlg.cpp" line="576"/>
         <source>Please enter an email</source>
         <translation>Introduzca el correo electrónico</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="600"/>
+        <location filename="../lcn_info_dlg.cpp" line="602"/>
         <source>failed to parse license [%1]</source>
         <translation>Error al analizar la licencia: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="610"/>
+        <location filename="../lcn_info_dlg.cpp" line="612"/>
         <source>The license is not valid:%1</source>
         <translation>La licencia no es válida: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="622"/>
-        <location filename="../lcn_info_dlg.cpp" line="736"/>
+        <location filename="../lcn_info_dlg.cpp" line="624"/>
+        <location filename="../lcn_info_dlg.cpp" line="739"/>
         <source>Your current license has a longer usage period.</source>
         <translation>La licencia actual tiene un periodo más largo.</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="642"/>
-        <location filename="../lcn_info_dlg.cpp" line="761"/>
+        <location filename="../lcn_info_dlg.cpp" line="645"/>
+        <location filename="../lcn_info_dlg.cpp" line="764"/>
         <source>The license changed. Restart now to apply it?</source>
         <translation>La licencia ha cambiado. ¿Desea reiniciar para aplicarla?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="659"/>
+        <location filename="../lcn_info_dlg.cpp" line="662"/>
         <source>An email address is required to issue a free license.</source>
         <translation>Se necesita una dirección de correo electrónico para la licencia gratuita</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="664"/>
+        <location filename="../lcn_info_dlg.cpp" line="667"/>
         <source>Would you like to request a free license?</source>
         <translation>¿Desea solicitar una licencia gratuita?</translation>
     </message>
@@ -13888,27 +13888,27 @@ Use %2</source>
         <translation type="vanished">Introduzca el correo</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="671"/>
+        <location filename="../lcn_info_dlg.cpp" line="674"/>
         <source>failed to get free license %1 : %2</source>
         <translation>Error al obtener la licencia gratuita %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="684"/>
+        <location filename="../lcn_info_dlg.cpp" line="687"/>
         <source>A free license has been issued. Restart to apply it?</source>
         <translation>Se emitió la licencia gratuita. ¿Desea reiniciar?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="713"/>
+        <location filename="../lcn_info_dlg.cpp" line="716"/>
         <source>There is currently no license.</source>
         <translation>Actualmente no hay licencia</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="787"/>
+        <location filename="../lcn_info_dlg.cpp" line="790"/>
         <source>Find</source>
         <translation>Examinar</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="749"/>
+        <location filename="../lcn_info_dlg.cpp" line="752"/>
         <source>License is invalid : %1</source>
         <translation>La licencia no es válida: %1</translation>
     </message>
@@ -13917,19 +13917,19 @@ Use %2</source>
         <translation type="vanished">Este %1 es una versión sin licencia</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="770"/>
+        <location filename="../lcn_info_dlg.cpp" line="773"/>
         <source>Are you sure you want to remove invalid license information?</source>
         <translation>¿Desea quitar la licencia no válida?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="777"/>
+        <location filename="../lcn_info_dlg.cpp" line="780"/>
         <source>Remove invalid license settings</source>
         <translation>Quitar configuración de licencia no válida</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="471"/>
-        <location filename="../lcn_info_dlg.cpp" line="566"/>
-        <location filename="../lcn_info_dlg.cpp" line="705"/>
+        <location filename="../lcn_info_dlg.cpp" line="567"/>
+        <location filename="../lcn_info_dlg.cpp" line="708"/>
         <source>This service is not yet supported.</source>
         <translation>Este servicio aún no es compatible</translation>
     </message>
@@ -18054,14 +18054,14 @@ Use %2</source>
         <translation>El archivo de destino ya existe. ¿Desea continuar?</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1623"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1621"/>
         <location filename="../pdf_signer_dlg.cpp" line="2020"/>
         <location filename="../pdf_signer_dlg.cpp" line="2105"/>
         <source>Enter a password</source>
         <translation>Debe introducir la contraseña</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1636"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1634"/>
         <location filename="../pdf_signer_dlg.cpp" line="1875"/>
         <location filename="../pdf_signer_dlg.cpp" line="2947"/>
         <location filename="../pdf_signer_dlg.cpp" line="3182"/>
@@ -18069,17 +18069,17 @@ Use %2</source>
         <translation>Archivo PDF no válido: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1643"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1641"/>
         <source>This PDF is already signed</source>
         <translation>Este PDF ya está firmado</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1672"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1670"/>
         <source>failed to make unsigned: %1</source>
         <translation>Error al crear Unsigned: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1679"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1677"/>
         <location filename="../pdf_signer_dlg.cpp" line="1909"/>
         <location filename="../pdf_signer_dlg.cpp" line="2984"/>
         <location filename="../pdf_signer_dlg.cpp" line="3219"/>
@@ -18087,12 +18087,12 @@ Use %2</source>
         <translation>Error al obtener el rango de bytes: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1686"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1684"/>
         <source>failed to apply byte range: %1</source>
         <translation>Error al aplicar el rango de bytes: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1699"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1697"/>
         <location filename="../pdf_signer_dlg.cpp" line="1934"/>
         <location filename="../pdf_signer_dlg.cpp" line="3051"/>
         <location filename="../pdf_signer_dlg.cpp" line="3282"/>
@@ -18100,32 +18100,32 @@ Use %2</source>
         <translation>Error al obtener el cuerpo: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1721"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1719"/>
         <source>failed to make signed with TSP: %1</source>
         <translation>Error al crear TSP y Signed: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1738"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1736"/>
         <source>failed to apply CMS: %1</source>
         <translation>Error al aplicar CMS: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1745"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1743"/>
         <source>failed to write file: %1</source>
         <translation>Error al escribir el archivo: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1760"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1758"/>
         <source>failed to append DSS VRI: %1</source>
         <translation>Error al agregar DSS VRI: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1769"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1767"/>
         <source>failed to append DSS: %1</source>
         <translation>Error al agregar DSS: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1790"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1788"/>
         <location filename="../pdf_signer_dlg.cpp" line="2696"/>
         <source>failed to append DocTSP: %1</source>
         <translation>Error al agregar el sello de tiempo de documento: %1</translation>
@@ -18319,7 +18319,7 @@ Use %2</source>
         <translation>Error al obtener TST: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1714"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1712"/>
         <location filename="../pdf_signer_dlg.cpp" line="3009"/>
         <location filename="../pdf_signer_dlg.cpp" line="3244"/>
         <source>failed to get TSP: %1</source>
@@ -19663,107 +19663,107 @@ Only RSA is supported.</source>
         <translation type="vanished">Todos los archivos (*.*)</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="551"/>
+        <location filename="../ber_applet.cpp" line="554"/>
         <source>Cert Files</source>
         <translation>Archivos de certificado</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="556"/>
+        <location filename="../ber_applet.cpp" line="559"/>
         <source>CRL Files</source>
         <translation>Archivos CRL</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="561"/>
+        <location filename="../ber_applet.cpp" line="564"/>
         <source>CSR Files</source>
         <translation>Archivos de solicitud</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="566"/>
-        <location filename="../ber_applet.cpp" line="631"/>
+        <location filename="../ber_applet.cpp" line="569"/>
+        <location filename="../ber_applet.cpp" line="634"/>
         <source>PrivateKey Files</source>
         <translation>Archivos de clave privada</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="571"/>
-        <location filename="../ber_applet.cpp" line="635"/>
+        <location filename="../ber_applet.cpp" line="574"/>
+        <location filename="../ber_applet.cpp" line="638"/>
         <source>PKCS8 Files</source>
         <translation>Archivos PKCS8</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="576"/>
+        <location filename="../ber_applet.cpp" line="579"/>
         <source>Text Files</source>
         <translation>Archivos de texto</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="581"/>
+        <location filename="../ber_applet.cpp" line="584"/>
         <source>BER Files</source>
         <translation>Archivos BER</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="586"/>
+        <location filename="../ber_applet.cpp" line="589"/>
         <source>Config Files</source>
         <translation>Archivos de configuración</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="591"/>
-        <location filename="../ber_applet.cpp" line="639"/>
+        <location filename="../ber_applet.cpp" line="594"/>
+        <location filename="../ber_applet.cpp" line="642"/>
         <source>PFX Files</source>
         <translation>Archivos PFX</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="596"/>
+        <location filename="../ber_applet.cpp" line="599"/>
         <source>Binary Files</source>
         <translation>Archivos binarios</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="601"/>
+        <location filename="../ber_applet.cpp" line="604"/>
         <source>PKCS7 Files</source>
         <translation>Archivos PKCS7</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="606"/>
+        <location filename="../ber_applet.cpp" line="609"/>
         <source>JSON Files</source>
         <translation>Archivos JSON</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="611"/>
+        <location filename="../ber_applet.cpp" line="614"/>
         <source>XML Files</source>
         <translation>Archivos XML</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="616"/>
+        <location filename="../ber_applet.cpp" line="619"/>
         <source>PDF Files</source>
         <translation>Archivos PDF</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="621"/>
+        <location filename="../ber_applet.cpp" line="624"/>
         <source>License Files</source>
         <translation>Archivos de licencia</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="626"/>
+        <location filename="../ber_applet.cpp" line="629"/>
         <source>DH Parameter Files</source>
         <translation>Archivos de parámetros DH</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="644"/>
+        <location filename="../ber_applet.cpp" line="647"/>
         <source>All Files (*.*)</source>
         <translation>Todos los archivos (*.*)</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="663"/>
-        <location filename="../ber_applet.cpp" line="687"/>
+        <location filename="../ber_applet.cpp" line="666"/>
+        <location filename="../ber_applet.cpp" line="690"/>
         <source>Open %1</source>
         <translation>Abrir %1</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="712"/>
-        <location filename="../ber_applet.cpp" line="741"/>
+        <location filename="../ber_applet.cpp" line="715"/>
+        <location filename="../ber_applet.cpp" line="744"/>
         <source>Save %1</source>
         <translation>Guardar %1</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="762"/>
+        <location filename="../ber_applet.cpp" line="765"/>
         <source>Open Directory</source>
         <translation>Abrir directorio</translation>
     </message>
@@ -21558,7 +21558,7 @@ Only RSA is supported.</source>
     <message>
         <location filename="../sss_dlg.cpp" line="259"/>
         <source>If it begins with a 0x00 value, that 0x00 value will be ignored. Would you like to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Si comienza con un valor 0x00, ese valor 0x00 se ignorará. ¿Desea continuar?</translation>
     </message>
     <message>
         <location filename="../sss_dlg.cpp" line="302"/>

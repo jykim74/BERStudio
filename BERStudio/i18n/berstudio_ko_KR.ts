@@ -708,7 +708,7 @@
     <message>
         <location filename="../acme_client_dlg.cpp" line="1886"/>
         <source>No command type available</source>
-        <translation type="unfinished"></translation>
+        <translation>사용 가능한 명령 유형이 없습니다</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.cpp" line="1958"/>
@@ -733,7 +733,7 @@
     <message>
         <location filename="../acme_client_dlg.cpp" line="2055"/>
         <source>The command %1 does not exist</source>
-        <translation type="unfinished"></translation>
+        <translation>명령 %1이(가) 존재하지 않습니다</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.cpp" line="2081"/>
@@ -2231,39 +2231,39 @@ mailto : jykim74@gmail.com</translation>
         <translation type="vanished">라이선스가 맞지 않습니다: %1</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="282"/>
-        <location filename="../ber_applet.cpp" line="356"/>
+        <location filename="../ber_applet.cpp" line="285"/>
+        <location filename="../ber_applet.cpp" line="359"/>
         <source>OK</source>
         <translation>확인</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="287"/>
+        <location filename="../ber_applet.cpp" line="290"/>
         <source>Diagnose with AI</source>
         <translation>AI로 진단하기</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="366"/>
-        <location filename="../ber_applet.cpp" line="380"/>
-        <location filename="../ber_applet.cpp" line="412"/>
-        <location filename="../ber_applet.cpp" line="436"/>
+        <location filename="../ber_applet.cpp" line="369"/>
+        <location filename="../ber_applet.cpp" line="383"/>
+        <location filename="../ber_applet.cpp" line="415"/>
+        <location filename="../ber_applet.cpp" line="439"/>
         <source>Yes</source>
         <translation>예</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="367"/>
-        <location filename="../ber_applet.cpp" line="413"/>
-        <location filename="../ber_applet.cpp" line="437"/>
+        <location filename="../ber_applet.cpp" line="370"/>
+        <location filename="../ber_applet.cpp" line="416"/>
+        <location filename="../ber_applet.cpp" line="440"/>
         <source>No</source>
         <translation>아니오</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="381"/>
-        <location filename="../ber_applet.cpp" line="414"/>
+        <location filename="../ber_applet.cpp" line="384"/>
+        <location filename="../ber_applet.cpp" line="417"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="402"/>
+        <location filename="../ber_applet.cpp" line="405"/>
         <source>There is an invalid format character: %1</source>
         <translation>형식에 맞지 않는 문자가 있습니다: %1</translation>
     </message>
@@ -15334,7 +15334,7 @@ Use %2</source>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="419"/>
-        <location filename="../lcn_info_dlg.cpp" line="791"/>
+        <location filename="../lcn_info_dlg.cpp" line="794"/>
         <source>Get</source>
         <translation>가져오기</translation>
     </message>
@@ -15393,17 +15393,17 @@ Use %2</source>
         <translation type="vanished">이메일을 입력하세요</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="582"/>
+        <location filename="../lcn_info_dlg.cpp" line="583"/>
         <source>Please enter a license key</source>
         <translation>라이센스 키를 입력하세요</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="591"/>
+        <location filename="../lcn_info_dlg.cpp" line="592"/>
         <source>failed to get license %1 : %2</source>
         <translation>라이선스 가져오기 실패 %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="725"/>
+        <location filename="../lcn_info_dlg.cpp" line="728"/>
         <source>failed to renew license %1 : %2</source>
         <translation>라이선스 갱신 실패 %1 : %2</translation>
     </message>
@@ -15452,39 +15452,39 @@ Use %2</source>
         <translation>알림: </translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="575"/>
+        <location filename="../lcn_info_dlg.cpp" line="576"/>
         <source>Please enter an email</source>
         <translation>이메일을 입력하세요</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="600"/>
+        <location filename="../lcn_info_dlg.cpp" line="602"/>
         <source>failed to parse license [%1]</source>
         <translation>라이선스 파싱 실패: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="610"/>
+        <location filename="../lcn_info_dlg.cpp" line="612"/>
         <source>The license is not valid:%1</source>
         <translation>라이선스가 유효하지 않습니다: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="622"/>
-        <location filename="../lcn_info_dlg.cpp" line="736"/>
+        <location filename="../lcn_info_dlg.cpp" line="624"/>
+        <location filename="../lcn_info_dlg.cpp" line="739"/>
         <source>Your current license has a longer usage period.</source>
         <translation>현재 라이선스가 더 긴 기간입니다.</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="642"/>
-        <location filename="../lcn_info_dlg.cpp" line="761"/>
+        <location filename="../lcn_info_dlg.cpp" line="645"/>
+        <location filename="../lcn_info_dlg.cpp" line="764"/>
         <source>The license changed. Restart now to apply it?</source>
         <translation>라이선스가 변경 되었습니다.적용을 위해 다시 시작 하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="659"/>
+        <location filename="../lcn_info_dlg.cpp" line="662"/>
         <source>An email address is required to issue a free license.</source>
         <translation>무료 라이선스 발급을 위해서 이메일 주소가 필요합니다</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="664"/>
+        <location filename="../lcn_info_dlg.cpp" line="667"/>
         <source>Would you like to request a free license?</source>
         <translation>무료 라이선스를 요청 하겠습니까?</translation>
     </message>
@@ -15493,22 +15493,22 @@ Use %2</source>
         <translation type="vanished">메일을 입력하세요</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="671"/>
+        <location filename="../lcn_info_dlg.cpp" line="674"/>
         <source>failed to get free license %1 : %2</source>
         <translation>무료 라이선스 가져오기 실패 %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="684"/>
+        <location filename="../lcn_info_dlg.cpp" line="687"/>
         <source>A free license has been issued. Restart to apply it?</source>
         <translation>무료 라이선스가 발급 되었습니다. 다시 시작 하겠습니까?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="713"/>
+        <location filename="../lcn_info_dlg.cpp" line="716"/>
         <source>There is currently no license.</source>
         <translation>현재 라이선스가 없습니다</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="787"/>
+        <location filename="../lcn_info_dlg.cpp" line="790"/>
         <source>Find</source>
         <translation>찾기</translation>
     </message>
@@ -15517,17 +15517,17 @@ Use %2</source>
         <translation type="vanished">라이선스 갱신 실패: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="749"/>
+        <location filename="../lcn_info_dlg.cpp" line="752"/>
         <source>License is invalid : %1</source>
         <translation>라이선스가 유효하지 않습니다: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="770"/>
+        <location filename="../lcn_info_dlg.cpp" line="773"/>
         <source>Are you sure you want to remove invalid license information?</source>
         <translation>유효하지 않는 라이선스를 제거 하겠습니까?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="777"/>
+        <location filename="../lcn_info_dlg.cpp" line="780"/>
         <source>Remove invalid license settings</source>
         <translation>유효하지 않는 라이선스 설정 제거하기</translation>
     </message>
@@ -15541,8 +15541,8 @@ Use %2</source>
     </message>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="471"/>
-        <location filename="../lcn_info_dlg.cpp" line="566"/>
-        <location filename="../lcn_info_dlg.cpp" line="705"/>
+        <location filename="../lcn_info_dlg.cpp" line="567"/>
+        <location filename="../lcn_info_dlg.cpp" line="708"/>
         <source>This service is not yet supported.</source>
         <translation>아직 지원하지 않는 서비스 입니다</translation>
     </message>
@@ -20133,14 +20133,14 @@ Use %2</source>
         <translation>대상 파일이 이미 존재 합니다. 계속 하겠습니까?</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1623"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1621"/>
         <location filename="../pdf_signer_dlg.cpp" line="2020"/>
         <location filename="../pdf_signer_dlg.cpp" line="2105"/>
         <source>Enter a password</source>
         <translation>암호를 입력해야 합니다</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1636"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1634"/>
         <location filename="../pdf_signer_dlg.cpp" line="1875"/>
         <location filename="../pdf_signer_dlg.cpp" line="2947"/>
         <location filename="../pdf_signer_dlg.cpp" line="3182"/>
@@ -20148,17 +20148,17 @@ Use %2</source>
         <translation>유효하지 않는 PDF 파일: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1643"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1641"/>
         <source>This PDF is already signed</source>
         <translation>이 PDF는 이미 서명 되어 있습니다</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1672"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1670"/>
         <source>failed to make unsigned: %1</source>
         <translation>Unsigned 만들기 실패: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1679"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1677"/>
         <location filename="../pdf_signer_dlg.cpp" line="1909"/>
         <location filename="../pdf_signer_dlg.cpp" line="2984"/>
         <location filename="../pdf_signer_dlg.cpp" line="3219"/>
@@ -20166,12 +20166,12 @@ Use %2</source>
         <translation>바이트 범위 얻기 실패: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1686"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1684"/>
         <source>failed to apply byte range: %1</source>
         <translation>바이트 범위 적용 실패: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1699"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1697"/>
         <location filename="../pdf_signer_dlg.cpp" line="1934"/>
         <location filename="../pdf_signer_dlg.cpp" line="3051"/>
         <location filename="../pdf_signer_dlg.cpp" line="3282"/>
@@ -20179,32 +20179,32 @@ Use %2</source>
         <translation>바디 가져오기 실패: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1721"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1719"/>
         <source>failed to make signed with TSP: %1</source>
         <translation>TSP 와 Signed 만들기 실패하였습니다: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1738"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1736"/>
         <source>failed to apply CMS: %1</source>
         <translation>CMS 적용 실패: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1745"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1743"/>
         <source>failed to write file: %1</source>
         <translation>파일 쓰기 실패: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1760"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1758"/>
         <source>failed to append DSS VRI: %1</source>
         <translation>DSS VRI 추가 실패: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1769"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1767"/>
         <source>failed to append DSS: %1</source>
         <translation>DSS 추가 실패: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1790"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1788"/>
         <location filename="../pdf_signer_dlg.cpp" line="2696"/>
         <source>failed to append DocTSP: %1</source>
         <translation>문서 시간 스탬프 추가 실패: %1</translation>
@@ -20406,7 +20406,7 @@ Use %2</source>
         <translation>TST 가져오기 실패: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1714"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1712"/>
         <location filename="../pdf_signer_dlg.cpp" line="3009"/>
         <location filename="../pdf_signer_dlg.cpp" line="3244"/>
         <source>failed to get TSP: %1</source>
@@ -22079,107 +22079,107 @@ Only RSA is supported.</source>
         <translation type="vanished">파일 저장</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="551"/>
+        <location filename="../ber_applet.cpp" line="554"/>
         <source>Cert Files</source>
         <translation>인증서 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="556"/>
+        <location filename="../ber_applet.cpp" line="559"/>
         <source>CRL Files</source>
         <translation>CRL 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="561"/>
+        <location filename="../ber_applet.cpp" line="564"/>
         <source>CSR Files</source>
         <translation>요청서 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="566"/>
-        <location filename="../ber_applet.cpp" line="631"/>
+        <location filename="../ber_applet.cpp" line="569"/>
+        <location filename="../ber_applet.cpp" line="634"/>
         <source>PrivateKey Files</source>
         <translation>개인키 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="571"/>
-        <location filename="../ber_applet.cpp" line="635"/>
+        <location filename="../ber_applet.cpp" line="574"/>
+        <location filename="../ber_applet.cpp" line="638"/>
         <source>PKCS8 Files</source>
         <translation>PKCS8 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="576"/>
+        <location filename="../ber_applet.cpp" line="579"/>
         <source>Text Files</source>
         <translation>텍스트 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="581"/>
+        <location filename="../ber_applet.cpp" line="584"/>
         <source>BER Files</source>
         <translation>BER 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="586"/>
+        <location filename="../ber_applet.cpp" line="589"/>
         <source>Config Files</source>
         <translation>설정 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="591"/>
-        <location filename="../ber_applet.cpp" line="639"/>
+        <location filename="../ber_applet.cpp" line="594"/>
+        <location filename="../ber_applet.cpp" line="642"/>
         <source>PFX Files</source>
         <translation>PFX 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="596"/>
+        <location filename="../ber_applet.cpp" line="599"/>
         <source>Binary Files</source>
         <translation>바이너리 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="601"/>
+        <location filename="../ber_applet.cpp" line="604"/>
         <source>PKCS7 Files</source>
         <translation>PKCS7 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="606"/>
+        <location filename="../ber_applet.cpp" line="609"/>
         <source>JSON Files</source>
         <translation>JSON 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="611"/>
+        <location filename="../ber_applet.cpp" line="614"/>
         <source>XML Files</source>
         <translation>XML 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="616"/>
+        <location filename="../ber_applet.cpp" line="619"/>
         <source>PDF Files</source>
         <translation>PDF 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="621"/>
+        <location filename="../ber_applet.cpp" line="624"/>
         <source>License Files</source>
         <translation>라이선스 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="626"/>
+        <location filename="../ber_applet.cpp" line="629"/>
         <source>DH Parameter Files</source>
         <translation>DH 파라미터 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="644"/>
+        <location filename="../ber_applet.cpp" line="647"/>
         <source>All Files (*.*)</source>
         <translation>모든 파일들 (*.*)</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="663"/>
-        <location filename="../ber_applet.cpp" line="687"/>
+        <location filename="../ber_applet.cpp" line="666"/>
+        <location filename="../ber_applet.cpp" line="690"/>
         <source>Open %1</source>
         <translation>%1 열기</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="712"/>
-        <location filename="../ber_applet.cpp" line="741"/>
+        <location filename="../ber_applet.cpp" line="715"/>
+        <location filename="../ber_applet.cpp" line="744"/>
         <source>Save %1</source>
         <translation>%1 저장 하기</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="762"/>
+        <location filename="../ber_applet.cpp" line="765"/>
         <source>Open Directory</source>
         <translation>디렉토리 열기</translation>
     </message>
@@ -24202,7 +24202,7 @@ Only RSA is supported.</source>
     <message>
         <location filename="../sss_dlg.cpp" line="259"/>
         <source>If it begins with a 0x00 value, that 0x00 value will be ignored. Would you like to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>값이 0x00으로 시작하면 해당 0x00은 무시됩니다. 계속하시겠습니까?</translation>
     </message>
     <message>
         <location filename="../sss_dlg.cpp" line="302"/>
