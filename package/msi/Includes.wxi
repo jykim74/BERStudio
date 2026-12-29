@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Include Id="BERStudioInclude">
-  <?define CurrentBERStudioVersion="1.0.0" ?>
+  <?define CurrentBERStudioVersion="0.9.9" ?>
 
   <!-- BERStudio Product Guid  -->
-  <?define ProductGuid="7ADF3B98-B0D5-4E21-8D99-BBB2427EE712" ?> <!-- Version 1.0.0 -->
+  <?define ProductGuid="7ADF3B98-B0D5-4E21-8D99-BBB2427EE712" ?> <!-- Version 0.9.9 -->
 
   <?define CurrentUpdateGuid="84FCB273-3710-4776-B58F-27661B54A2FF" ?>
   <?define GuidOfCustomComponent="84FCB273-3710-4776-B58F-27661B54A2F1" ?>

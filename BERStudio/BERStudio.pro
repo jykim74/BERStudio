@@ -13,7 +13,7 @@ qtHaveModule(printsupport): QT += printsupport
 
 TARGET = BERStudio
 TEMPLATE = app
-PROJECT_VERSION = "1.0.0"
+PROJECT_VERSION = "0.9.9"
 
 QMAKE_CXXFLAGS += -std=c++17
 
