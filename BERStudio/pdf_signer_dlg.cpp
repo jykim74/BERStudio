@@ -447,7 +447,7 @@ void PDFSignerDlg::viewPathTreeData()
     BIN binData = {0,0};
     QTreeWidgetItem *item = mPathTree->currentItem();
 
-    if( item == NULL ) return;
+    if( item == NULL || item->parent() == NULL ) return;
 
     QString strData = item->data( 0, Qt::UserRole ).toString();
     JS_BIN_decodeHex( strData.toStdString().c_str(), &binData );
@@ -576,7 +576,7 @@ void PDFSignerDlg::viewTreeValue()
 {
     QTreeWidgetItem* item = mDSSTree->currentItem();
 
-    if( item == NULL )
+    if( item == NULL || item->parent() == NULL )
     {
         berApplet->warningBox( tr( "No available item" ), this );
         return;
