@@ -14,7 +14,7 @@ The main window is the starting point for opening and navigating encoded data. T
 
 Executable files are available for download for Windows, macOS (Intel), and Linux 64-bit.
 
-[BERStudio Download](https://jykim74.github.io/jklab/berstudio/download/)
+[BERStudio Download](https://jykim74.github.io/jklab/berstudio/)
 
 ## What BERStudio is for
 
