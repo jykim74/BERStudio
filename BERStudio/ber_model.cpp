@@ -34,7 +34,6 @@
 #include "passwd_dlg.h"
 #include "bin_view_dlg.h"
 #include "text_view_dlg.h"
-#include "cert_id_dlg.h"
 #include "ocsp_rsp_dlg.h"
 #include "cmp_info_dlg.h"
 

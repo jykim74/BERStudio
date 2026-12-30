@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>624</width>
-    <height>930</height>
+    <height>706</height>
    </rect>
   </property>
   <property name="sizePolicy">
@@ -811,6 +811,19 @@
      <property name="topMargin">
       <number>0</number>
      </property>
+     <item row="0" column="3">
+      <spacer name="horizontalSpacer_3">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
      <item row="0" column="2">
       <widget class="QPushButton" name="mResponseDecodeBtn">
        <property name="maximumSize">
@@ -824,7 +837,34 @@
        </property>
       </widget>
      </item>
-     <item row="0" column="7">
+     <item row="0" column="1">
+      <widget class="QPushButton" name="mResponseClearBtn">
+       <property name="maximumSize">
+        <size>
+         <width>20</width>
+         <height>16777215</height>
+        </size>
+       </property>
+       <property name="text">
+        <string>C</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="4">
+      <widget class="QPushButton" name="mViewRspBtn">
+       <property name="text">
+        <string>View Response</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="0">
+      <widget class="QLabel" name="label_7">
+       <property name="text">
+        <string>Response</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="6">
       <widget class="QLineEdit" name="mResponseLenText">
        <property name="minimumSize">
         <size>
@@ -873,57 +913,10 @@
        </property>
       </widget>
      </item>
-     <item row="0" column="1">
-      <widget class="QPushButton" name="mResponseClearBtn">
-       <property name="maximumSize">
-        <size>
-         <width>20</width>
-         <height>16777215</height>
-        </size>
-       </property>
-       <property name="text">
-        <string>C</string>
-       </property>
-      </widget>
-     </item>
-     <item row="0" column="0">
-      <widget class="QLabel" name="label_7">
-       <property name="text">
-        <string>Response</string>
-       </property>
-      </widget>
-     </item>
      <item row="0" column="5">
-      <widget class="QPushButton" name="mViewCertIDBtn">
-       <property name="text">
-        <string>View CertID</string>
-       </property>
-      </widget>
-     </item>
-     <item row="0" column="3">
-      <spacer name="horizontalSpacer_3">
-       <property name="orientation">
-        <enum>Qt::Horizontal</enum>
-       </property>
-       <property name="sizeHint" stdset="0">
-        <size>
-         <width>40</width>
-         <height>20</height>
-        </size>
-       </property>
-      </spacer>
-     </item>
-     <item row="0" column="6">
       <widget class="QPushButton" name="mVerifyBtn">
        <property name="text">
         <string>Verify</string>
-       </property>
-      </widget>
-     </item>
-     <item row="0" column="4">
-      <widget class="QPushButton" name="mViewRspBtn">
-       <property name="text">
-        <string>View Response</string>
        </property>
       </widget>
      </item>
@@ -1137,7 +1130,6 @@
   <tabstop>mRequestText</tabstop>
   <tabstop>mResponseClearBtn</tabstop>
   <tabstop>mResponseDecodeBtn</tabstop>
-  <tabstop>mViewCertIDBtn</tabstop>
   <tabstop>mVerifyBtn</tabstop>
   <tabstop>mResponseLenText</tabstop>
   <tabstop>mResponseText</tabstop>

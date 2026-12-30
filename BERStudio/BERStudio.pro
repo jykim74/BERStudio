@@ -116,7 +116,6 @@ SOURCES += \
     cavp_dlg.cpp \
     cavp_dlg2.cpp \
     x509_compare_dlg.cpp \
-    cert_id_dlg.cpp \
     acme_client_dlg.cpp \
     acme_object.cpp \
     json_tree_dlg.cpp \
@@ -225,7 +224,6 @@ HEADERS += \
     code_editor.h \
     cavp_dlg.h \
     x509_compare_dlg.h \
-    cert_id_dlg.h \
     acme_client_dlg.h \
     acme_object.h \
     json_tree_dlg.h \
@@ -389,7 +387,6 @@ FORMS += \
         key_add_dlg.ui \
         cavp_dlg.ui \
         x509_compare_dlg.ui \
-        cert_id_dlg.ui \
         acme_client_dlg.ui \
         json_tree_dlg.ui \
         revoke_reason_dlg.ui \

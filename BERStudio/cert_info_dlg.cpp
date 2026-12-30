@@ -26,8 +26,8 @@
 #include "get_uri_dlg.h"
 #include "pri_key_info_dlg.h"
 #include "export_dlg.h"
-#include "cert_id_dlg.h"
 #include "cert_pvd_dlg.h"
+#include "ocsp_rsp_dlg.h"
 
 enum {
     FIELD_ALL = 0,
@@ -931,7 +931,7 @@ void CertInfoDlg::clickOCSPCheck()
     QString strURI;
     BIN binCA = {0,0};
     BIN binOCSP = {0,0};
-    CertIDDlg certID;
+    OCSPRspDlg ocspRsp;
 
     QString strExtValue = getValueFromExtList( kExtNameAIA );
     berApplet->log( QString( "AIA : %1" ).arg( strExtValue ));
@@ -950,8 +950,8 @@ void CertInfoDlg::clickOCSPCheck()
         goto end;
     }
 
-    certID.setResponse( &binOCSP );
-    certID.exec();
+    ocspRsp.setResponse( &binOCSP );
+    ocspRsp.exec();
 
 end :
     JS_BIN_reset( &binCA );

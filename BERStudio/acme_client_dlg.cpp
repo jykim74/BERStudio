@@ -11,7 +11,6 @@
 #include "settings_mgr.h"
 #include "cert_man_dlg.h"
 #include "pri_key_info_dlg.h"
-#include "cert_id_dlg.h"
 #include "key_pair_man_dlg.h"
 #include "acme_object.h"
 #include "make_csr_dlg.h"

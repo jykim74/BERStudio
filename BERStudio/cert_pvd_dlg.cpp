@@ -26,7 +26,7 @@
 #include "ocsp_rsp_dlg.h"
 #include "settings_mgr.h"
 #include "cert_man_dlg.h"
-#include "cert_id_dlg.h"
+
 
 const QString kTypeTCert = "TrustCert";
 const QString kTypeUCert = "UntrustCert";
@@ -756,7 +756,7 @@ void CertPVDDlg::checkOCSP()
     BIN binCert = {0,0};
     BIN binCA = {0,0};
     BIN binOCSP = {0,0};
-    CertIDDlg certID;
+    OCSPRspDlg ocspRsp;
 
     QModelIndex idx = mPathTable->currentIndex();
     QTableWidgetItem* item = mPathTable->item( idx.row(), 0 );
@@ -780,8 +780,8 @@ void CertPVDDlg::checkOCSP()
         goto end;
     }
 
-    certID.setResponse( &binOCSP );
-    certID.exec();
+    ocspRsp.setResponse( &binOCSP );
+    ocspRsp.exec();
 
 end :
     JS_BIN_reset( &binCert );
