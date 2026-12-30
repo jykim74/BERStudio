@@ -78,6 +78,7 @@ void OCSPRspDlg::setResponse( const BIN *pResp )
 
     JOCSPRspInfo sRspInfo;
     char sResMsg[1024];
+    QTreeWidgetItem* rootItem = mRspTree->topLevelItem(0);
 
     memset( &sRspInfo, 0x00, sizeof(sRspInfo));
     memset( sResMsg, 0x00, sizeof(sResMsg));
@@ -119,6 +120,8 @@ void OCSPRspDlg::setResponse( const BIN *pResp )
     mInfoTable->setItem(i, 1, new QTableWidgetItem( QString( "%1" ).arg( nCount )));
     i++;
 
+    if( nCount < 1 ) goto end;
+
     char sDateTime[64];
     JS_UTIL_getDateTime( sRspInfo.tProduced, sDateTime );
 
@@ -135,7 +138,7 @@ void OCSPRspDlg::setResponse( const BIN *pResp )
     i++;
 
     pCurList = pRspList;
-    QTreeWidgetItem* rootItem = mRspTree->topLevelItem(0);
+
 
     while( pCurList )
     {
