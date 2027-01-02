@@ -432,9 +432,6 @@ void BERCheckDlg::clickView()
         }
         else if( strFormat == JS_PKI_BER_NAME_OCSP_RSP )
         {
-//            CertIDDlg certID;
-//            certID.setResponse( &binSrc );
-//            certID.exec();
             OCSPRspDlg ocspRsp;
             ocspRsp.setResponse( &binSrc );
             ocspRsp.exec();

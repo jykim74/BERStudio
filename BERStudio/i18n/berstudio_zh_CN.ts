@@ -129,8 +129,8 @@
     <message>
         <location filename="../acme_client_dlg.ui" line="442"/>
         <location filename="../acme_client_dlg.ui" line="664"/>
-        <location filename="../acme_client_dlg.cpp" line="165"/>
-        <location filename="../acme_client_dlg.cpp" line="169"/>
+        <location filename="../acme_client_dlg.cpp" line="164"/>
+        <location filename="../acme_client_dlg.cpp" line="168"/>
         <source>Command</source>
         <translation>命令</translation>
     </message>
@@ -281,19 +281,19 @@
         <translation>全部清除</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="718"/>
-        <location filename="../acme_client_dlg.cpp" line="955"/>
+        <location filename="../acme_client_dlg.cpp" line="717"/>
+        <location filename="../acme_client_dlg.cpp" line="954"/>
         <source>There is no response</source>
         <translation>没有响应</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="734"/>
-        <location filename="../acme_client_dlg.cpp" line="753"/>
+        <location filename="../acme_client_dlg.cpp" line="733"/>
+        <location filename="../acme_client_dlg.cpp" line="752"/>
         <source>Error: %1 status: %2</source>
         <translation>错误: %1 状态: %2</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="741"/>
+        <location filename="../acme_client_dlg.cpp" line="740"/>
         <source>Done</source>
         <translation>Done</translation>
     </message>
@@ -314,12 +314,12 @@
         <translation type="vanished">验证失败 : %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1146"/>
+        <location filename="../acme_client_dlg.cpp" line="1145"/>
         <source>Enter a Nonce URL</source>
         <translation>请输入 Nonce URL</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1183"/>
+        <location filename="../acme_client_dlg.cpp" line="1182"/>
         <source>There is no location URL</source>
         <translation>没有位置 URL</translation>
     </message>
@@ -336,24 +336,24 @@
         <translation type="vanished">请输入邮件</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1563"/>
+        <location filename="../acme_client_dlg.cpp" line="1562"/>
         <source>Enter a certificate ID</source>
         <translation>请输入证书 ID</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1653"/>
-        <location filename="../acme_client_dlg.cpp" line="2195"/>
+        <location filename="../acme_client_dlg.cpp" line="1652"/>
+        <location filename="../acme_client_dlg.cpp" line="2194"/>
         <source>Select account certificate</source>
         <translation>请选择账户证书</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1672"/>
-        <location filename="../acme_client_dlg.cpp" line="2214"/>
+        <location filename="../acme_client_dlg.cpp" line="1671"/>
+        <location filename="../acme_client_dlg.cpp" line="2213"/>
         <source>Select account keypair</source>
         <translation>请选择账户密钥对</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1765"/>
+        <location filename="../acme_client_dlg.cpp" line="1764"/>
         <source>failed to make payload: %1</source>
         <translation>创建载荷失败: %1</translation>
     </message>
@@ -374,7 +374,7 @@
         <translation type="vanished">请点击获取 Nonce</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2097"/>
+        <location filename="../acme_client_dlg.cpp" line="2096"/>
         <source>Enter an email</source>
         <translation>请输入邮件</translation>
     </message>
@@ -383,25 +383,25 @@
         <translation type="vanished">添加 DNS</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2119"/>
-        <location filename="../acme_client_dlg.cpp" line="2124"/>
-        <location filename="../acme_client_dlg.cpp" line="2129"/>
-        <location filename="../acme_client_dlg.cpp" line="2134"/>
-        <location filename="../acme_client_dlg.cpp" line="2139"/>
-        <location filename="../acme_client_dlg.cpp" line="2149"/>
-        <location filename="../acme_client_dlg.cpp" line="2154"/>
-        <location filename="../acme_client_dlg.cpp" line="2159"/>
+        <location filename="../acme_client_dlg.cpp" line="2118"/>
+        <location filename="../acme_client_dlg.cpp" line="2123"/>
+        <location filename="../acme_client_dlg.cpp" line="2128"/>
+        <location filename="../acme_client_dlg.cpp" line="2133"/>
+        <location filename="../acme_client_dlg.cpp" line="2138"/>
+        <location filename="../acme_client_dlg.cpp" line="2148"/>
+        <location filename="../acme_client_dlg.cpp" line="2153"/>
+        <location filename="../acme_client_dlg.cpp" line="2158"/>
         <source>Continue %1?</source>
         <translation>%1 是否继续?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2171"/>
+        <location filename="../acme_client_dlg.cpp" line="2170"/>
         <source>Certificate issuance completed</source>
         <translation>证书签发完成</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="898"/>
-        <location filename="../acme_client_dlg.cpp" line="1474"/>
+        <location filename="../acme_client_dlg.cpp" line="897"/>
+        <location filename="../acme_client_dlg.cpp" line="1473"/>
         <source>Select a sign certificate</source>
         <translation>请选择签名用证书</translation>
     </message>
@@ -410,12 +410,12 @@
         <translation type="vanished">从响应中获取公钥失败: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="821"/>
+        <location filename="../acme_client_dlg.cpp" line="820"/>
         <source>Enter a DNS name</source>
         <translation>请输入 DNS</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="832"/>
+        <location filename="../acme_client_dlg.cpp" line="831"/>
         <source>%1 already exists</source>
         <translation>%1 已存在</translation>
     </message>
@@ -424,22 +424,22 @@
         <translation type="vanished">获取 Nonce 失败: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1503"/>
+        <location filename="../acme_client_dlg.cpp" line="1502"/>
         <source>Select keypair for CSR</source>
         <translation>请选择用于 CSR 的密钥对</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1515"/>
+        <location filename="../acme_client_dlg.cpp" line="1514"/>
         <source>Make CSR</source>
         <translation>创建 CSR</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1542"/>
+        <location filename="../acme_client_dlg.cpp" line="1541"/>
         <source>Would you like to save this CSR?</source>
         <translation>是否保存此 CSR?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="910"/>
+        <location filename="../acme_client_dlg.cpp" line="909"/>
         <source>Select keypair</source>
         <translation>请选择密钥对</translation>
     </message>
@@ -452,44 +452,44 @@
         <translation type="vanished">没有请求</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="153"/>
+        <location filename="../acme_client_dlg.cpp" line="152"/>
         <source>Email address</source>
         <translation>电子邮件地址</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="154"/>
+        <location filename="../acme_client_dlg.cpp" line="153"/>
         <source>Domain name system</source>
         <translation>Domain name system</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="166"/>
+        <location filename="../acme_client_dlg.cpp" line="165"/>
         <source>JSON String</source>
         <translation>JSON 字符</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="167"/>
+        <location filename="../acme_client_dlg.cpp" line="166"/>
         <source>JSON or Base64 value</source>
         <translation>JSON 或 Base64</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="169"/>
-        <location filename="../acme_client_dlg.cpp" line="183"/>
-        <location filename="../acme_client_dlg.cpp" line="195"/>
+        <location filename="../acme_client_dlg.cpp" line="168"/>
+        <location filename="../acme_client_dlg.cpp" line="182"/>
+        <location filename="../acme_client_dlg.cpp" line="194"/>
         <source>URL</source>
         <translation>URL</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="195"/>
+        <location filename="../acme_client_dlg.cpp" line="194"/>
         <source>Type</source>
         <translation>类型</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="308"/>
+        <location filename="../acme_client_dlg.cpp" line="307"/>
         <source>There is no KID</source>
         <translation>没有 KID</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="317"/>
+        <location filename="../acme_client_dlg.cpp" line="316"/>
         <source>KID and Account URL are different</source>
         <translation>KID 与 ACCOUNT URL 不同</translation>
     </message>
@@ -498,20 +498,20 @@
         <translation type="vanished">从响应中获取公钥失败: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="412"/>
-        <location filename="../acme_client_dlg.cpp" line="473"/>
-        <location filename="../acme_client_dlg.cpp" line="484"/>
-        <location filename="../acme_client_dlg.cpp" line="505"/>
-        <location filename="../acme_client_dlg.cpp" line="515"/>
-        <location filename="../acme_client_dlg.cpp" line="533"/>
-        <location filename="../acme_client_dlg.cpp" line="544"/>
-        <location filename="../acme_client_dlg.cpp" line="555"/>
-        <location filename="../acme_client_dlg.cpp" line="580"/>
-        <location filename="../acme_client_dlg.cpp" line="603"/>
-        <location filename="../acme_client_dlg.cpp" line="614"/>
-        <location filename="../acme_client_dlg.cpp" line="625"/>
-        <location filename="../acme_client_dlg.cpp" line="643"/>
-        <location filename="../acme_client_dlg.cpp" line="656"/>
+        <location filename="../acme_client_dlg.cpp" line="411"/>
+        <location filename="../acme_client_dlg.cpp" line="472"/>
+        <location filename="../acme_client_dlg.cpp" line="483"/>
+        <location filename="../acme_client_dlg.cpp" line="504"/>
+        <location filename="../acme_client_dlg.cpp" line="514"/>
+        <location filename="../acme_client_dlg.cpp" line="532"/>
+        <location filename="../acme_client_dlg.cpp" line="543"/>
+        <location filename="../acme_client_dlg.cpp" line="554"/>
+        <location filename="../acme_client_dlg.cpp" line="579"/>
+        <location filename="../acme_client_dlg.cpp" line="602"/>
+        <location filename="../acme_client_dlg.cpp" line="613"/>
+        <location filename="../acme_client_dlg.cpp" line="624"/>
+        <location filename="../acme_client_dlg.cpp" line="642"/>
+        <location filename="../acme_client_dlg.cpp" line="655"/>
         <source>Added %1 command [%2]</source>
         <translation>已添加 %1 命令 [%2]</translation>
     </message>
@@ -520,24 +520,24 @@
         <translation type="vanished">是否将证书 ID 更改为 %1?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1168"/>
+        <location filename="../acme_client_dlg.cpp" line="1167"/>
         <source>Nonce fetch success</source>
         <translation>获取 Nonce 成功</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="876"/>
-        <location filename="../acme_client_dlg.cpp" line="941"/>
-        <location filename="../acme_client_dlg.cpp" line="1902"/>
+        <location filename="../acme_client_dlg.cpp" line="875"/>
+        <location filename="../acme_client_dlg.cpp" line="940"/>
+        <location filename="../acme_client_dlg.cpp" line="1901"/>
         <source>No request available</source>
         <translation>没有请求</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1160"/>
+        <location filename="../acme_client_dlg.cpp" line="1159"/>
         <source>failed to retrieve nonce: %1</source>
         <translation>获取 Nonce 失败: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1199"/>
+        <location filename="../acme_client_dlg.cpp" line="1198"/>
         <source>Location retrieved successfully</source>
         <translation>已成功获取位置信息。</translation>
     </message>
@@ -546,145 +546,145 @@
         <translation type="vanished">向 ACME 服务器发送请求失败: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="334"/>
+        <location filename="../acme_client_dlg.cpp" line="333"/>
         <source>failed to get the public key from response: %1</source>
         <translation>从响应中获取公钥失败: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="667"/>
+        <location filename="../acme_client_dlg.cpp" line="666"/>
         <source>Change Cert ID to %1?</source>
         <translation>是否将证书 ID 更改为 %1?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="792"/>
+        <location filename="../acme_client_dlg.cpp" line="791"/>
         <source>%1 Parsing completed</source>
         <translation>%1 解析完成</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="794"/>
+        <location filename="../acme_client_dlg.cpp" line="793"/>
         <source>%1 failed to parse : %2</source>
         <translation>%1 解析失败: %2</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="929"/>
+        <location filename="../acme_client_dlg.cpp" line="928"/>
         <source>Verification succeeded</source>
         <translation>验证成功</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="931"/>
+        <location filename="../acme_client_dlg.cpp" line="930"/>
         <source>Verify failed: %1</source>
         <translation>验证失败: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="993"/>
+        <location filename="../acme_client_dlg.cpp" line="992"/>
         <source>Remake Cmd</source>
         <translation>重新创建命令</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="994"/>
+        <location filename="../acme_client_dlg.cpp" line="993"/>
         <source>Delete Cmd</source>
         <translation>删除命令</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1010"/>
+        <location filename="../acme_client_dlg.cpp" line="1009"/>
         <source>Remake Auth</source>
         <translation>重新创建授权</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1011"/>
+        <location filename="../acme_client_dlg.cpp" line="1010"/>
         <source>Delete Auth</source>
         <translation>删除授权</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1027"/>
+        <location filename="../acme_client_dlg.cpp" line="1026"/>
         <source>Remake Challenge</source>
         <translation>重新创建质询</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1028"/>
+        <location filename="../acme_client_dlg.cpp" line="1027"/>
         <source>Delete Challenge</source>
         <translation>删除质询</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1044"/>
+        <location filename="../acme_client_dlg.cpp" line="1043"/>
         <source>Remake Order</source>
         <translation>重新创建订单</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1045"/>
+        <location filename="../acme_client_dlg.cpp" line="1044"/>
         <source>Delete Order</source>
         <translation>删除订单</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1203"/>
-        <location filename="../acme_client_dlg.cpp" line="1239"/>
-        <location filename="../acme_client_dlg.cpp" line="1941"/>
+        <location filename="../acme_client_dlg.cpp" line="1202"/>
+        <location filename="../acme_client_dlg.cpp" line="1238"/>
+        <location filename="../acme_client_dlg.cpp" line="1940"/>
         <source>failed to send a request to the ACME server: %1</source>
         <translation>向 ACME 服务器发送请求失败: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1225"/>
+        <location filename="../acme_client_dlg.cpp" line="1224"/>
         <source>Enter ACME URL</source>
         <translation>请输入 ACME URL</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1269"/>
+        <location filename="../acme_client_dlg.cpp" line="1268"/>
         <source>Successfully retrieved directory message</source>
         <translation>获取目录消息成功</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1350"/>
+        <location filename="../acme_client_dlg.cpp" line="1349"/>
         <source>Select a new certificate</source>
         <translation>请选择新证书</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1364"/>
+        <location filename="../acme_client_dlg.cpp" line="1363"/>
         <source>Select new keypair</source>
         <translation>请选择新密钥对</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1382"/>
-        <location filename="../acme_client_dlg.cpp" line="1693"/>
+        <location filename="../acme_client_dlg.cpp" line="1381"/>
+        <location filename="../acme_client_dlg.cpp" line="1692"/>
         <source>Only RSA ECDSA EDDSA algorithms are supported [Current key algorithm %1]</source>
         <translation>仅支持 RSA ECDSA EDDSA 算法 [当前密钥算法: %1]</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1886"/>
+        <location filename="../acme_client_dlg.cpp" line="1885"/>
         <source>No command type available</source>
         <translation>没有可用的命令类型</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1958"/>
+        <location filename="../acme_client_dlg.cpp" line="1957"/>
         <source>Change Nonce to %1?</source>
         <translation>是否将 Nonce 更改为 %1?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1973"/>
+        <location filename="../acme_client_dlg.cpp" line="1972"/>
         <source>Change KID to %1?</source>
         <translation>是否将 KID 更改为 %1?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2014"/>
+        <location filename="../acme_client_dlg.cpp" line="2013"/>
         <source>Do you want to save the private key and certificate?</source>
         <translation>是否保存私钥和证书?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2034"/>
+        <location filename="../acme_client_dlg.cpp" line="2033"/>
         <source>The private key and certificate were saved successfully</source>
         <translation>私钥和证书已成功保存</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2055"/>
+        <location filename="../acme_client_dlg.cpp" line="2054"/>
         <source>The command %1 does not exist</source>
         <translation>命令 %1 不存在</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2081"/>
+        <location filename="../acme_client_dlg.cpp" line="2080"/>
         <source>Click Directory first</source>
         <translation>请先点击 Directory</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2113"/>
+        <location filename="../acme_client_dlg.cpp" line="2112"/>
         <source>Only one DNS name is supported</source>
         <translation>仅支持一个 DNS 名称</translation>
     </message>
@@ -697,37 +697,37 @@
         <translation type="vanished">仅支持一个 DNS</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2165"/>
+        <location filename="../acme_client_dlg.cpp" line="2164"/>
         <source>There is no certificate command</source>
         <translation>没有证书命令</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2233"/>
+        <location filename="../acme_client_dlg.cpp" line="2232"/>
         <source>Thumbprint: %1</source>
         <translation>指纹: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1786"/>
+        <location filename="../acme_client_dlg.cpp" line="1785"/>
         <source>Successfully created message</source>
         <translation>消息生成成功</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1444"/>
+        <location filename="../acme_client_dlg.cpp" line="1443"/>
         <source>No DNS name</source>
         <translation>没有 DNS 名称</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1868"/>
+        <location filename="../acme_client_dlg.cpp" line="1867"/>
         <source>Select %1 URL</source>
         <translation>请选择 %1 URL</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1893"/>
+        <location filename="../acme_client_dlg.cpp" line="1892"/>
         <source>No command URL available</source>
         <translation>没有命令 URL</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1934"/>
+        <location filename="../acme_client_dlg.cpp" line="1933"/>
         <source>The key pair has been changed.</source>
         <translation>密钥对已更改</translation>
     </message>
@@ -740,7 +740,7 @@
         <translation type="vanished">是否将 KID 更改为 %1?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2036"/>
+        <location filename="../acme_client_dlg.cpp" line="2035"/>
         <source>failed to save the private key and certificate</source>
         <translation>保存私钥和证书失败</translation>
     </message>
@@ -749,12 +749,12 @@
         <translation type="vanished">请点击目录</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2088"/>
+        <location filename="../acme_client_dlg.cpp" line="2087"/>
         <source>Click Get Nonce</source>
         <translation>请点击获取 Nonce</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2105"/>
+        <location filename="../acme_client_dlg.cpp" line="2104"/>
         <source>Add a DNS record</source>
         <translation>添加 DNS</translation>
     </message>
@@ -1259,58 +1259,58 @@
         <translation type="vanished">请浏览源</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="142"/>
+        <location filename="../ber_check_dlg.cpp" line="141"/>
         <source>Find a source</source>
         <translation>请浏览源</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="157"/>
+        <location filename="../ber_check_dlg.cpp" line="156"/>
         <source>Enter source data</source>
         <translation>请输入源数据</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="223"/>
-        <location filename="../ber_check_dlg.cpp" line="324"/>
-        <location filename="../ber_check_dlg.cpp" line="469"/>
+        <location filename="../ber_check_dlg.cpp" line="222"/>
+        <location filename="../ber_check_dlg.cpp" line="323"/>
+        <location filename="../ber_check_dlg.cpp" line="465"/>
         <source>No format selected</source>
         <translation>未选择格式</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="233"/>
+        <location filename="../ber_check_dlg.cpp" line="232"/>
         <source>Failed to read source: %1</source>
         <translation>读取源失败: %1</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="239"/>
-        <location filename="../ber_check_dlg.cpp" line="293"/>
-        <location filename="../ber_check_dlg.cpp" line="336"/>
-        <location filename="../ber_check_dlg.cpp" line="481"/>
+        <location filename="../ber_check_dlg.cpp" line="238"/>
+        <location filename="../ber_check_dlg.cpp" line="292"/>
+        <location filename="../ber_check_dlg.cpp" line="335"/>
+        <location filename="../ber_check_dlg.cpp" line="477"/>
         <source>There is no input value or the input type is incorrect.</source>
         <translation>没有输入值或输入类型不正确</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="272"/>
+        <location filename="../ber_check_dlg.cpp" line="271"/>
         <source>This source is in the correct %1 format</source>
         <translation>此源符合 %1 格式</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="276"/>
-        <location filename="../ber_check_dlg.cpp" line="452"/>
+        <location filename="../ber_check_dlg.cpp" line="275"/>
+        <location filename="../ber_check_dlg.cpp" line="448"/>
         <source>This source is not in %1 format: %2:%3</source>
         <translation>此源不是 %1 格式: %2:%3</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="307"/>
+        <location filename="../ber_check_dlg.cpp" line="306"/>
         <source>The data does not match the selected format or is invalid: %1</source>
         <translation>数据与所选格式不匹配或无效: %1</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="421"/>
+        <location filename="../ber_check_dlg.cpp" line="420"/>
         <source>failed to decrypt private key: %1</source>
         <translation>私钥解密失败: %1</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="302"/>
+        <location filename="../ber_check_dlg.cpp" line="301"/>
         <source>BER data format is %1</source>
         <translation>BER 数据为 %1 格式</translation>
     </message>
@@ -2014,11 +2014,11 @@
 <context>
     <name>BerModel</name>
     <message>
-        <location filename="../ber_model.cpp" line="1057"/>
-        <location filename="../ber_model.cpp" line="1077"/>
-        <location filename="../ber_model.cpp" line="1096"/>
-        <location filename="../ber_model.cpp" line="1197"/>
-        <location filename="../ber_model.cpp" line="1215"/>
+        <location filename="../ber_model.cpp" line="1056"/>
+        <location filename="../ber_model.cpp" line="1076"/>
+        <location filename="../ber_model.cpp" line="1095"/>
+        <location filename="../ber_model.cpp" line="1196"/>
+        <location filename="../ber_model.cpp" line="1214"/>
         <source>There are no items selected.</source>
         <translation>没有选中的项目</translation>
     </message>
@@ -2027,14 +2027,14 @@
         <translation type="vanished">没有选中的项目。</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1148"/>
-        <location filename="../ber_model.cpp" line="1166"/>
-        <location filename="../ber_model.cpp" line="1387"/>
+        <location filename="../ber_model.cpp" line="1147"/>
+        <location filename="../ber_model.cpp" line="1165"/>
+        <location filename="../ber_model.cpp" line="1383"/>
         <source>No items available</source>
         <translation>没有项目</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1153"/>
+        <location filename="../ber_model.cpp" line="1152"/>
         <source>Edit BER</source>
         <translation>BER 编辑</translation>
     </message>
@@ -2043,42 +2043,42 @@
         <translation type="vanished">确定要更改为定长(Definite)吗?</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1171"/>
+        <location filename="../ber_model.cpp" line="1170"/>
         <source>Are you sure you want to change to definite length?</source>
         <translation>确定要更改为定长格式吗?</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1184"/>
+        <location filename="../ber_model.cpp" line="1183"/>
         <source>Changed to a definite length.</source>
         <translation>已更改为定长(Definite)</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1188"/>
+        <location filename="../ber_model.cpp" line="1187"/>
         <source>Failed to change the definite length: %1</source>
         <translation>更改为定长(Definite)失败: %1</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1240"/>
+        <location filename="../ber_model.cpp" line="1239"/>
         <source>Insert BER</source>
         <translation>添加 BER</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1246"/>
+        <location filename="../ber_model.cpp" line="1245"/>
         <source>Are you sure you want to add it?</source>
         <translation>确定要添加吗?</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1264"/>
+        <location filename="../ber_model.cpp" line="1263"/>
         <source>failed to insert</source>
         <translation>插入失败</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1340"/>
+        <location filename="../ber_model.cpp" line="1339"/>
         <source>failed to decrypt private key: %1</source>
         <translation>私钥解密失败: %1</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1373"/>
+        <location filename="../ber_model.cpp" line="1369"/>
         <source>This node cannot be viewed: %1</source>
         <translation>无法查看此节点: %1</translation>
     </message>
@@ -2091,17 +2091,17 @@
         <translation type="vanished">此节点不支持查看: %1</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1395"/>
+        <location filename="../ber_model.cpp" line="1391"/>
         <source>Top-level items cannot be deleted</source>
         <translation>无法删除顶层项目。</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1399"/>
+        <location filename="../ber_model.cpp" line="1395"/>
         <source>Are you sure you want to delete it?</source>
         <translation>确定要删除吗?</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1414"/>
+        <location filename="../ber_model.cpp" line="1410"/>
         <source>failed to delete: %1</source>
         <translation>删除失败: %1</translation>
     </message>
@@ -4600,34 +4600,28 @@
 <context>
     <name>CertIDDlg</name>
     <message>
-        <location filename="../cert_id_dlg.ui" line="14"/>
         <source>Certificate ID and Status</source>
-        <translation>证书 ID 及状态</translation>
+        <translation type="vanished">证书 ID 及状态</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.ui" line="25"/>
         <source>OCSP Response CertID</source>
-        <translation>OCSP 响应证书 ID</translation>
+        <translation type="vanished">OCSP 响应证书 ID</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.ui" line="92"/>
         <source>Certificate Status Information</source>
-        <translation>证书状态信息</translation>
+        <translation type="vanished">证书状态信息</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.ui" line="139"/>
         <source>Close</source>
-        <translation>关闭</translation>
+        <translation type="vanished">关闭</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.ui" line="146"/>
         <source>View Signer</source>
-        <translation>查看签名者</translation>
+        <translation type="vanished">查看签名者</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.ui" line="153"/>
         <source>Decode</source>
-        <translation>解码</translation>
+        <translation type="vanished">解码</translation>
     </message>
     <message>
         <source>Verify OK</source>
@@ -4642,99 +4636,72 @@
         <translation type="vanished">验证失败 : %1</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="196"/>
         <source>Error: %1</source>
-        <translation>错误: %1</translation>
+        <translation type="vanished">错误: %1</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="80"/>
-        <location filename="../cert_id_dlg.cpp" line="213"/>
         <source>Verify</source>
-        <translation>验证</translation>
+        <translation type="vanished">验证</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="61"/>
-        <location filename="../cert_id_dlg.cpp" line="192"/>
         <source>Verification succeeded</source>
-        <translation>验证成功</translation>
+        <translation type="vanished">验证成功</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="65"/>
         <source>Error: %1(%2)</source>
-        <translation>错误: %1(%2)</translation>
+        <translation type="vanished">错误: %1(%2)</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="91"/>
-        <location filename="../cert_id_dlg.cpp" line="246"/>
         <source>Hash</source>
-        <translation>哈希</translation>
+        <translation type="vanished">哈希</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="100"/>
-        <location filename="../cert_id_dlg.cpp" line="255"/>
         <source>NameHash</source>
-        <translation>名称哈希</translation>
+        <translation type="vanished">名称哈希</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="109"/>
-        <location filename="../cert_id_dlg.cpp" line="264"/>
         <source>KeyHash</source>
-        <translation>密钥哈希</translation>
+        <translation type="vanished">密钥哈希</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="118"/>
-        <location filename="../cert_id_dlg.cpp" line="273"/>
         <source>Serial</source>
-        <translation>序列号</translation>
+        <translation type="vanished">序列号</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="126"/>
-        <location filename="../cert_id_dlg.cpp" line="283"/>
         <source>Status</source>
-        <translation>状态</translation>
+        <translation type="vanished">状态</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="136"/>
-        <location filename="../cert_id_dlg.cpp" line="293"/>
         <source>Reason</source>
-        <translation>原因</translation>
+        <translation type="vanished">原因</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="145"/>
-        <location filename="../cert_id_dlg.cpp" line="302"/>
         <source>RevokedTime</source>
-        <translation>吊销时间</translation>
+        <translation type="vanished">吊销时间</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="153"/>
-        <location filename="../cert_id_dlg.cpp" line="310"/>
         <source>HoldOID</source>
-        <translation>暂停 OID</translation>
+        <translation type="vanished">暂停 OID</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="219"/>
         <source>Rsp Count</source>
-        <translation>响应数量</translation>
+        <translation type="vanished">响应数量</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="228"/>
         <source>Produced At</source>
-        <translation>生成时间</translation>
+        <translation type="vanished">生成时间</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="234"/>
         <source>Algorithm</source>
-        <translation>算法</translation>
+        <translation type="vanished">算法</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="342"/>
         <source>Field</source>
-        <translation>字段</translation>
+        <translation type="vanished">字段</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="342"/>
         <source>Value</source>
-        <translation>值</translation>
+        <translation type="vanished">值</translation>
     </message>
 </context>
 <context>
@@ -16772,7 +16739,7 @@ Use %2</source>
         <location filename="../ocsp_client_dlg.ui" line="254"/>
         <location filename="../ocsp_client_dlg.ui" line="434"/>
         <location filename="../ocsp_client_dlg.ui" line="455"/>
-        <location filename="../ocsp_client_dlg.ui" line="990"/>
+        <location filename="../ocsp_client_dlg.ui" line="983"/>
         <source>Find</source>
         <translation>浏览</translation>
     </message>
@@ -16781,7 +16748,7 @@ Use %2</source>
         <location filename="../ocsp_client_dlg.ui" line="221"/>
         <location filename="../ocsp_client_dlg.ui" line="500"/>
         <location filename="../ocsp_client_dlg.ui" line="513"/>
-        <location filename="../ocsp_client_dlg.ui" line="1003"/>
+        <location filename="../ocsp_client_dlg.ui" line="996"/>
         <source>T</source>
         <translation>T</translation>
     </message>
@@ -16790,7 +16757,7 @@ Use %2</source>
         <location filename="../ocsp_client_dlg.ui" line="182"/>
         <location filename="../ocsp_client_dlg.ui" line="471"/>
         <location filename="../ocsp_client_dlg.ui" line="526"/>
-        <location filename="../ocsp_client_dlg.ui" line="983"/>
+        <location filename="../ocsp_client_dlg.ui" line="976"/>
         <source>V</source>
         <translation>V</translation>
     </message>
@@ -16800,8 +16767,8 @@ Use %2</source>
         <location filename="../ocsp_client_dlg.ui" line="427"/>
         <location filename="../ocsp_client_dlg.ui" line="487"/>
         <location filename="../ocsp_client_dlg.ui" line="656"/>
-        <location filename="../ocsp_client_dlg.ui" line="823"/>
-        <location filename="../ocsp_client_dlg.ui" line="1026"/>
+        <location filename="../ocsp_client_dlg.ui" line="836"/>
+        <location filename="../ocsp_client_dlg.ui" line="1019"/>
         <source>D</source>
         <translation>D</translation>
     </message>
@@ -16821,12 +16788,12 @@ Use %2</source>
         <translation>自动发送</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.ui" line="926"/>
+        <location filename="../ocsp_client_dlg.ui" line="856"/>
         <source>View Response</source>
         <translation>查看响应</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.ui" line="1090"/>
+        <location filename="../ocsp_client_dlg.ui" line="1083"/>
         <source>Clear All</source>
         <translation>全部清除</translation>
     </message>
@@ -16876,7 +16843,7 @@ Use %2</source>
     </message>
     <message>
         <location filename="../ocsp_client_dlg.ui" line="676"/>
-        <location filename="../ocsp_client_dlg.ui" line="885"/>
+        <location filename="../ocsp_client_dlg.ui" line="849"/>
         <source>C</source>
         <translation>C</translation>
     </message>
@@ -16955,97 +16922,96 @@ Use %2</source>
         <translation type="vanished">哈希</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.ui" line="899"/>
         <source>View CertID</source>
-        <translation>恢复证书 ID</translation>
+        <translation type="vanished">恢复证书 ID</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.ui" line="892"/>
+        <location filename="../ocsp_client_dlg.ui" line="863"/>
         <source>Response</source>
         <translation>响应</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.ui" line="1013"/>
+        <location filename="../ocsp_client_dlg.ui" line="1006"/>
         <source>OCSP Certificate</source>
         <translation>OCSP 证书</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.ui" line="1083"/>
+        <location filename="../ocsp_client_dlg.ui" line="1076"/>
         <source>Close</source>
         <translation>关闭</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="276"/>
-        <location filename="../ocsp_client_dlg.cpp" line="333"/>
-        <location filename="../ocsp_client_dlg.cpp" line="570"/>
-        <location filename="../ocsp_client_dlg.cpp" line="699"/>
-        <location filename="../ocsp_client_dlg.cpp" line="802"/>
-        <location filename="../ocsp_client_dlg.cpp" line="958"/>
+        <location filename="../ocsp_client_dlg.cpp" line="274"/>
+        <location filename="../ocsp_client_dlg.cpp" line="331"/>
+        <location filename="../ocsp_client_dlg.cpp" line="568"/>
+        <location filename="../ocsp_client_dlg.cpp" line="697"/>
+        <location filename="../ocsp_client_dlg.cpp" line="800"/>
+        <location filename="../ocsp_client_dlg.cpp" line="956"/>
         <source>Find a certificate</source>
         <translation>请浏览证书</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="288"/>
-        <location filename="../ocsp_client_dlg.cpp" line="345"/>
+        <location filename="../ocsp_client_dlg.cpp" line="286"/>
+        <location filename="../ocsp_client_dlg.cpp" line="343"/>
         <source>invalid certificate: %1</source>
         <translation>错误的证书文件 : %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="295"/>
-        <location filename="../ocsp_client_dlg.cpp" line="352"/>
+        <location filename="../ocsp_client_dlg.cpp" line="293"/>
+        <location filename="../ocsp_client_dlg.cpp" line="350"/>
         <source>There is no AIA</source>
         <translation>没有 AIA</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="302"/>
+        <location filename="../ocsp_client_dlg.cpp" line="300"/>
         <source>There is no OCSP URL</source>
         <translation>没有 OCSP URL 值</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="359"/>
+        <location filename="../ocsp_client_dlg.cpp" line="357"/>
         <source>There is no CA Path</source>
         <translation>没有 CA 路径</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="381"/>
+        <location filename="../ocsp_client_dlg.cpp" line="379"/>
         <source>select a private key</source>
         <translation>请选择私钥</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="389"/>
+        <location filename="../ocsp_client_dlg.cpp" line="387"/>
         <source>failed to read a private key: %1</source>
         <translation>读取私钥失败: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="399"/>
+        <location filename="../ocsp_client_dlg.cpp" line="397"/>
         <source>Enter a password</source>
         <translation>必须输入密码</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="408"/>
+        <location filename="../ocsp_client_dlg.cpp" line="406"/>
         <source>failed to decrypt private key:%1</source>
         <translation>私钥解密失败: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="531"/>
-        <location filename="../ocsp_client_dlg.cpp" line="663"/>
-        <location filename="../ocsp_client_dlg.cpp" line="768"/>
+        <location filename="../ocsp_client_dlg.cpp" line="529"/>
+        <location filename="../ocsp_client_dlg.cpp" line="661"/>
+        <location filename="../ocsp_client_dlg.cpp" line="766"/>
         <source>Find a CA certificate</source>
         <translation>请浏览 CA 证书</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="878"/>
-        <location filename="../ocsp_client_dlg.cpp" line="1100"/>
+        <location filename="../ocsp_client_dlg.cpp" line="876"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1098"/>
         <source>No request available</source>
         <translation>没有可用的请求</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1048"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1046"/>
         <source>failed to get CA: %1</source>
         <translation>获取 CA 失败 :%1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1249"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1220"/>
         <source>OCSP Verification succeeded [status: %1(%2)]</source>
         <translation>OCSP 验证成功 [状态: %1(%2)]</translation>
     </message>
@@ -17054,7 +17020,7 @@ Use %2</source>
         <translation type="vanished">请求失败: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1255"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1226"/>
         <source>failed to decode response: %1(%2)</source>
         <translation>响应解码失败: %1(%2)</translation>
     </message>
@@ -17063,23 +17029,23 @@ Use %2</source>
         <translation type="vanished">获取 CA 失败</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="547"/>
-        <location filename="../ocsp_client_dlg.cpp" line="581"/>
-        <location filename="../ocsp_client_dlg.cpp" line="606"/>
-        <location filename="../ocsp_client_dlg.cpp" line="646"/>
+        <location filename="../ocsp_client_dlg.cpp" line="545"/>
+        <location filename="../ocsp_client_dlg.cpp" line="579"/>
+        <location filename="../ocsp_client_dlg.cpp" line="604"/>
+        <location filename="../ocsp_client_dlg.cpp" line="644"/>
         <source>The certificate type is %1</source>
         <translation>证书类型为 %1。</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="597"/>
-        <location filename="../ocsp_client_dlg.cpp" line="720"/>
-        <location filename="../ocsp_client_dlg.cpp" line="822"/>
-        <location filename="../ocsp_client_dlg.cpp" line="976"/>
+        <location filename="../ocsp_client_dlg.cpp" line="595"/>
+        <location filename="../ocsp_client_dlg.cpp" line="718"/>
+        <location filename="../ocsp_client_dlg.cpp" line="820"/>
+        <location filename="../ocsp_client_dlg.cpp" line="974"/>
         <source>Find a sign certificate</source>
         <translation>请浏览签名用证书</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="841"/>
+        <location filename="../ocsp_client_dlg.cpp" line="839"/>
         <source>Find a sign private key</source>
         <translation>请浏览签名用私钥</translation>
     </message>
@@ -17088,47 +17054,47 @@ Use %2</source>
         <translation type="vanished">获取 CA 失败 :%1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1012"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1010"/>
         <source>Enter a nonce</source>
         <translation>请输入 Nonce</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1061"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1059"/>
         <source>OCSP message encoded</source>
         <translation>OCSP 消息已编码</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1067"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1065"/>
         <source>failed to encode request: %1</source>
         <translation>请求编码失败: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1093"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1091"/>
         <source>Enter OCSP URL</source>
         <translation>请输入 OCSP URL</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1111"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1109"/>
         <source>failed to request : %1</source>
         <translation>请求失败: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1120"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1118"/>
         <source>OCSP message sent</source>
         <translation>已发送 OCSP 消息</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1124"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1122"/>
         <source>failed to send a request to OCSP server: %1</source>
         <translation>向 OCSP 服务器发送请求失败: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1227"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1198"/>
         <source>find an OCSP server certificate</source>
         <translation>查找 OCSP 服务器证书</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1243"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1214"/>
         <source>OCSP Verify fail [status: %1(%2)]</source>
         <translation>OCSP 验证失败 [状态: %1(%2)]</translation>
     </message>
@@ -17137,56 +17103,56 @@ Use %2</source>
         <translation type="vanished">OCSP 验证成功 [状态: %1(%2)]</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="622"/>
+        <location filename="../ocsp_client_dlg.cpp" line="620"/>
         <source>The private key type is %1</source>
         <translation>私钥类型为 %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="157"/>
-        <location filename="../ocsp_client_dlg.cpp" line="158"/>
+        <location filename="../ocsp_client_dlg.cpp" line="155"/>
+        <location filename="../ocsp_client_dlg.cpp" line="156"/>
+        <location filename="../ocsp_client_dlg.cpp" line="159"/>
         <location filename="../ocsp_client_dlg.cpp" line="161"/>
-        <location filename="../ocsp_client_dlg.cpp" line="163"/>
         <source>Select CertMan certificate</source>
         <translation>选择证书管理器的证书</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="160"/>
+        <location filename="../ocsp_client_dlg.cpp" line="158"/>
         <source>Select CertMan private key</source>
         <translation>选择证书管理器的私钥</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="164"/>
+        <location filename="../ocsp_client_dlg.cpp" line="162"/>
+        <location filename="../ocsp_client_dlg.cpp" line="163"/>
         <location filename="../ocsp_client_dlg.cpp" line="165"/>
-        <location filename="../ocsp_client_dlg.cpp" line="167"/>
         <source>Hex value</source>
         <translation>十六进制值</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="540"/>
-        <location filename="../ocsp_client_dlg.cpp" line="672"/>
-        <location filename="../ocsp_client_dlg.cpp" line="777"/>
+        <location filename="../ocsp_client_dlg.cpp" line="538"/>
+        <location filename="../ocsp_client_dlg.cpp" line="670"/>
+        <location filename="../ocsp_client_dlg.cpp" line="775"/>
         <source>failed to get CA</source>
         <translation>获取 CA 失败</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="637"/>
-        <location filename="../ocsp_client_dlg.cpp" line="751"/>
-        <location filename="../ocsp_client_dlg.cpp" line="860"/>
+        <location filename="../ocsp_client_dlg.cpp" line="635"/>
+        <location filename="../ocsp_client_dlg.cpp" line="749"/>
+        <location filename="../ocsp_client_dlg.cpp" line="858"/>
         <source>Find a server certificate</source>
         <translation>请浏览服务器证书</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1034"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1032"/>
         <source>Select CA certificate</source>
         <translation>请选择 CA 证书</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="950"/>
+        <location filename="../ocsp_client_dlg.cpp" line="948"/>
         <source>Select target certificate</source>
         <translation>请选择目标证书</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="992"/>
+        <location filename="../ocsp_client_dlg.cpp" line="990"/>
         <source>Select a certificate</source>
         <translation>请选择证书</translation>
     </message>
@@ -17207,7 +17173,7 @@ Use %2</source>
         <translation type="vanished">向 OCSP 服务器发送请求失败: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1220"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1191"/>
         <source>Select OCSP server certificate</source>
         <translation>请浏览 OCSP 服务器证书</translation>
     </message>
@@ -17216,10 +17182,9 @@ Use %2</source>
         <translation type="vanished">请浏览 OCSP 服务器证书</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="899"/>
-        <location filename="../ocsp_client_dlg.cpp" line="1146"/>
-        <location filename="../ocsp_client_dlg.cpp" line="1173"/>
-        <location filename="../ocsp_client_dlg.cpp" line="1212"/>
+        <location filename="../ocsp_client_dlg.cpp" line="897"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1144"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1183"/>
         <source>There is no response</source>
         <translation>没有响应</translation>
     </message>
@@ -17284,72 +17249,72 @@ Use %2</source>
         <translation type="vanished">错误: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="91"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="92"/>
         <source>Verification succeeded</source>
         <translation>验证成功</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="95"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="96"/>
         <source>Error: %1(%2)</source>
         <translation>错误: %1(%2)</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="112"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="113"/>
         <source>Verify</source>
         <translation>验证</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="118"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="119"/>
         <source>Rsp Count</source>
         <translation>响应数量</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="127"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="130"/>
         <source>Produced At</source>
         <translation>生成时间</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="133"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="136"/>
         <source>Algorithm</source>
         <translation>算法</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="143"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="146"/>
         <source>NameHash: %1</source>
         <translation>名称哈希: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="151"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="154"/>
         <source>Algorithm: %1</source>
         <translation>算法: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="159"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="162"/>
         <source>KeyHash: %1</source>
         <translation>密钥哈希: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="167"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="170"/>
         <source>Serial: %1</source>
         <translation>序列号: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="175"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="178"/>
         <source>Status: %1</source>
         <translation>状态: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="185"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="188"/>
         <source>Reason: %1</source>
         <translation>原因: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="191"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="194"/>
         <source>RevokedTime: %1</source>
         <translation>吊销时间: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="198"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="201"/>
         <source>Hold OID: %1</source>
         <translation>暂停 OID: %1</translation>
     </message>
@@ -17709,8 +17674,8 @@ Use %2</source>
     </message>
     <message>
         <location filename="../pdf_signer_dlg.ui" line="311"/>
-        <location filename="../pdf_signer_dlg.cpp" line="138"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1055"/>
+        <location filename="../pdf_signer_dlg.cpp" line="137"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1048"/>
         <source>Name</source>
         <translation>名称</translation>
     </message>
@@ -17721,19 +17686,19 @@ Use %2</source>
     </message>
     <message>
         <location filename="../pdf_signer_dlg.ui" line="344"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1073"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1066"/>
         <source>Reason</source>
         <translation>原因</translation>
     </message>
     <message>
         <location filename="../pdf_signer_dlg.ui" line="357"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1082"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1075"/>
         <source>Location</source>
         <translation>位置</translation>
     </message>
     <message>
         <location filename="../pdf_signer_dlg.ui" line="364"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1090"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1083"/>
         <source>ContactInfo</source>
         <translation>联系信息</translation>
     </message>
@@ -17847,21 +17812,21 @@ Use %2</source>
         <translation>全部清除</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="138"/>
+        <location filename="../pdf_signer_dlg.cpp" line="137"/>
         <source>Value</source>
         <translation>值</translation>
     </message>
     <message>
+        <location filename="../pdf_signer_dlg.cpp" line="154"/>
         <location filename="../pdf_signer_dlg.cpp" line="155"/>
         <location filename="../pdf_signer_dlg.cpp" line="156"/>
         <location filename="../pdf_signer_dlg.cpp" line="157"/>
-        <location filename="../pdf_signer_dlg.cpp" line="158"/>
         <source>String value</source>
         <translation>字符值</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="270"/>
-        <location filename="../pdf_signer_dlg.cpp" line="293"/>
+        <location filename="../pdf_signer_dlg.cpp" line="269"/>
+        <location filename="../pdf_signer_dlg.cpp" line="292"/>
         <source>Select a sign certificate</source>
         <translation>请选择签名用证书</translation>
     </message>
@@ -17876,288 +17841,288 @@ Use %2</source>
         <translation>解密</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="345"/>
-        <location filename="../pdf_signer_dlg.cpp" line="364"/>
-        <location filename="../pdf_signer_dlg.cpp" line="393"/>
-        <location filename="../pdf_signer_dlg.cpp" line="488"/>
-        <location filename="../pdf_signer_dlg.cpp" line="539"/>
-        <location filename="../pdf_signer_dlg.cpp" line="555"/>
-        <location filename="../pdf_signer_dlg.cpp" line="581"/>
-        <location filename="../pdf_signer_dlg.cpp" line="650"/>
-        <location filename="../pdf_signer_dlg.cpp" line="783"/>
+        <location filename="../pdf_signer_dlg.cpp" line="344"/>
+        <location filename="../pdf_signer_dlg.cpp" line="363"/>
+        <location filename="../pdf_signer_dlg.cpp" line="392"/>
+        <location filename="../pdf_signer_dlg.cpp" line="481"/>
+        <location filename="../pdf_signer_dlg.cpp" line="532"/>
+        <location filename="../pdf_signer_dlg.cpp" line="548"/>
+        <location filename="../pdf_signer_dlg.cpp" line="574"/>
+        <location filename="../pdf_signer_dlg.cpp" line="643"/>
+        <location filename="../pdf_signer_dlg.cpp" line="776"/>
         <source>No available item</source>
         <translation>没有项目</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="352"/>
-        <location filename="../pdf_signer_dlg.cpp" line="546"/>
+        <location filename="../pdf_signer_dlg.cpp" line="351"/>
+        <location filename="../pdf_signer_dlg.cpp" line="539"/>
         <source>The value has been copied.</source>
         <translation>值已复制</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="374"/>
-        <location filename="../pdf_signer_dlg.cpp" line="405"/>
-        <location filename="../pdf_signer_dlg.cpp" line="565"/>
-        <location filename="../pdf_signer_dlg.cpp" line="595"/>
+        <location filename="../pdf_signer_dlg.cpp" line="373"/>
+        <location filename="../pdf_signer_dlg.cpp" line="404"/>
+        <location filename="../pdf_signer_dlg.cpp" line="558"/>
+        <location filename="../pdf_signer_dlg.cpp" line="588"/>
         <source>No available BER</source>
         <translation>没有 BER</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="492"/>
-        <location filename="../pdf_signer_dlg.cpp" line="796"/>
+        <location filename="../pdf_signer_dlg.cpp" line="485"/>
+        <location filename="../pdf_signer_dlg.cpp" line="789"/>
         <source>Copy value</source>
         <translation>复制值</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="493"/>
-        <location filename="../pdf_signer_dlg.cpp" line="797"/>
+        <location filename="../pdf_signer_dlg.cpp" line="486"/>
+        <location filename="../pdf_signer_dlg.cpp" line="790"/>
         <source>Decode value</source>
         <translation>解码值</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="494"/>
-        <location filename="../pdf_signer_dlg.cpp" line="798"/>
+        <location filename="../pdf_signer_dlg.cpp" line="487"/>
+        <location filename="../pdf_signer_dlg.cpp" line="791"/>
         <source>View value</source>
         <translation>查看值</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="516"/>
+        <location filename="../pdf_signer_dlg.cpp" line="509"/>
         <source>View</source>
         <translation>查看</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="799"/>
+        <location filename="../pdf_signer_dlg.cpp" line="792"/>
         <source>Path Validation</source>
         <translation>路径验证</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="915"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1565"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1855"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2004"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2089"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2176"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2226"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2267"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2721"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2776"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2852"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2927"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3155"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3392"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3440"/>
+        <location filename="../pdf_signer_dlg.cpp" line="908"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1558"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1848"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1997"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2082"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2169"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2219"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2260"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2714"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2769"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2845"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2920"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3148"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3385"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3433"/>
         <source>find a source pdf</source>
         <translation>请浏览源 PDF</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="923"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1573"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1863"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2012"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2097"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2184"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2234"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2275"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2729"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2784"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2860"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2935"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3170"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3400"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3448"/>
+        <location filename="../pdf_signer_dlg.cpp" line="916"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1566"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1856"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2005"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2090"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2177"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2227"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2268"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2722"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2777"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2853"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2928"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3163"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3393"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3441"/>
         <source>There is no file</source>
         <translation>没有文件</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="935"/>
+        <location filename="../pdf_signer_dlg.cpp" line="928"/>
         <source>failed to get PDF information: %1</source>
         <translation>获取 PDF 信息失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="946"/>
+        <location filename="../pdf_signer_dlg.cpp" line="939"/>
         <source>FileName</source>
         <translation>文件名</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="952"/>
+        <location filename="../pdf_signer_dlg.cpp" line="945"/>
         <source>Version</source>
         <translation>版本</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="958"/>
+        <location filename="../pdf_signer_dlg.cpp" line="951"/>
         <source>Pages</source>
         <translation>页面</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="964"/>
+        <location filename="../pdf_signer_dlg.cpp" line="957"/>
         <source>Extension Level</source>
         <translation>扩展级别</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="970"/>
+        <location filename="../pdf_signer_dlg.cpp" line="963"/>
         <source>Encrypted</source>
         <translation>已加密</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="976"/>
+        <location filename="../pdf_signer_dlg.cpp" line="969"/>
         <source>CMS</source>
         <translation>CMS</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1024"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1017"/>
         <source>ByteRange</source>
         <translation>字节范围</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1035"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1028"/>
         <source>Hash value</source>
         <translation>哈希值</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1064"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1057"/>
         <source>MakeTime</source>
         <translation>生成时间</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1359"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1352"/>
         <source>TSP ByteRange</source>
         <translation>TSP 范围</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1370"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1363"/>
         <source>DocTSP Hash</source>
         <translation>时间戳哈希</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1388"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1381"/>
         <source>PDF Type</source>
         <translation>PDF 类型</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1397"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1390"/>
         <source>PDF information import complete</source>
         <translation>获取 PDF 信息完成</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1415"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1408"/>
         <source>Select the certificate for which to build a path tree.</source>
         <translation>请选择要创建路径树的证书。</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1601"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2054"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2120"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2452"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2525"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2671"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1594"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2047"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2113"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2445"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2518"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2664"/>
         <source>The target file already exists. Do you want to continue?</source>
         <translation>目标文件已存在。是否继续?</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1621"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2020"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2105"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1614"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2013"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2098"/>
         <source>Enter a password</source>
         <translation>必须输入密码</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1634"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1875"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2947"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3182"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1627"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1868"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2940"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3175"/>
         <source>Invalid PDF file: %1</source>
         <translation>无效的 PDF 文件: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1641"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1634"/>
         <source>This PDF is already signed</source>
         <translation>此 PDF 已签名</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1670"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1663"/>
         <source>failed to make unsigned: %1</source>
         <translation>创建 Unsigned 失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1677"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1909"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2984"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3219"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1670"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1902"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2977"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3212"/>
         <source>failed to get byte range: %1</source>
         <translation>获取字节范围失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1684"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1677"/>
         <source>failed to apply byte range: %1</source>
         <translation>应用字节范围失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1697"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1934"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3051"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3282"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1690"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1927"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3044"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3275"/>
         <source>failed to get body: %1</source>
         <translation>获取正文失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1719"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1712"/>
         <source>failed to make signed with TSP: %1</source>
         <translation>创建 TSP 和 Signed 失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1736"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1729"/>
         <source>failed to apply CMS: %1</source>
         <translation>应用 CMS 失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1743"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1736"/>
         <source>failed to write file: %1</source>
         <translation>写入文件失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1758"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1751"/>
         <source>failed to append DSS VRI: %1</source>
         <translation>添加 DSS VRI 失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1767"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1760"/>
         <source>failed to append DSS: %1</source>
         <translation>添加 DSS 失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1788"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2696"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1781"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2689"/>
         <source>failed to append DocTSP: %1</source>
         <translation>添加文档时间戳失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1807"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1800"/>
         <source>PDF signing was successful</source>
         <translation>PDF 签名成功</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1809"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1802"/>
         <source>failed to generate PDF sign</source>
         <translation>生成 PDF 签名失败</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1882"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2954"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3189"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1875"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2947"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3182"/>
         <source>This PDF is not signed</source>
         <translation>此 PDF 未签名</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1892"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2964"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3199"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1885"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2957"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3192"/>
         <source>failed to get the public key: %1</source>
         <translation>获取公钥失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1925"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3000"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3235"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1918"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2993"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3228"/>
         <source>failed to get CMS: %1</source>
         <translation>获取 CMS 失败: %1</translation>
     </message>
@@ -18166,54 +18131,54 @@ Use %2</source>
         <translation type="vanished">验证成功</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1961"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3092"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3361"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1954"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3085"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3354"/>
         <source>failed to verify CMS: %1(%2)</source>
         <translation>CMS 验证失败: %1(%2)</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2034"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2027"/>
         <source>The PDF is already encrypted</source>
         <translation>该 PDF 已加密</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2040"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2033"/>
         <source>This PDF is signed. Encrypting it will invalidate the signature. Would you like to continue?</source>
         <translation>此 PDF 已签名。加密将使签名失效。是否继续?</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2137"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2130"/>
         <source>The PDF is not encrypted</source>
         <translation>该 PDF 未加密</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2437"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2510"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2656"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2430"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2503"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2649"/>
         <source>Select a PDF file</source>
         <translation>请选择 PDF 文件</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2689"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2682"/>
         <source>DocTSP appended successfully</source>
         <translation>DocTSP 已成功追加</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2809"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3034"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3267"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2802"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3027"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3260"/>
         <source>failed to get TST information: %1</source>
         <translation>获取 TST 信息失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2823"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2816"/>
         <source>failed to verify DocTimeStamp: %1(%2)</source>
         <translation>文档时间戳验证失败: %1(%2)</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2028"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2131"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2021"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2124"/>
         <source> failed to get PDF information: %1</source>
         <translation>获取 PDF 信息失败: %1</translation>
     </message>
@@ -18226,12 +18191,12 @@ Use %2</source>
         <translation type="vanished">存在电子签名。加密将导致签名值不匹配。是否继续?</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2068"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2061"/>
         <source>PDF encryption successful</source>
         <translation>PDF 加密成功</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2072"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2065"/>
         <source>PDF encryption failed: %1</source>
         <translation>PDF 加密失败: %1</translation>
     </message>
@@ -18240,58 +18205,58 @@ Use %2</source>
         <translation type="vanished">未加密</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2143"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2136"/>
         <source>This PDF is signed. Decrypting it will invalidate the signature. Would you like to continue?</source>
         <translation>存在电子签名。解密将导致签名值不匹配。是否继续?</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2153"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2146"/>
         <source>PDF decryption successful</source>
         <translation>PDF 解密成功</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2157"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2150"/>
         <source>PDF decryption failed: %1</source>
         <translation>PDF 解密失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2195"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2245"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2286"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2188"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2238"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2279"/>
         <source>Failed to retrieve CMS information: %1</source>
         <translation>获取 CMS 信息失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2202"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2195"/>
         <source>failed to get CMS signer: %1</source>
         <translation>获取 CMS 签名者失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2465"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2538"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2458"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2531"/>
         <source>The DSS value already exists.</source>
         <translation>DSS 值已存在</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2473"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2545"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2466"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2538"/>
         <source>failed to get the certificate: %1</source>
         <translation>获取证书失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2481"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2565"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2474"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2558"/>
         <source>DSS added successfully</source>
         <translation>添加 DSS 值成功</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2485"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2569"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2478"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2562"/>
         <source>failed to add DSS: %1</source>
         <translation>添加 DSS 失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2556"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2549"/>
         <source>failed to get the CMS contents: %1</source>
         <translation>获取 CMS 内容失败: %1</translation>
     </message>
@@ -18300,9 +18265,9 @@ Use %2</source>
         <translation type="vanished">添加文档时间戳成功</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2740"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2795"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2871"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2733"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2788"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2864"/>
         <source>failed to get DocTimeStamp: %1</source>
         <translation>获取文档时间戳失败: %1</translation>
     </message>
@@ -18311,73 +18276,73 @@ Use %2</source>
         <translation type="vanished">文档时间戳验证成功</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2802"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2878"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3025"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3260"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2795"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2871"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3018"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3253"/>
         <source>failed to get TST: %1</source>
         <translation>获取 TST 失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1712"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3009"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3244"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1705"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3002"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3237"/>
         <source>failed to get TSP: %1</source>
         <translation>获取 TSP 失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1959"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3088"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3359"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1952"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3081"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3352"/>
         <source>Verification succeeded</source>
         <translation>验证成功</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2819"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2812"/>
         <source>DocTimeStamp Verification succeeded</source>
         <translation>DocTimeStamp 验证成功</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3018"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3253"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3011"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3246"/>
         <source>failed to verify TSP: %1(%2)</source>
         <translation>TSP 验证失败: %1(%2)</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3043"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3275"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3036"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3268"/>
         <source>There is no TSP</source>
         <translation>没有 TSP</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3061"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3292"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3054"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3285"/>
         <source>failed to get DSS: %1</source>
         <translation>获取 DSS 失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3071"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3344"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3064"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3337"/>
         <source>There is no signer certificate.</source>
         <translation>没有签名者证书。</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3162"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3155"/>
         <source>Enter a VRI</source>
         <translation>请输入 VRI</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3310"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3303"/>
         <source>There is no corresponding VRI value.</source>
         <translation>没有相应的 VRI 值</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3411"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3404"/>
         <source>Failed to retrieve range: %1</source>
         <translation>获取范围失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3459"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3452"/>
         <source>Failed to retrieve DocTimeStamp range: %1</source>
         <translation>获取文档时间戳范围失败: %1</translation>
     </message>

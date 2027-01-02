@@ -129,8 +129,8 @@
     <message>
         <location filename="../acme_client_dlg.ui" line="442"/>
         <location filename="../acme_client_dlg.ui" line="664"/>
-        <location filename="../acme_client_dlg.cpp" line="165"/>
-        <location filename="../acme_client_dlg.cpp" line="169"/>
+        <location filename="../acme_client_dlg.cpp" line="164"/>
+        <location filename="../acme_client_dlg.cpp" line="168"/>
         <source>Command</source>
         <translation>コマンド</translation>
     </message>
@@ -281,19 +281,19 @@
         <translation>すべてクリア</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="718"/>
-        <location filename="../acme_client_dlg.cpp" line="955"/>
+        <location filename="../acme_client_dlg.cpp" line="717"/>
+        <location filename="../acme_client_dlg.cpp" line="954"/>
         <source>There is no response</source>
         <translation>レスポンスがありません</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="734"/>
-        <location filename="../acme_client_dlg.cpp" line="753"/>
+        <location filename="../acme_client_dlg.cpp" line="733"/>
+        <location filename="../acme_client_dlg.cpp" line="752"/>
         <source>Error: %1 status: %2</source>
         <translation>エラー: %1 ステータス: %2</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="741"/>
+        <location filename="../acme_client_dlg.cpp" line="740"/>
         <source>Done</source>
         <translation>Done</translation>
     </message>
@@ -314,12 +314,12 @@
         <translation type="vanished">検証失敗 : %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1146"/>
+        <location filename="../acme_client_dlg.cpp" line="1145"/>
         <source>Enter a Nonce URL</source>
         <translation>Nonce URLを入力してください</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1183"/>
+        <location filename="../acme_client_dlg.cpp" line="1182"/>
         <source>There is no location URL</source>
         <translation>ロケーションURLがありません</translation>
     </message>
@@ -336,24 +336,24 @@
         <translation type="vanished">メールを入力してください</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1563"/>
+        <location filename="../acme_client_dlg.cpp" line="1562"/>
         <source>Enter a certificate ID</source>
         <translation>証明書IDを入力してください</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1653"/>
-        <location filename="../acme_client_dlg.cpp" line="2195"/>
+        <location filename="../acme_client_dlg.cpp" line="1652"/>
+        <location filename="../acme_client_dlg.cpp" line="2194"/>
         <source>Select account certificate</source>
         <translation>アカウント証明書を選択してください</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1672"/>
-        <location filename="../acme_client_dlg.cpp" line="2214"/>
+        <location filename="../acme_client_dlg.cpp" line="1671"/>
+        <location filename="../acme_client_dlg.cpp" line="2213"/>
         <source>Select account keypair</source>
         <translation>アカウント鍵ペアを選択してください</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1765"/>
+        <location filename="../acme_client_dlg.cpp" line="1764"/>
         <source>failed to make payload: %1</source>
         <translation>ペイロードの作成に失敗しました: %1</translation>
     </message>
@@ -374,7 +374,7 @@
         <translation type="vanished">Nonce取得をクリックしてください</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2097"/>
+        <location filename="../acme_client_dlg.cpp" line="2096"/>
         <source>Enter an email</source>
         <translation>メールを入力してください</translation>
     </message>
@@ -383,25 +383,25 @@
         <translation type="vanished">DNS追加</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2119"/>
-        <location filename="../acme_client_dlg.cpp" line="2124"/>
-        <location filename="../acme_client_dlg.cpp" line="2129"/>
-        <location filename="../acme_client_dlg.cpp" line="2134"/>
-        <location filename="../acme_client_dlg.cpp" line="2139"/>
-        <location filename="../acme_client_dlg.cpp" line="2149"/>
-        <location filename="../acme_client_dlg.cpp" line="2154"/>
-        <location filename="../acme_client_dlg.cpp" line="2159"/>
+        <location filename="../acme_client_dlg.cpp" line="2118"/>
+        <location filename="../acme_client_dlg.cpp" line="2123"/>
+        <location filename="../acme_client_dlg.cpp" line="2128"/>
+        <location filename="../acme_client_dlg.cpp" line="2133"/>
+        <location filename="../acme_client_dlg.cpp" line="2138"/>
+        <location filename="../acme_client_dlg.cpp" line="2148"/>
+        <location filename="../acme_client_dlg.cpp" line="2153"/>
+        <location filename="../acme_client_dlg.cpp" line="2158"/>
         <source>Continue %1?</source>
         <translation>%1 続行しますか?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2171"/>
+        <location filename="../acme_client_dlg.cpp" line="2170"/>
         <source>Certificate issuance completed</source>
         <translation>証明書の発行が完了しました</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="898"/>
-        <location filename="../acme_client_dlg.cpp" line="1474"/>
+        <location filename="../acme_client_dlg.cpp" line="897"/>
+        <location filename="../acme_client_dlg.cpp" line="1473"/>
         <source>Select a sign certificate</source>
         <translation>署名用証明書を選択してください</translation>
     </message>
@@ -410,12 +410,12 @@
         <translation type="vanished">レスポンスから公開鍵の取得に失敗しました: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="821"/>
+        <location filename="../acme_client_dlg.cpp" line="820"/>
         <source>Enter a DNS name</source>
         <translation>DNSを入力してください</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="832"/>
+        <location filename="../acme_client_dlg.cpp" line="831"/>
         <source>%1 already exists</source>
         <translation>%1は既に存在します</translation>
     </message>
@@ -424,22 +424,22 @@
         <translation type="vanished">Nonce取得失敗: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1503"/>
+        <location filename="../acme_client_dlg.cpp" line="1502"/>
         <source>Select keypair for CSR</source>
         <translation>CSR用の鍵ペアを選択してください</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1515"/>
+        <location filename="../acme_client_dlg.cpp" line="1514"/>
         <source>Make CSR</source>
         <translation>CSR作成</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1542"/>
+        <location filename="../acme_client_dlg.cpp" line="1541"/>
         <source>Would you like to save this CSR?</source>
         <translation>このCSRを保存しますか?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="910"/>
+        <location filename="../acme_client_dlg.cpp" line="909"/>
         <source>Select keypair</source>
         <translation>鍵ペアを選択してください</translation>
     </message>
@@ -452,44 +452,44 @@
         <translation type="vanished">リクエストがありません</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="153"/>
+        <location filename="../acme_client_dlg.cpp" line="152"/>
         <source>Email address</source>
         <translation>メールアドレス</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="154"/>
+        <location filename="../acme_client_dlg.cpp" line="153"/>
         <source>Domain name system</source>
         <translation>Domain name system</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="166"/>
+        <location filename="../acme_client_dlg.cpp" line="165"/>
         <source>JSON String</source>
         <translation>JSON文字</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="167"/>
+        <location filename="../acme_client_dlg.cpp" line="166"/>
         <source>JSON or Base64 value</source>
         <translation>JSONまたはBase64</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="169"/>
-        <location filename="../acme_client_dlg.cpp" line="183"/>
-        <location filename="../acme_client_dlg.cpp" line="195"/>
+        <location filename="../acme_client_dlg.cpp" line="168"/>
+        <location filename="../acme_client_dlg.cpp" line="182"/>
+        <location filename="../acme_client_dlg.cpp" line="194"/>
         <source>URL</source>
         <translation>URL</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="195"/>
+        <location filename="../acme_client_dlg.cpp" line="194"/>
         <source>Type</source>
         <translation>タイプ</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="308"/>
+        <location filename="../acme_client_dlg.cpp" line="307"/>
         <source>There is no KID</source>
         <translation>KIDがありません</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="317"/>
+        <location filename="../acme_client_dlg.cpp" line="316"/>
         <source>KID and Account URL are different</source>
         <translation>KIDとACCOUNT URLが異なります</translation>
     </message>
@@ -498,20 +498,20 @@
         <translation type="vanished">レスポンスから公開鍵の取得に失敗しました: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="412"/>
-        <location filename="../acme_client_dlg.cpp" line="473"/>
-        <location filename="../acme_client_dlg.cpp" line="484"/>
-        <location filename="../acme_client_dlg.cpp" line="505"/>
-        <location filename="../acme_client_dlg.cpp" line="515"/>
-        <location filename="../acme_client_dlg.cpp" line="533"/>
-        <location filename="../acme_client_dlg.cpp" line="544"/>
-        <location filename="../acme_client_dlg.cpp" line="555"/>
-        <location filename="../acme_client_dlg.cpp" line="580"/>
-        <location filename="../acme_client_dlg.cpp" line="603"/>
-        <location filename="../acme_client_dlg.cpp" line="614"/>
-        <location filename="../acme_client_dlg.cpp" line="625"/>
-        <location filename="../acme_client_dlg.cpp" line="643"/>
-        <location filename="../acme_client_dlg.cpp" line="656"/>
+        <location filename="../acme_client_dlg.cpp" line="411"/>
+        <location filename="../acme_client_dlg.cpp" line="472"/>
+        <location filename="../acme_client_dlg.cpp" line="483"/>
+        <location filename="../acme_client_dlg.cpp" line="504"/>
+        <location filename="../acme_client_dlg.cpp" line="514"/>
+        <location filename="../acme_client_dlg.cpp" line="532"/>
+        <location filename="../acme_client_dlg.cpp" line="543"/>
+        <location filename="../acme_client_dlg.cpp" line="554"/>
+        <location filename="../acme_client_dlg.cpp" line="579"/>
+        <location filename="../acme_client_dlg.cpp" line="602"/>
+        <location filename="../acme_client_dlg.cpp" line="613"/>
+        <location filename="../acme_client_dlg.cpp" line="624"/>
+        <location filename="../acme_client_dlg.cpp" line="642"/>
+        <location filename="../acme_client_dlg.cpp" line="655"/>
         <source>Added %1 command [%2]</source>
         <translation>%1 コマンドを追加しました [%2]</translation>
     </message>
@@ -520,24 +520,24 @@
         <translation type="vanished">証明書IDを%1に変更しますか?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1168"/>
+        <location filename="../acme_client_dlg.cpp" line="1167"/>
         <source>Nonce fetch success</source>
         <translation>Nonce取得成功</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="876"/>
-        <location filename="../acme_client_dlg.cpp" line="941"/>
-        <location filename="../acme_client_dlg.cpp" line="1902"/>
+        <location filename="../acme_client_dlg.cpp" line="875"/>
+        <location filename="../acme_client_dlg.cpp" line="940"/>
+        <location filename="../acme_client_dlg.cpp" line="1901"/>
         <source>No request available</source>
         <translation>リクエストがありません</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1160"/>
+        <location filename="../acme_client_dlg.cpp" line="1159"/>
         <source>failed to retrieve nonce: %1</source>
         <translation>Nonce取得失敗: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1199"/>
+        <location filename="../acme_client_dlg.cpp" line="1198"/>
         <source>Location retrieved successfully</source>
         <translation>ロケーション情報を正常に取得しました。</translation>
     </message>
@@ -546,145 +546,145 @@
         <translation type="vanished">ACMEサーバーへのリクエスト送信に失敗しました: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="334"/>
+        <location filename="../acme_client_dlg.cpp" line="333"/>
         <source>failed to get the public key from response: %1</source>
         <translation>レスポンスから公開鍵の取得に失敗しました: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="667"/>
+        <location filename="../acme_client_dlg.cpp" line="666"/>
         <source>Change Cert ID to %1?</source>
         <translation>証明書IDを %1 に変更しますか?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="792"/>
+        <location filename="../acme_client_dlg.cpp" line="791"/>
         <source>%1 Parsing completed</source>
         <translation>%1 パース完了</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="794"/>
+        <location filename="../acme_client_dlg.cpp" line="793"/>
         <source>%1 failed to parse : %2</source>
         <translation>%1 パース失敗: %2</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="929"/>
+        <location filename="../acme_client_dlg.cpp" line="928"/>
         <source>Verification succeeded</source>
         <translation>検証成功</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="931"/>
+        <location filename="../acme_client_dlg.cpp" line="930"/>
         <source>Verify failed: %1</source>
         <translation>検証に失敗しました: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="993"/>
+        <location filename="../acme_client_dlg.cpp" line="992"/>
         <source>Remake Cmd</source>
         <translation>コマンド再作成</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="994"/>
+        <location filename="../acme_client_dlg.cpp" line="993"/>
         <source>Delete Cmd</source>
         <translation>コマンド削除</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1010"/>
+        <location filename="../acme_client_dlg.cpp" line="1009"/>
         <source>Remake Auth</source>
         <translation>認可再作成</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1011"/>
+        <location filename="../acme_client_dlg.cpp" line="1010"/>
         <source>Delete Auth</source>
         <translation>認可削除</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1027"/>
+        <location filename="../acme_client_dlg.cpp" line="1026"/>
         <source>Remake Challenge</source>
         <translation>チャレンジ再作成</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1028"/>
+        <location filename="../acme_client_dlg.cpp" line="1027"/>
         <source>Delete Challenge</source>
         <translation>チャレンジ削除</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1044"/>
+        <location filename="../acme_client_dlg.cpp" line="1043"/>
         <source>Remake Order</source>
         <translation>オーダー再作成</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1045"/>
+        <location filename="../acme_client_dlg.cpp" line="1044"/>
         <source>Delete Order</source>
         <translation>オーダー削除</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1203"/>
-        <location filename="../acme_client_dlg.cpp" line="1239"/>
-        <location filename="../acme_client_dlg.cpp" line="1941"/>
+        <location filename="../acme_client_dlg.cpp" line="1202"/>
+        <location filename="../acme_client_dlg.cpp" line="1238"/>
+        <location filename="../acme_client_dlg.cpp" line="1940"/>
         <source>failed to send a request to the ACME server: %1</source>
         <translation>ACMEサーバーへのリクエスト送信に失敗しました: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1225"/>
+        <location filename="../acme_client_dlg.cpp" line="1224"/>
         <source>Enter ACME URL</source>
         <translation>ACME URLを入力してください</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1269"/>
+        <location filename="../acme_client_dlg.cpp" line="1268"/>
         <source>Successfully retrieved directory message</source>
         <translation>ディレクトリメッセージの取得に成功しました</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1350"/>
+        <location filename="../acme_client_dlg.cpp" line="1349"/>
         <source>Select a new certificate</source>
         <translation>新しい証明書を選択してください</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1364"/>
+        <location filename="../acme_client_dlg.cpp" line="1363"/>
         <source>Select new keypair</source>
         <translation>新しい鍵ペアを選択してください</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1382"/>
-        <location filename="../acme_client_dlg.cpp" line="1693"/>
+        <location filename="../acme_client_dlg.cpp" line="1381"/>
+        <location filename="../acme_client_dlg.cpp" line="1692"/>
         <source>Only RSA ECDSA EDDSA algorithms are supported [Current key algorithm %1]</source>
         <translation>RSA ECDSA EDDSAアルゴリズムのみサポートしています [現在の鍵アルゴリズム: %1]</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1886"/>
+        <location filename="../acme_client_dlg.cpp" line="1885"/>
         <source>No command type available</source>
         <translation>利用可能なコマンドの種類がありません</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1958"/>
+        <location filename="../acme_client_dlg.cpp" line="1957"/>
         <source>Change Nonce to %1?</source>
         <translation>Nonceを %1 に変更しますか?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1973"/>
+        <location filename="../acme_client_dlg.cpp" line="1972"/>
         <source>Change KID to %1?</source>
         <translation>KIDを %1 に変更しますか?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2014"/>
+        <location filename="../acme_client_dlg.cpp" line="2013"/>
         <source>Do you want to save the private key and certificate?</source>
         <translation>秘密鍵と証明書を保存しますか?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2034"/>
+        <location filename="../acme_client_dlg.cpp" line="2033"/>
         <source>The private key and certificate were saved successfully</source>
         <translation>秘密鍵と証明書を正常に保存しました</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2055"/>
+        <location filename="../acme_client_dlg.cpp" line="2054"/>
         <source>The command %1 does not exist</source>
         <translation>コマンド %1 は存在しません</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2081"/>
+        <location filename="../acme_client_dlg.cpp" line="2080"/>
         <source>Click Directory first</source>
         <translation>先に Directory をクリックしてください</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2113"/>
+        <location filename="../acme_client_dlg.cpp" line="2112"/>
         <source>Only one DNS name is supported</source>
         <translation>DNS名は1つのみサポートされています</translation>
     </message>
@@ -697,37 +697,37 @@
         <translation type="vanished">DNSは1つのみサポートしています</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2165"/>
+        <location filename="../acme_client_dlg.cpp" line="2164"/>
         <source>There is no certificate command</source>
         <translation>証明書コマンドがありません</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2233"/>
+        <location filename="../acme_client_dlg.cpp" line="2232"/>
         <source>Thumbprint: %1</source>
         <translation>フィンガープリント: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1786"/>
+        <location filename="../acme_client_dlg.cpp" line="1785"/>
         <source>Successfully created message</source>
         <translation>メッセージの生成に成功しました</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1444"/>
+        <location filename="../acme_client_dlg.cpp" line="1443"/>
         <source>No DNS name</source>
         <translation>DNS名がありません</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1868"/>
+        <location filename="../acme_client_dlg.cpp" line="1867"/>
         <source>Select %1 URL</source>
         <translation>%1 URLを選択してください</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1893"/>
+        <location filename="../acme_client_dlg.cpp" line="1892"/>
         <source>No command URL available</source>
         <translation>コマンドURLがありません</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1934"/>
+        <location filename="../acme_client_dlg.cpp" line="1933"/>
         <source>The key pair has been changed.</source>
         <translation>鍵ペアが変更されました</translation>
     </message>
@@ -740,7 +740,7 @@
         <translation type="vanished">KIDを%1に変更しますか?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2036"/>
+        <location filename="../acme_client_dlg.cpp" line="2035"/>
         <source>failed to save the private key and certificate</source>
         <translation>秘密鍵と証明書の保存に失敗しました</translation>
     </message>
@@ -749,12 +749,12 @@
         <translation type="vanished">ディレクトリをクリックしてください</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2088"/>
+        <location filename="../acme_client_dlg.cpp" line="2087"/>
         <source>Click Get Nonce</source>
         <translation>Nonce取得をクリックしてください</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2105"/>
+        <location filename="../acme_client_dlg.cpp" line="2104"/>
         <source>Add a DNS record</source>
         <translation>DNS追加</translation>
     </message>
@@ -1259,58 +1259,58 @@
         <translation type="vanished">ソースを参照してください</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="142"/>
+        <location filename="../ber_check_dlg.cpp" line="141"/>
         <source>Find a source</source>
         <translation>ソースを参照してください</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="157"/>
+        <location filename="../ber_check_dlg.cpp" line="156"/>
         <source>Enter source data</source>
         <translation>ソースデータを入力してください</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="223"/>
-        <location filename="../ber_check_dlg.cpp" line="324"/>
-        <location filename="../ber_check_dlg.cpp" line="469"/>
+        <location filename="../ber_check_dlg.cpp" line="222"/>
+        <location filename="../ber_check_dlg.cpp" line="323"/>
+        <location filename="../ber_check_dlg.cpp" line="465"/>
         <source>No format selected</source>
         <translation>形式が選択されていません</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="233"/>
+        <location filename="../ber_check_dlg.cpp" line="232"/>
         <source>Failed to read source: %1</source>
         <translation>ソースの読み込みに失敗しました: %1</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="239"/>
-        <location filename="../ber_check_dlg.cpp" line="293"/>
-        <location filename="../ber_check_dlg.cpp" line="336"/>
-        <location filename="../ber_check_dlg.cpp" line="481"/>
+        <location filename="../ber_check_dlg.cpp" line="238"/>
+        <location filename="../ber_check_dlg.cpp" line="292"/>
+        <location filename="../ber_check_dlg.cpp" line="335"/>
+        <location filename="../ber_check_dlg.cpp" line="477"/>
         <source>There is no input value or the input type is incorrect.</source>
         <translation>入力値がないか、入力タイプが正しくありません</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="272"/>
+        <location filename="../ber_check_dlg.cpp" line="271"/>
         <source>This source is in the correct %1 format</source>
         <translation>このソースは%1形式です</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="276"/>
-        <location filename="../ber_check_dlg.cpp" line="452"/>
+        <location filename="../ber_check_dlg.cpp" line="275"/>
+        <location filename="../ber_check_dlg.cpp" line="448"/>
         <source>This source is not in %1 format: %2:%3</source>
         <translation>このソースは%1形式ではありません: %2:%3</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="307"/>
+        <location filename="../ber_check_dlg.cpp" line="306"/>
         <source>The data does not match the selected format or is invalid: %1</source>
         <translation>データが選択した形式と一致しないか、無効です: %1</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="421"/>
+        <location filename="../ber_check_dlg.cpp" line="420"/>
         <source>failed to decrypt private key: %1</source>
         <translation>秘密鍵の復号失敗: %1</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="302"/>
+        <location filename="../ber_check_dlg.cpp" line="301"/>
         <source>BER data format is %1</source>
         <translation>BERデータは%1形式です</translation>
     </message>
@@ -2014,11 +2014,11 @@
 <context>
     <name>BerModel</name>
     <message>
-        <location filename="../ber_model.cpp" line="1057"/>
-        <location filename="../ber_model.cpp" line="1077"/>
-        <location filename="../ber_model.cpp" line="1096"/>
-        <location filename="../ber_model.cpp" line="1197"/>
-        <location filename="../ber_model.cpp" line="1215"/>
+        <location filename="../ber_model.cpp" line="1056"/>
+        <location filename="../ber_model.cpp" line="1076"/>
+        <location filename="../ber_model.cpp" line="1095"/>
+        <location filename="../ber_model.cpp" line="1196"/>
+        <location filename="../ber_model.cpp" line="1214"/>
         <source>There are no items selected.</source>
         <translation>選択されたアイテムがありません</translation>
     </message>
@@ -2027,14 +2027,14 @@
         <translation type="vanished">選択されたアイテムがありません。</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1148"/>
-        <location filename="../ber_model.cpp" line="1166"/>
-        <location filename="../ber_model.cpp" line="1387"/>
+        <location filename="../ber_model.cpp" line="1147"/>
+        <location filename="../ber_model.cpp" line="1165"/>
+        <location filename="../ber_model.cpp" line="1383"/>
         <source>No items available</source>
         <translation>アイテムがありません</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1153"/>
+        <location filename="../ber_model.cpp" line="1152"/>
         <source>Edit BER</source>
         <translation>BER編集</translation>
     </message>
@@ -2043,42 +2043,42 @@
         <translation type="vanished">本当に確定(Definite)長に変更しますか?</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1171"/>
+        <location filename="../ber_model.cpp" line="1170"/>
         <source>Are you sure you want to change to definite length?</source>
         <translation>確定長形式に変更してもよろしいですか?</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1184"/>
+        <location filename="../ber_model.cpp" line="1183"/>
         <source>Changed to a definite length.</source>
         <translation>確定(Definite)長に変更しました</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1188"/>
+        <location filename="../ber_model.cpp" line="1187"/>
         <source>Failed to change the definite length: %1</source>
         <translation>確定(Definite)長の変更に失敗しました: %1</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1240"/>
+        <location filename="../ber_model.cpp" line="1239"/>
         <source>Insert BER</source>
         <translation>BER追加</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1246"/>
+        <location filename="../ber_model.cpp" line="1245"/>
         <source>Are you sure you want to add it?</source>
         <translation>本当に追加しますか?</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1264"/>
+        <location filename="../ber_model.cpp" line="1263"/>
         <source>failed to insert</source>
         <translation>挿入に失敗しました</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1340"/>
+        <location filename="../ber_model.cpp" line="1339"/>
         <source>failed to decrypt private key: %1</source>
         <translation>秘密鍵の復号失敗: %1</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1373"/>
+        <location filename="../ber_model.cpp" line="1369"/>
         <source>This node cannot be viewed: %1</source>
         <translation>このノードは表示できません: %1</translation>
     </message>
@@ -2091,17 +2091,17 @@
         <translation type="vanished">このノードは表示をサポートしていません: %1</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1395"/>
+        <location filename="../ber_model.cpp" line="1391"/>
         <source>Top-level items cannot be deleted</source>
         <translation>最上位アイテムは削除できません。</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1399"/>
+        <location filename="../ber_model.cpp" line="1395"/>
         <source>Are you sure you want to delete it?</source>
         <translation>本当に削除しますか?</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1414"/>
+        <location filename="../ber_model.cpp" line="1410"/>
         <source>failed to delete: %1</source>
         <translation>削除に失敗しました: %1</translation>
     </message>
@@ -4600,34 +4600,28 @@
 <context>
     <name>CertIDDlg</name>
     <message>
-        <location filename="../cert_id_dlg.ui" line="14"/>
         <source>Certificate ID and Status</source>
-        <translation>証明書IDとステータス</translation>
+        <translation type="vanished">証明書IDとステータス</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.ui" line="25"/>
         <source>OCSP Response CertID</source>
-        <translation>OCSPレスポンス証明書ID</translation>
+        <translation type="vanished">OCSPレスポンス証明書ID</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.ui" line="92"/>
         <source>Certificate Status Information</source>
-        <translation>証明書ステータス情報</translation>
+        <translation type="vanished">証明書ステータス情報</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.ui" line="139"/>
         <source>Close</source>
-        <translation>閉じる</translation>
+        <translation type="vanished">閉じる</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.ui" line="146"/>
         <source>View Signer</source>
-        <translation>署名者表示</translation>
+        <translation type="vanished">署名者表示</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.ui" line="153"/>
         <source>Decode</source>
-        <translation>デコード</translation>
+        <translation type="vanished">デコード</translation>
     </message>
     <message>
         <source>Verify OK</source>
@@ -4642,99 +4636,72 @@
         <translation type="vanished">検証失敗 : %1</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="196"/>
         <source>Error: %1</source>
-        <translation>エラー: %1</translation>
+        <translation type="vanished">エラー: %1</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="80"/>
-        <location filename="../cert_id_dlg.cpp" line="213"/>
         <source>Verify</source>
-        <translation>検証</translation>
+        <translation type="vanished">検証</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="61"/>
-        <location filename="../cert_id_dlg.cpp" line="192"/>
         <source>Verification succeeded</source>
-        <translation>検証成功</translation>
+        <translation type="vanished">検証成功</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="65"/>
         <source>Error: %1(%2)</source>
-        <translation>エラー: %1(%2)</translation>
+        <translation type="vanished">エラー: %1(%2)</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="91"/>
-        <location filename="../cert_id_dlg.cpp" line="246"/>
         <source>Hash</source>
-        <translation>ハッシュ</translation>
+        <translation type="vanished">ハッシュ</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="100"/>
-        <location filename="../cert_id_dlg.cpp" line="255"/>
         <source>NameHash</source>
-        <translation>名前ハッシュ</translation>
+        <translation type="vanished">名前ハッシュ</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="109"/>
-        <location filename="../cert_id_dlg.cpp" line="264"/>
         <source>KeyHash</source>
-        <translation>鍵ハッシュ</translation>
+        <translation type="vanished">鍵ハッシュ</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="118"/>
-        <location filename="../cert_id_dlg.cpp" line="273"/>
         <source>Serial</source>
-        <translation>シリアル番号</translation>
+        <translation type="vanished">シリアル番号</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="126"/>
-        <location filename="../cert_id_dlg.cpp" line="283"/>
         <source>Status</source>
-        <translation>ステータス</translation>
+        <translation type="vanished">ステータス</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="136"/>
-        <location filename="../cert_id_dlg.cpp" line="293"/>
         <source>Reason</source>
-        <translation>理由</translation>
+        <translation type="vanished">理由</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="145"/>
-        <location filename="../cert_id_dlg.cpp" line="302"/>
         <source>RevokedTime</source>
-        <translation>失効時刻</translation>
+        <translation type="vanished">失効時刻</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="153"/>
-        <location filename="../cert_id_dlg.cpp" line="310"/>
         <source>HoldOID</source>
-        <translation>保留OID</translation>
+        <translation type="vanished">保留OID</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="219"/>
         <source>Rsp Count</source>
-        <translation>レスポンス数</translation>
+        <translation type="vanished">レスポンス数</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="228"/>
         <source>Produced At</source>
-        <translation>生成時刻</translation>
+        <translation type="vanished">生成時刻</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="234"/>
         <source>Algorithm</source>
-        <translation>アルゴリズム</translation>
+        <translation type="vanished">アルゴリズム</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="342"/>
         <source>Field</source>
-        <translation>フィールド</translation>
+        <translation type="vanished">フィールド</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="342"/>
         <source>Value</source>
-        <translation>値</translation>
+        <translation type="vanished">値</translation>
     </message>
 </context>
 <context>
@@ -16772,7 +16739,7 @@ Use %2</source>
         <location filename="../ocsp_client_dlg.ui" line="254"/>
         <location filename="../ocsp_client_dlg.ui" line="434"/>
         <location filename="../ocsp_client_dlg.ui" line="455"/>
-        <location filename="../ocsp_client_dlg.ui" line="990"/>
+        <location filename="../ocsp_client_dlg.ui" line="983"/>
         <source>Find</source>
         <translation>参照</translation>
     </message>
@@ -16781,7 +16748,7 @@ Use %2</source>
         <location filename="../ocsp_client_dlg.ui" line="221"/>
         <location filename="../ocsp_client_dlg.ui" line="500"/>
         <location filename="../ocsp_client_dlg.ui" line="513"/>
-        <location filename="../ocsp_client_dlg.ui" line="1003"/>
+        <location filename="../ocsp_client_dlg.ui" line="996"/>
         <source>T</source>
         <translation>T</translation>
     </message>
@@ -16790,7 +16757,7 @@ Use %2</source>
         <location filename="../ocsp_client_dlg.ui" line="182"/>
         <location filename="../ocsp_client_dlg.ui" line="471"/>
         <location filename="../ocsp_client_dlg.ui" line="526"/>
-        <location filename="../ocsp_client_dlg.ui" line="983"/>
+        <location filename="../ocsp_client_dlg.ui" line="976"/>
         <source>V</source>
         <translation>V</translation>
     </message>
@@ -16800,8 +16767,8 @@ Use %2</source>
         <location filename="../ocsp_client_dlg.ui" line="427"/>
         <location filename="../ocsp_client_dlg.ui" line="487"/>
         <location filename="../ocsp_client_dlg.ui" line="656"/>
-        <location filename="../ocsp_client_dlg.ui" line="823"/>
-        <location filename="../ocsp_client_dlg.ui" line="1026"/>
+        <location filename="../ocsp_client_dlg.ui" line="836"/>
+        <location filename="../ocsp_client_dlg.ui" line="1019"/>
         <source>D</source>
         <translation>D</translation>
     </message>
@@ -16821,12 +16788,12 @@ Use %2</source>
         <translation>自動送信</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.ui" line="926"/>
+        <location filename="../ocsp_client_dlg.ui" line="856"/>
         <source>View Response</source>
         <translation>レスポンス表示</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.ui" line="1090"/>
+        <location filename="../ocsp_client_dlg.ui" line="1083"/>
         <source>Clear All</source>
         <translation>すべてクリア</translation>
     </message>
@@ -16876,7 +16843,7 @@ Use %2</source>
     </message>
     <message>
         <location filename="../ocsp_client_dlg.ui" line="676"/>
-        <location filename="../ocsp_client_dlg.ui" line="885"/>
+        <location filename="../ocsp_client_dlg.ui" line="849"/>
         <source>C</source>
         <translation>C</translation>
     </message>
@@ -16955,97 +16922,96 @@ Use %2</source>
         <translation type="vanished">ハッシュ</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.ui" line="899"/>
         <source>View CertID</source>
-        <translation>証明書IDの復元</translation>
+        <translation type="vanished">証明書IDの復元</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.ui" line="892"/>
+        <location filename="../ocsp_client_dlg.ui" line="863"/>
         <source>Response</source>
         <translation>レスポンス</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.ui" line="1013"/>
+        <location filename="../ocsp_client_dlg.ui" line="1006"/>
         <source>OCSP Certificate</source>
         <translation>OCSP証明書</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.ui" line="1083"/>
+        <location filename="../ocsp_client_dlg.ui" line="1076"/>
         <source>Close</source>
         <translation>閉じる</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="276"/>
-        <location filename="../ocsp_client_dlg.cpp" line="333"/>
-        <location filename="../ocsp_client_dlg.cpp" line="570"/>
-        <location filename="../ocsp_client_dlg.cpp" line="699"/>
-        <location filename="../ocsp_client_dlg.cpp" line="802"/>
-        <location filename="../ocsp_client_dlg.cpp" line="958"/>
+        <location filename="../ocsp_client_dlg.cpp" line="274"/>
+        <location filename="../ocsp_client_dlg.cpp" line="331"/>
+        <location filename="../ocsp_client_dlg.cpp" line="568"/>
+        <location filename="../ocsp_client_dlg.cpp" line="697"/>
+        <location filename="../ocsp_client_dlg.cpp" line="800"/>
+        <location filename="../ocsp_client_dlg.cpp" line="956"/>
         <source>Find a certificate</source>
         <translation>証明書を参照してください</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="288"/>
-        <location filename="../ocsp_client_dlg.cpp" line="345"/>
+        <location filename="../ocsp_client_dlg.cpp" line="286"/>
+        <location filename="../ocsp_client_dlg.cpp" line="343"/>
         <source>invalid certificate: %1</source>
         <translation>不正な証明書ファイル : %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="295"/>
-        <location filename="../ocsp_client_dlg.cpp" line="352"/>
+        <location filename="../ocsp_client_dlg.cpp" line="293"/>
+        <location filename="../ocsp_client_dlg.cpp" line="350"/>
         <source>There is no AIA</source>
         <translation>AIAがありません</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="302"/>
+        <location filename="../ocsp_client_dlg.cpp" line="300"/>
         <source>There is no OCSP URL</source>
         <translation>OCSP URLの値がありません</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="359"/>
+        <location filename="../ocsp_client_dlg.cpp" line="357"/>
         <source>There is no CA Path</source>
         <translation>CAパスがありません</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="381"/>
+        <location filename="../ocsp_client_dlg.cpp" line="379"/>
         <source>select a private key</source>
         <translation>秘密鍵を選択してください</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="389"/>
+        <location filename="../ocsp_client_dlg.cpp" line="387"/>
         <source>failed to read a private key: %1</source>
         <translation>秘密鍵の読み込み失敗: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="399"/>
+        <location filename="../ocsp_client_dlg.cpp" line="397"/>
         <source>Enter a password</source>
         <translation>パスワードを入力する必要があります</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="408"/>
+        <location filename="../ocsp_client_dlg.cpp" line="406"/>
         <source>failed to decrypt private key:%1</source>
         <translation>秘密鍵の復号失敗: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="531"/>
-        <location filename="../ocsp_client_dlg.cpp" line="663"/>
-        <location filename="../ocsp_client_dlg.cpp" line="768"/>
+        <location filename="../ocsp_client_dlg.cpp" line="529"/>
+        <location filename="../ocsp_client_dlg.cpp" line="661"/>
+        <location filename="../ocsp_client_dlg.cpp" line="766"/>
         <source>Find a CA certificate</source>
         <translation>CA証明書を参照してください</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="878"/>
-        <location filename="../ocsp_client_dlg.cpp" line="1100"/>
+        <location filename="../ocsp_client_dlg.cpp" line="876"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1098"/>
         <source>No request available</source>
         <translation>リクエストがありません</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1048"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1046"/>
         <source>failed to get CA: %1</source>
         <translation>CA取得失敗 :%1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1249"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1220"/>
         <source>OCSP Verification succeeded [status: %1(%2)]</source>
         <translation>OCSP検証成功 [ステータス: %1(%2)]</translation>
     </message>
@@ -17054,7 +17020,7 @@ Use %2</source>
         <translation type="vanished">リクエストに失敗しました: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1255"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1226"/>
         <source>failed to decode response: %1(%2)</source>
         <translation>レスポンスのデコード失敗: %1(%2)</translation>
     </message>
@@ -17063,23 +17029,23 @@ Use %2</source>
         <translation type="vanished">CA取得失敗</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="547"/>
-        <location filename="../ocsp_client_dlg.cpp" line="581"/>
-        <location filename="../ocsp_client_dlg.cpp" line="606"/>
-        <location filename="../ocsp_client_dlg.cpp" line="646"/>
+        <location filename="../ocsp_client_dlg.cpp" line="545"/>
+        <location filename="../ocsp_client_dlg.cpp" line="579"/>
+        <location filename="../ocsp_client_dlg.cpp" line="604"/>
+        <location filename="../ocsp_client_dlg.cpp" line="644"/>
         <source>The certificate type is %1</source>
         <translation>証明書タイプは%1です。</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="597"/>
-        <location filename="../ocsp_client_dlg.cpp" line="720"/>
-        <location filename="../ocsp_client_dlg.cpp" line="822"/>
-        <location filename="../ocsp_client_dlg.cpp" line="976"/>
+        <location filename="../ocsp_client_dlg.cpp" line="595"/>
+        <location filename="../ocsp_client_dlg.cpp" line="718"/>
+        <location filename="../ocsp_client_dlg.cpp" line="820"/>
+        <location filename="../ocsp_client_dlg.cpp" line="974"/>
         <source>Find a sign certificate</source>
         <translation>署名用証明書を参照してください</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="841"/>
+        <location filename="../ocsp_client_dlg.cpp" line="839"/>
         <source>Find a sign private key</source>
         <translation>署名用秘密鍵を参照してください</translation>
     </message>
@@ -17088,47 +17054,47 @@ Use %2</source>
         <translation type="vanished">CA取得失敗 :%1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1012"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1010"/>
         <source>Enter a nonce</source>
         <translation>Nonceを入力してください</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1061"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1059"/>
         <source>OCSP message encoded</source>
         <translation>OCSPメッセージをエンコードしました</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1067"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1065"/>
         <source>failed to encode request: %1</source>
         <translation>リクエストのエンコード失敗: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1093"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1091"/>
         <source>Enter OCSP URL</source>
         <translation>OCSP URLを入力してください</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1111"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1109"/>
         <source>failed to request : %1</source>
         <translation>リクエストに失敗しました: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1120"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1118"/>
         <source>OCSP message sent</source>
         <translation>OCSPメッセージを送信しました</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1124"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1122"/>
         <source>failed to send a request to OCSP server: %1</source>
         <translation>OCSPサーバーへのリクエスト送信失敗: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1227"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1198"/>
         <source>find an OCSP server certificate</source>
         <translation>OCSPサーバー証明書を検索</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1243"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1214"/>
         <source>OCSP Verify fail [status: %1(%2)]</source>
         <translation>OCSP検証失敗 [ステータス: %1(%2)]</translation>
     </message>
@@ -17137,56 +17103,56 @@ Use %2</source>
         <translation type="vanished">OCSP検証成功 [ステータス: %1(%2)]</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="622"/>
+        <location filename="../ocsp_client_dlg.cpp" line="620"/>
         <source>The private key type is %1</source>
         <translation>秘密鍵タイプは%1です</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="157"/>
-        <location filename="../ocsp_client_dlg.cpp" line="158"/>
+        <location filename="../ocsp_client_dlg.cpp" line="155"/>
+        <location filename="../ocsp_client_dlg.cpp" line="156"/>
+        <location filename="../ocsp_client_dlg.cpp" line="159"/>
         <location filename="../ocsp_client_dlg.cpp" line="161"/>
-        <location filename="../ocsp_client_dlg.cpp" line="163"/>
         <source>Select CertMan certificate</source>
         <translation>証明書管理者の証明書を選択</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="160"/>
+        <location filename="../ocsp_client_dlg.cpp" line="158"/>
         <source>Select CertMan private key</source>
         <translation>証明書管理者の秘密鍵を選択</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="164"/>
+        <location filename="../ocsp_client_dlg.cpp" line="162"/>
+        <location filename="../ocsp_client_dlg.cpp" line="163"/>
         <location filename="../ocsp_client_dlg.cpp" line="165"/>
-        <location filename="../ocsp_client_dlg.cpp" line="167"/>
         <source>Hex value</source>
         <translation>16進数値</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="540"/>
-        <location filename="../ocsp_client_dlg.cpp" line="672"/>
-        <location filename="../ocsp_client_dlg.cpp" line="777"/>
+        <location filename="../ocsp_client_dlg.cpp" line="538"/>
+        <location filename="../ocsp_client_dlg.cpp" line="670"/>
+        <location filename="../ocsp_client_dlg.cpp" line="775"/>
         <source>failed to get CA</source>
         <translation>CA取得失敗</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="637"/>
-        <location filename="../ocsp_client_dlg.cpp" line="751"/>
-        <location filename="../ocsp_client_dlg.cpp" line="860"/>
+        <location filename="../ocsp_client_dlg.cpp" line="635"/>
+        <location filename="../ocsp_client_dlg.cpp" line="749"/>
+        <location filename="../ocsp_client_dlg.cpp" line="858"/>
         <source>Find a server certificate</source>
         <translation>サーバー証明書を参照してください</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1034"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1032"/>
         <source>Select CA certificate</source>
         <translation>CA証明書を選択してください</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="950"/>
+        <location filename="../ocsp_client_dlg.cpp" line="948"/>
         <source>Select target certificate</source>
         <translation>対象証明書を選択してください</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="992"/>
+        <location filename="../ocsp_client_dlg.cpp" line="990"/>
         <source>Select a certificate</source>
         <translation>証明書を選択してください</translation>
     </message>
@@ -17207,7 +17173,7 @@ Use %2</source>
         <translation type="vanished">OCSPサーバーへのリクエスト送信失敗: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1220"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1191"/>
         <source>Select OCSP server certificate</source>
         <translation>OCSPサーバー証明書を参照してください</translation>
     </message>
@@ -17216,10 +17182,9 @@ Use %2</source>
         <translation type="vanished">OCSPサーバー証明書を参照してください</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="899"/>
-        <location filename="../ocsp_client_dlg.cpp" line="1146"/>
-        <location filename="../ocsp_client_dlg.cpp" line="1173"/>
-        <location filename="../ocsp_client_dlg.cpp" line="1212"/>
+        <location filename="../ocsp_client_dlg.cpp" line="897"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1144"/>
+        <location filename="../ocsp_client_dlg.cpp" line="1183"/>
         <source>There is no response</source>
         <translation>レスポンスがありません</translation>
     </message>
@@ -17284,72 +17249,72 @@ Use %2</source>
         <translation type="vanished">エラー: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="91"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="92"/>
         <source>Verification succeeded</source>
         <translation>検証成功</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="95"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="96"/>
         <source>Error: %1(%2)</source>
         <translation>エラー: %1(%2)</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="112"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="113"/>
         <source>Verify</source>
         <translation>検証</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="118"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="119"/>
         <source>Rsp Count</source>
         <translation>レスポンス数</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="127"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="130"/>
         <source>Produced At</source>
         <translation>生成時刻</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="133"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="136"/>
         <source>Algorithm</source>
         <translation>アルゴリズム</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="143"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="146"/>
         <source>NameHash: %1</source>
         <translation>名前ハッシュ: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="151"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="154"/>
         <source>Algorithm: %1</source>
         <translation>アルゴリズム: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="159"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="162"/>
         <source>KeyHash: %1</source>
         <translation>鍵ハッシュ: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="167"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="170"/>
         <source>Serial: %1</source>
         <translation>シリアル番号: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="175"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="178"/>
         <source>Status: %1</source>
         <translation>ステータス: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="185"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="188"/>
         <source>Reason: %1</source>
         <translation>理由: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="191"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="194"/>
         <source>RevokedTime: %1</source>
         <translation>失効時刻: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="198"/>
+        <location filename="../ocsp_rsp_dlg.cpp" line="201"/>
         <source>Hold OID: %1</source>
         <translation>保留OID: %1</translation>
     </message>
@@ -17709,8 +17674,8 @@ Use %2</source>
     </message>
     <message>
         <location filename="../pdf_signer_dlg.ui" line="311"/>
-        <location filename="../pdf_signer_dlg.cpp" line="138"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1055"/>
+        <location filename="../pdf_signer_dlg.cpp" line="137"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1048"/>
         <source>Name</source>
         <translation>名前</translation>
     </message>
@@ -17721,19 +17686,19 @@ Use %2</source>
     </message>
     <message>
         <location filename="../pdf_signer_dlg.ui" line="344"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1073"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1066"/>
         <source>Reason</source>
         <translation>理由</translation>
     </message>
     <message>
         <location filename="../pdf_signer_dlg.ui" line="357"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1082"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1075"/>
         <source>Location</source>
         <translation>ロケーション</translation>
     </message>
     <message>
         <location filename="../pdf_signer_dlg.ui" line="364"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1090"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1083"/>
         <source>ContactInfo</source>
         <translation>連絡先情報</translation>
     </message>
@@ -17847,21 +17812,21 @@ Use %2</source>
         <translation>すべてクリア</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="138"/>
+        <location filename="../pdf_signer_dlg.cpp" line="137"/>
         <source>Value</source>
         <translation>値</translation>
     </message>
     <message>
+        <location filename="../pdf_signer_dlg.cpp" line="154"/>
         <location filename="../pdf_signer_dlg.cpp" line="155"/>
         <location filename="../pdf_signer_dlg.cpp" line="156"/>
         <location filename="../pdf_signer_dlg.cpp" line="157"/>
-        <location filename="../pdf_signer_dlg.cpp" line="158"/>
         <source>String value</source>
         <translation>文字値</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="270"/>
-        <location filename="../pdf_signer_dlg.cpp" line="293"/>
+        <location filename="../pdf_signer_dlg.cpp" line="269"/>
+        <location filename="../pdf_signer_dlg.cpp" line="292"/>
         <source>Select a sign certificate</source>
         <translation>署名用証明書を選択してください</translation>
     </message>
@@ -17876,288 +17841,288 @@ Use %2</source>
         <translation>復号</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="345"/>
-        <location filename="../pdf_signer_dlg.cpp" line="364"/>
-        <location filename="../pdf_signer_dlg.cpp" line="393"/>
-        <location filename="../pdf_signer_dlg.cpp" line="488"/>
-        <location filename="../pdf_signer_dlg.cpp" line="539"/>
-        <location filename="../pdf_signer_dlg.cpp" line="555"/>
-        <location filename="../pdf_signer_dlg.cpp" line="581"/>
-        <location filename="../pdf_signer_dlg.cpp" line="650"/>
-        <location filename="../pdf_signer_dlg.cpp" line="783"/>
+        <location filename="../pdf_signer_dlg.cpp" line="344"/>
+        <location filename="../pdf_signer_dlg.cpp" line="363"/>
+        <location filename="../pdf_signer_dlg.cpp" line="392"/>
+        <location filename="../pdf_signer_dlg.cpp" line="481"/>
+        <location filename="../pdf_signer_dlg.cpp" line="532"/>
+        <location filename="../pdf_signer_dlg.cpp" line="548"/>
+        <location filename="../pdf_signer_dlg.cpp" line="574"/>
+        <location filename="../pdf_signer_dlg.cpp" line="643"/>
+        <location filename="../pdf_signer_dlg.cpp" line="776"/>
         <source>No available item</source>
         <translation>アイテムがありません</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="352"/>
-        <location filename="../pdf_signer_dlg.cpp" line="546"/>
+        <location filename="../pdf_signer_dlg.cpp" line="351"/>
+        <location filename="../pdf_signer_dlg.cpp" line="539"/>
         <source>The value has been copied.</source>
         <translation>値がコピーされました</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="374"/>
-        <location filename="../pdf_signer_dlg.cpp" line="405"/>
-        <location filename="../pdf_signer_dlg.cpp" line="565"/>
-        <location filename="../pdf_signer_dlg.cpp" line="595"/>
+        <location filename="../pdf_signer_dlg.cpp" line="373"/>
+        <location filename="../pdf_signer_dlg.cpp" line="404"/>
+        <location filename="../pdf_signer_dlg.cpp" line="558"/>
+        <location filename="../pdf_signer_dlg.cpp" line="588"/>
         <source>No available BER</source>
         <translation>BERがありません</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="492"/>
-        <location filename="../pdf_signer_dlg.cpp" line="796"/>
+        <location filename="../pdf_signer_dlg.cpp" line="485"/>
+        <location filename="../pdf_signer_dlg.cpp" line="789"/>
         <source>Copy value</source>
         <translation>値をコピー</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="493"/>
-        <location filename="../pdf_signer_dlg.cpp" line="797"/>
+        <location filename="../pdf_signer_dlg.cpp" line="486"/>
+        <location filename="../pdf_signer_dlg.cpp" line="790"/>
         <source>Decode value</source>
         <translation>値デコード</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="494"/>
-        <location filename="../pdf_signer_dlg.cpp" line="798"/>
+        <location filename="../pdf_signer_dlg.cpp" line="487"/>
+        <location filename="../pdf_signer_dlg.cpp" line="791"/>
         <source>View value</source>
         <translation>値表示</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="516"/>
+        <location filename="../pdf_signer_dlg.cpp" line="509"/>
         <source>View</source>
         <translation>表示</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="799"/>
+        <location filename="../pdf_signer_dlg.cpp" line="792"/>
         <source>Path Validation</source>
         <translation>パス検証</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="915"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1565"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1855"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2004"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2089"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2176"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2226"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2267"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2721"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2776"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2852"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2927"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3155"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3392"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3440"/>
+        <location filename="../pdf_signer_dlg.cpp" line="908"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1558"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1848"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1997"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2082"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2169"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2219"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2260"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2714"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2769"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2845"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2920"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3148"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3385"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3433"/>
         <source>find a source pdf</source>
         <translation>ソースPDFを参照してください</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="923"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1573"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1863"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2012"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2097"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2184"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2234"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2275"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2729"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2784"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2860"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2935"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3170"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3400"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3448"/>
+        <location filename="../pdf_signer_dlg.cpp" line="916"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1566"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1856"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2005"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2090"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2177"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2227"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2268"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2722"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2777"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2853"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2928"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3163"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3393"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3441"/>
         <source>There is no file</source>
         <translation>ファイルがありません</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="935"/>
+        <location filename="../pdf_signer_dlg.cpp" line="928"/>
         <source>failed to get PDF information: %1</source>
         <translation>PDF情報の取得失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="946"/>
+        <location filename="../pdf_signer_dlg.cpp" line="939"/>
         <source>FileName</source>
         <translation>ファイル名</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="952"/>
+        <location filename="../pdf_signer_dlg.cpp" line="945"/>
         <source>Version</source>
         <translation>バージョン</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="958"/>
+        <location filename="../pdf_signer_dlg.cpp" line="951"/>
         <source>Pages</source>
         <translation>ページ</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="964"/>
+        <location filename="../pdf_signer_dlg.cpp" line="957"/>
         <source>Extension Level</source>
         <translation>拡張レベル</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="970"/>
+        <location filename="../pdf_signer_dlg.cpp" line="963"/>
         <source>Encrypted</source>
         <translation>暗号化済み</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="976"/>
+        <location filename="../pdf_signer_dlg.cpp" line="969"/>
         <source>CMS</source>
         <translation>CMS</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1024"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1017"/>
         <source>ByteRange</source>
         <translation>バイト範囲</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1035"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1028"/>
         <source>Hash value</source>
         <translation>ハッシュ値</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1064"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1057"/>
         <source>MakeTime</source>
         <translation>生成時刻</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1359"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1352"/>
         <source>TSP ByteRange</source>
         <translation>TSP範囲</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1370"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1363"/>
         <source>DocTSP Hash</source>
         <translation>タイムスタンプハッシュ</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1388"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1381"/>
         <source>PDF Type</source>
         <translation>PDFタイプ</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1397"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1390"/>
         <source>PDF information import complete</source>
         <translation>PDF情報の取得完了</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1415"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1408"/>
         <source>Select the certificate for which to build a path tree.</source>
         <translation>パスツリーを作成する証明書を選択してください。</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1601"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2054"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2120"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2452"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2525"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2671"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1594"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2047"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2113"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2445"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2518"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2664"/>
         <source>The target file already exists. Do you want to continue?</source>
         <translation>対象ファイルは既に存在します。続行しますか?</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1621"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2020"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2105"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1614"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2013"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2098"/>
         <source>Enter a password</source>
         <translation>パスワードを入力する必要があります</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1634"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1875"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2947"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3182"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1627"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1868"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2940"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3175"/>
         <source>Invalid PDF file: %1</source>
         <translation>無効なPDFファイル: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1641"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1634"/>
         <source>This PDF is already signed</source>
         <translation>このPDFは既に署名されています</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1670"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1663"/>
         <source>failed to make unsigned: %1</source>
         <translation>Unsigned作成失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1677"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1909"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2984"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3219"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1670"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1902"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2977"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3212"/>
         <source>failed to get byte range: %1</source>
         <translation>バイト範囲の取得失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1684"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1677"/>
         <source>failed to apply byte range: %1</source>
         <translation>バイト範囲の適用失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1697"/>
-        <location filename="../pdf_signer_dlg.cpp" line="1934"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3051"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3282"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1690"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1927"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3044"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3275"/>
         <source>failed to get body: %1</source>
         <translation>ボディの取得失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1719"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1712"/>
         <source>failed to make signed with TSP: %1</source>
         <translation>TSPとSignedの作成に失敗しました: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1736"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1729"/>
         <source>failed to apply CMS: %1</source>
         <translation>CMS適用失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1743"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1736"/>
         <source>failed to write file: %1</source>
         <translation>ファイルの書き込み失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1758"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1751"/>
         <source>failed to append DSS VRI: %1</source>
         <translation>DSS VRI追加失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1767"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1760"/>
         <source>failed to append DSS: %1</source>
         <translation>DSS追加失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1788"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2696"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1781"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2689"/>
         <source>failed to append DocTSP: %1</source>
         <translation>ドキュメントタイムスタンプ追加失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1807"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1800"/>
         <source>PDF signing was successful</source>
         <translation>PDF署名に成功しました</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1809"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1802"/>
         <source>failed to generate PDF sign</source>
         <translation>PDF署名の生成に失敗しました</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1882"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2954"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3189"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1875"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2947"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3182"/>
         <source>This PDF is not signed</source>
         <translation>このPDFは署名されていません</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1892"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2964"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3199"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1885"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2957"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3192"/>
         <source>failed to get the public key: %1</source>
         <translation>公開鍵の取得失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1925"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3000"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3235"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1918"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2993"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3228"/>
         <source>failed to get CMS: %1</source>
         <translation>CMS取得失敗: %1</translation>
     </message>
@@ -18166,54 +18131,54 @@ Use %2</source>
         <translation type="vanished">検証成功</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1961"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3092"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3361"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1954"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3085"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3354"/>
         <source>failed to verify CMS: %1(%2)</source>
         <translation>CMS検証失敗: %1(%2)</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2034"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2027"/>
         <source>The PDF is already encrypted</source>
         <translation>このPDFは既に暗号化されています</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2040"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2033"/>
         <source>This PDF is signed. Encrypting it will invalidate the signature. Would you like to continue?</source>
         <translation>このPDFは署名されています。暗号化すると署名が無効になります。続行しますか?</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2137"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2130"/>
         <source>The PDF is not encrypted</source>
         <translation>このPDFは暗号化されていません</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2437"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2510"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2656"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2430"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2503"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2649"/>
         <source>Select a PDF file</source>
         <translation>PDFファイルを選択してください</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2689"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2682"/>
         <source>DocTSP appended successfully</source>
         <translation>DocTSPを正常に追加しました</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2809"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3034"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3267"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2802"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3027"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3260"/>
         <source>failed to get TST information: %1</source>
         <translation>TST情報の取得失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2823"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2816"/>
         <source>failed to verify DocTimeStamp: %1(%2)</source>
         <translation>ドキュメントタイムスタンプ検証失敗: %1(%2)</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2028"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2131"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2021"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2124"/>
         <source> failed to get PDF information: %1</source>
         <translation>PDF情報の取得失敗: %1</translation>
     </message>
@@ -18226,12 +18191,12 @@ Use %2</source>
         <translation type="vanished">電子署名があります。暗号化すると署名値が一致しなくなります。続行しますか?</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2068"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2061"/>
         <source>PDF encryption successful</source>
         <translation>PDF暗号化成功</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2072"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2065"/>
         <source>PDF encryption failed: %1</source>
         <translation>PDF暗号化失敗: %1</translation>
     </message>
@@ -18240,58 +18205,58 @@ Use %2</source>
         <translation type="vanished">暗号化されていません</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2143"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2136"/>
         <source>This PDF is signed. Decrypting it will invalidate the signature. Would you like to continue?</source>
         <translation>電子署名があります。復号すると署名値が一致しなくなります。続行しますか?</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2153"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2146"/>
         <source>PDF decryption successful</source>
         <translation>PDF復号成功</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2157"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2150"/>
         <source>PDF decryption failed: %1</source>
         <translation>PDF復号失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2195"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2245"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2286"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2188"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2238"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2279"/>
         <source>Failed to retrieve CMS information: %1</source>
         <translation>CMS情報の取得失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2202"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2195"/>
         <source>failed to get CMS signer: %1</source>
         <translation>CMS署名者の取得に失敗しました: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2465"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2538"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2458"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2531"/>
         <source>The DSS value already exists.</source>
         <translation>DSS値は既に存在します</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2473"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2545"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2466"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2538"/>
         <source>failed to get the certificate: %1</source>
         <translation>証明書の取得失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2481"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2565"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2474"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2558"/>
         <source>DSS added successfully</source>
         <translation>DSS値の追加に成功しました</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2485"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2569"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2478"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2562"/>
         <source>failed to add DSS: %1</source>
         <translation>DSS追加失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2556"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2549"/>
         <source>failed to get the CMS contents: %1</source>
         <translation>CMS内容の取得失敗: %1</translation>
     </message>
@@ -18300,9 +18265,9 @@ Use %2</source>
         <translation type="vanished">ドキュメントタイムスタンプの追加に成功しました</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2740"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2795"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2871"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2733"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2788"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2864"/>
         <source>failed to get DocTimeStamp: %1</source>
         <translation>ドキュメントタイムスタンプの取得失敗: %1</translation>
     </message>
@@ -18311,73 +18276,73 @@ Use %2</source>
         <translation type="vanished">ドキュメントタイムスタンプ検証成功</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2802"/>
-        <location filename="../pdf_signer_dlg.cpp" line="2878"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3025"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3260"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2795"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2871"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3018"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3253"/>
         <source>failed to get TST: %1</source>
         <translation>TST取得失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1712"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3009"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3244"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1705"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3002"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3237"/>
         <source>failed to get TSP: %1</source>
         <translation>TSP取得失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1959"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3088"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3359"/>
+        <location filename="../pdf_signer_dlg.cpp" line="1952"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3081"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3352"/>
         <source>Verification succeeded</source>
         <translation>検証成功</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2819"/>
+        <location filename="../pdf_signer_dlg.cpp" line="2812"/>
         <source>DocTimeStamp Verification succeeded</source>
         <translation>DocTimeStamp検証成功</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3018"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3253"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3011"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3246"/>
         <source>failed to verify TSP: %1(%2)</source>
         <translation>TSP検証失敗: %1(%2)</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3043"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3275"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3036"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3268"/>
         <source>There is no TSP</source>
         <translation>TSPがありません</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3061"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3292"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3054"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3285"/>
         <source>failed to get DSS: %1</source>
         <translation>DSS取得失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3071"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3344"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3064"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3337"/>
         <source>There is no signer certificate.</source>
         <translation>署名者証明書がありません。</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3162"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3155"/>
         <source>Enter a VRI</source>
         <translation>VRIを入力してください</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3310"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3303"/>
         <source>There is no corresponding VRI value.</source>
         <translation>該当するVRI値がありません</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3411"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3404"/>
         <source>Failed to retrieve range: %1</source>
         <translation>範囲の取得失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="3459"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3452"/>
         <source>Failed to retrieve DocTimeStamp range: %1</source>
         <translation>ドキュメントタイムスタンプ範囲の取得失敗: %1</translation>
     </message>

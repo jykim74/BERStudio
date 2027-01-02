@@ -2347,6 +2347,8 @@ void DocSignerDlg::clickXML_MakeSign()
     BIN binSrc = {0,0};
     BIN binDst = {0,0};
     BIN binCert = {0,0};
+    QString strHash = mHashCombo->currentText();
+    QString strKeyName = mXMLKeyNameText->text();
 
     if( mSrcFileCheck->isChecked() == true )
     {
@@ -2391,16 +2393,10 @@ void DocSignerDlg::clickXML_MakeSign()
 
     JS_XML_init();
 
-#if 0
-    ret = JS_XML_signWithInfo( strSrcPath.toLocal8Bit().toStdString().c_str(),
-                    &binPri,
-                    strDstPath.toLocal8Bit().toStdString().c_str() );
-#else
     if( mXMLTemplateCheck->isChecked() == true )
-        ret = JS_XML_signWithInfoBIN( &binSrc, &binPri, &binDst );
+        ret = JS_XML_signWithInfoBIN( &binSrc, &binPri, strKeyName.toStdString().c_str(), &binDst );
     else
-        ret = JS_XML_signDocBIN( &binSrc, &binPri, &binCert, &binDst );
-#endif
+        ret = JS_XML_signCreateInfoBIN( &binSrc, strHash.toStdString().c_str(), &binPri, strKeyName.toStdString().c_str(), &binDst );
 
     if( ret == JSR_OK )
     {
@@ -2446,6 +2442,7 @@ void DocSignerDlg::clickXML_Encrypt()
     QString strSrcPath;
     KeyListDlg keyList;
     QString strKey;
+    QString strKeyName = mXMLKeyNameText->text();
 
     if( mSrcFileCheck->isChecked() == true )
     {
@@ -2513,18 +2510,10 @@ void DocSignerDlg::clickXML_Encrypt()
 
     JS_XML_init();
 
-#if 0
-    ret = JS_XML_encryptWithInfo(
-        strSrcPath.toLocal8Bit().toStdString().c_str(),
-        &binKey,
-        &binBody,
-        strDstPath.toLocal8Bit().toStdString().c_str() );
-#else
     if( mXMLTemplateCheck->isChecked() == true )
-        ret = JS_XML_encryptWithInfoBIN( &binSrc, &binKey, &binData, &binDst );
+        ret = JS_XML_encryptWithInfoBIN( &binSrc, &binKey, &binData, strKeyName.toStdString().c_str(), &binDst );
     else
-        ret = JS_XML_encryptBIN( &binSrc, &binKey, &binDst );
-#endif
+        ret = JS_XML_encryptCreateInfoBIN( &binSrc, &binKey, strKeyName.toStdString().c_str(), &binDst );
 
     if( ret == JSR_OK )
     {

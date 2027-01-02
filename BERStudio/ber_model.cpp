@@ -1351,9 +1351,6 @@ void BerModel::ViewBER()
     }
     else if( ret == JS_PKI_BER_TYPE_OCSP_RSP )
     {
-//        CertIDDlg certID;
-//        certID.setResponse( &binNode );
-//        certID.exec();
         OCSPRspDlg ocspRsp;
         ocspRsp.setResponse( &binNode );
         ocspRsp.exec();

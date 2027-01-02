@@ -420,15 +420,9 @@ void PDFSignerDlg::viewValue()
     }
     else if( strType == kDSS_OCSP )
     {
-#if 0
-        CertIDDlg certID;
-        certID.setResponse2( &binData );
-        certID.exec();
-#else
         OCSPRspDlg ocspRsp;
         ocspRsp.setResponse( &binData );
         ocspRsp.exec();
-#endif
     }
     else if( strType == kDocTimeStamp )
     {
