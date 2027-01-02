@@ -2394,9 +2394,28 @@ void DocSignerDlg::clickXML_MakeSign()
     JS_XML_init();
 
     if( mXMLTemplateCheck->isChecked() == true )
+    {
         ret = JS_XML_signWithInfoBIN( &binSrc, &binPri, strKeyName.toStdString().c_str(), &binDst );
+    }
     else
-        ret = JS_XML_signCreateInfoBIN( &binSrc, strHash.toStdString().c_str(), &binPri, strKeyName.toStdString().c_str(), &binDst );
+    {
+        if( binCert.nLen > 0 )
+        {
+            ret = JS_XML_signCreateInfoCertBIN( &binSrc,
+                                               strHash.toStdString().c_str(),
+                                               &binPri,
+                                               &binCert,
+                                               &binDst );
+        }
+        else
+        {
+            ret = JS_XML_signCreateInfoBIN( &binSrc,
+                                       strHash.toStdString().c_str(),
+                                       &binPri,
+                                       strKeyName.toStdString().c_str(),
+                                       &binDst );
+        }
+    }
 
     if( ret == JSR_OK )
     {
